@@ -148,6 +148,11 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
     description:
       "How orientation, cross-ventilation, roof design, wall materials and rainwater planning keep a Johor Bahru home cool, from an architect who designs there.",
   },
+  "architecture-and-interior-design-planning": {
+    title: "Architecture and Interior Design: Why Plan Them Together",
+    description:
+      "Why one architect and interior design team gives a better home: space planned from the start, fewer costly revisions and council rules checked early.",
+  },
 };
 
 const DEFAULT_NEXT_STEP: NextStep = {
