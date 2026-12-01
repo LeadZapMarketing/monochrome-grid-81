@@ -78,6 +78,13 @@ const NEXT_STEPS: Record<string, NextStep> = {
       { to: "/contact/", label: "tell us about your project" },
     ],
   },
+  "shop-lot-renovation-malaysia": {
+    lead: "Planning a shop lot, office or F&B fit-out and want the design, the council submission and the fire requirements handled together? See our",
+    links: [
+      { to: "/services/interior-design/", label: "interior design service" },
+      { to: "/contact/", label: "tell us about your premises" },
+    ],
+  },
   "house-extension-malaysia": {
     lead: "Planning an extension to your terrace or semi-D and want the design, the drawings and the council submission handled by a registered architect? See our",
     links: [

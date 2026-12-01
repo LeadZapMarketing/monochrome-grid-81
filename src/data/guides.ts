@@ -8,11 +8,88 @@ import suteraTerrace from "@/Archive/Projects/sutera_01-min.jpg";
 import kluangFarmhouse from "@/Archive/Projects/KLUANGRESORTFARMHOUSE/bg_01.jpg";
 import eastMeetsWest from "@/Archive/Projects/emw_01-min.jpg";
 import iconicTerraceBedroom from "@/Archive/Projects/71.jpg";
+import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_581814993081392584_n.jpg";
 
 // Journal guides that live in the repo instead of Supabase. They render instantly
 // (no fetch), so the prerendered page carries the full article.
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
+  {
+    id: "shop-lot-renovation-malaysia",
+    slug: "shop-lot-renovation-malaysia",
+    createdAt: "2026-12-01T07:45:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Interior Design",
+    image: rabbitHoleSeating,
+    title: "Shop Lot Renovation in Malaysia: Permits, Fire Safety and Your Landlord",
+    seoTitle: "Shop Lot Renovation Malaysia: Permits and Fire Safety",
+    excerpt:
+      "Renovating a shop lot or office in Malaysia (ubahsuai kedai)? Which works need a council permit or full plans, fire safety, landlord consent and change of use.",
+    content: `
+<h2>The short answer</h2>
+<p>Renovating a shop lot, shophouse or office unit in Malaysia (<em>ubahsuai kedai</em>) needs your local council's approval before work starts. How much paperwork depends on the work:</p>
+<ul>
+  <li><strong>Small, non-structural works</strong> such as finishes, ceilings, wiring or a few partition walls: many councils issue a minor works permit on a simple sketch plan, and some let the owner apply without a consultant.</li>
+  <li><strong>Bigger or structural works</strong>, or more rooms than the minor permit allows: full building plans, submitted through a registered architect or building draughtsman.</li>
+  <li><strong>Fire safety</strong>: if your premises are designated under the Fire Services Act, they need a fire certificate, and if you hold one you must notify the fire and rescue department (Bomba) before making a material change.</li>
+  <li><strong>If you rent the unit</strong>: councils commonly ask for the landlord's papers or signature.</li>
+</ul>
+<p>This guide covers commercial renovations and fit-outs in Peninsular Malaysia. For a house, read our <a href="/blog/house-renovation-malaysia">guide to renovation permits for homes</a>.</p>
+
+<h2>Why a shop renovation needs the council's approval</h2>
+<p>Under section 70(1) of the Street, Drainage and Building Act 1974 (Act 133), no one may erect a building without the local authority's prior written permission, and section 70(16) treats adding to or altering a building with new foundations, or a new, partly new or bigger structure, as erecting a building. For smaller jobs, by-law 18 of the Uniform Building By-Laws 1984 lets councils accept sketch plans for minor erections, minor alterations and additions and issue a permit instead of approved plans, but the council can still ask for normal building plans if it thinks the work needs them.</p>
+<p>The building by-laws also expect alterations to be drawn clearly. By-law 14 says that in plans for additions or alterations, including a subdivision of rooms, the parts to be removed are shown in dotted lines and new work in red or black.</p>
+
+<h2>Minor works permit or full building plans?</h2>
+<p>Councils draw the line in their own way. Two examples:</p>
+<ul>
+  <li><strong>Seremban City Council (MBS)</strong> runs a miscellaneous minor works permit that the owner can apply for without a consultant. It covers works such as plumbing and sanitary fittings, wiring, ceilings, tiling, built-in furniture and doors, plus a separate partition wall permit for business premises of up to five spaces or rooms. Above five, the applicant must submit a building plan application through a registered architect or building draughtsman.</li>
+  <li><strong>Kuala Lumpur City Hall (DBKL)</strong> said in 2022 that owners, tenants and business operators doing minor renovation work, such as small partitions or additions that do not affect the building's original structure, on shophouses, offices and retail lots no longer need to appoint a principal submitting person such as an architect, and can apply to DBKL directly.</li>
+</ul>
+<p>The rules are being brought together: in March 2026 the National Council for Local Government approved guidelines to standardise renovation applications for homes and commercial premises nationwide. They take effect through each state and council, so check what your council applies today.</p>
+<p>Whatever the route, the owner carries the risk. Seremban's permit page says the owner is fully responsible for the structures built, including their materials, position, stability and strength.</p>
+
+<h2>If you rent the unit: your landlord</h2>
+<p>Most shops and offices are rented, and councils check who owns the unit. Seremban asks for the land ownership or official search document and the sale and purchase agreement or tenancy agreement with a minor works application. Majlis Bandaraya Johor Bahru's shop awning permit guide asks a tenant applicant to get the building owner's signed consent. Settle with your landlord what you may change before you design, and read your tenancy agreement for anything it says about alterations and reinstatement.</p>
+
+<h2>Changing what the space is used for</h2>
+<p>The building by-laws group every building, or every compartment of one, by its use. The groups include office (purpose group IV), shop (group V) and place of assembly (group VII), and where one building holds compartments with different uses, each is classed separately. The shop group expressly includes selling food or drink to the public for immediate consumption, as well as barbers and hairdressers. Turning an office into a café, for example, moves the space into a different group, and the fire requirements in the by-laws are set by these groups.</p>
+<p>A change of use can also raise planning and licensing questions, so tell your architect what the space will be used for at the start, not after the design is done.</p>
+
+<h2>Fire safety and Bomba</h2>
+<p>Under the Fire Services Act 1988 (Act 341), the Director General of Fire and Rescue can designate premises by their use, size or location. Every designated premises needs a fire certificate, renewed every year (places of worship and single private dwellings are excluded). Bomba has said it enforces this under the Act, and that in June 2025 only 62.2% of designated premises nationwide held a valid fire certificate.</p>
+<p>If your premises hold a fire certificate, section 32(2) of the Act says the occupier must notify the Director General before starting any material change to the premises; starting without that notice is an offence. Ask early whether your building is designated, and bring the fire requirements into the design rather than fitting them in at the end.</p>
+
+<h2>Awnings and the shop front</h2>
+<p>Work outside the unit has its own permits. Johor Bahru's shop awning permit, for example, is considered only for individual titles (not strata titles), allows an awning up to 2 metres out, with a steel structure at least 2,100 mm above the road or car park level, and keeps the five-foot way clear: it may not be used for trading, cooking or planters. Seremban's commercial awning permit allows a projection of up to 1.83 metres, without poles.</p>
+
+<h2>How we plan a commercial fit-out</h2>
+<p>Our commercial interiors are designed to support brand identity, customer experience, workflow and long-term function. Our <a href="/services/interior-design/">interior design</a> work covers the concept, space planning and furniture layout, materials, lighting and finishes, and coordination between the interior and the building's structure. Our <a href="/services/authority-submissions/">authority submissions</a> work runs alongside: submission drawings, coordinating the other consultants, liaising with the council where required, a compliance review based on the project's requirements, and follow-up and revisions when they are needed.</p>
+<p>The seating pictured above is from <a href="/project/rabbit-hole-kl/">The Rabbit Hole KL</a>, a café by day and bar by night on Changkat Bukit Bintang, Kuala Lumpur, designed by our studio from concept through design development: one interior that had to work for two uses. Our hospitality work also includes <a href="/project/langkawi-kitchen/">Langkawi Kitchen</a> for The Ritz-Carlton Langkawi.</p>
+
+<h2>Questions to settle before you renovate</h2>
+<ul>
+  <li>Is the work only finishes and fittings, or does it add rooms, partitions or structure?</li>
+  <li>How many rooms will the partitions create, and does my council's minor permit cover that?</li>
+  <li>Do I own the unit, or do I need my landlord's papers and signature?</li>
+  <li>Will the use change, for example from office to café or shop?</li>
+  <li>Are the premises designated for a fire certificate, and has Bomba been told about the change?</li>
+  <li>Does the shop front, awning or signage need its own permit?</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+  <li>Laws of Malaysia: <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20133.pdf" target="_blank" rel="noopener noreferrer">Street, Drainage and Building Act 1974 (Act 133)</a>, section 70, Attorney General's Chambers. Section 70 is also published by the <a href="https://www.hba.org.my/laws/street/partV.htm" target="_blank" rel="noopener noreferrer">National House Buyers Association (HBA)</a>.</li>
+  <li>Local Government Department, KPKT: <a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2019-06/1a.%20Uniform%20Building%20By-Laws%201984-K.GN_.5178_1984.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984</a>, by-laws 14, 18 and 134 and the Fifth Schedule.</li>
+  <li>Laws of Malaysia: <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20341.pdf" target="_blank" rel="noopener noreferrer">Fire Services Act 1988 (Act 341)</a>, sections 27, 28 and 32, Attorney General's Chambers.</li>
+  <li>Majlis Bandaraya Seremban: <a href="https://www.mbs.gov.my/en/business/license-permit-application/miscellaneous-minor-works-permit" target="_blank" rel="noopener noreferrer">Miscellaneous Minor Works Permit</a>, and its <a href="https://www.mbs.gov.my/sites/default/files/2021-04/Permohonan%20Permit%20Kerja%20Kecil%20Pelbagai%20%28kemaskini%2026%20Mac%202021%29%20%2800000003%29.pdf" target="_blank" rel="noopener noreferrer">application form</a>.</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://aplikasi.mbjb.gov.my/awning/user/assets/pdf/garis_panduan_permohonan_permit_kedai.pdf" target="_blank" rel="noopener noreferrer">Permit Awning Kedai &amp; Railing</a>.</li>
+  <li>Bernama: <a href="https://www.bernama.com/en/general/news.php?id=2119143" target="_blank" rel="noopener noreferrer">Minor renovations on premises do not require certified permit</a> (9 September 2022).</li>
+  <li>The Star: <a href="https://www.thestar.com.my/news/nation/2026/03/12/govt-to-standardise-renovation-application-procedures-nationwide" target="_blank" rel="noopener noreferrer">Govt to standardise renovation application procedures nationwide</a> (12 March 2026) and <a href="https://www.thestar.com.my/news/nation/2025/06/04/only-622-of-designated-premises-have-valid-fire-certs-says-bomba" target="_blank" rel="noopener noreferrer">Only 62.2% of designated premises have valid Fire Certs, says Bomba</a> (4 June 2025).</li>
+</ul>
+<p><em>This guide is general information, not legal advice. What your renovation needs depends on your building, your tenancy and your council's current rules.</em></p>
+`,
+  },
   {
     id: "house-extension-malaysia",
     slug: "house-extension-malaysia",
