@@ -367,6 +367,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><a href="/project/horizon-hills/">Horizon Hills</a>, Johor Bahru: a home in a gated township that had to stand apart from its neighbours while respecting the community's wider architectural character.</li>
   <li><a href="/project/kluang-resort-farmhouse/">Kluang Resort Farmhouse</a>, Kluang (pictured above): pitched rooflines, natural timber and an honest material palette, with the comfort of a contemporary home.</li>
 </ul>
+<p>The same care goes into the details: the alignment of materials, the proportion of openings, the built-in features and the finishing quality. See our <a href="/services/craftsmanship/">detail design and craftsmanship</a> approach.</p>
 
 <h2>From design to approval</h2>
 <p>Once the design is settled, the plans must be submitted to your council by a qualified person, and a registered Building Draughtsman may only submit plans for buildings of up to two storeys and 300 square metres of built-up floor area. A bungalow above either limit needs a Professional Architect or a Professional Engineer to submit it. Read <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a> for who may submit, and <a href="/blog/build-house-on-own-land-malaysia">Building a House on Your Own Land in Malaysia</a> for the approvals in order, from the land title to the Certificate of Completion and Compliance (CCC).</p>
@@ -683,7 +684,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <p>At the end of the project, the building needs a Certificate of Completion and Compliance (CCC). It is issued by the project's Principal Submitting Person (PSP), not by the council. The PSP can be an architect, a professional engineer or a registered building draughtsman, and the Ministry of Housing and Local Government names the architect as the appropriate PSP for residential and housing projects. Read more in our <a href="/blog/certificate-of-completion-and-compliance-malaysia">guide to the CCC in Malaysia</a>, and see how we handle plan submissions on our <a href="/services/authority-submissions/">authority submissions</a> page.</p>
 
 <h2>During construction</h2>
-<p>PAM describes the architect's role during construction as calling for and awarding tenders, administering the building contract, and advising you on your rights and responsibilities towards the contractor, while dealing fairly with both sides. For the CCC, the PSP must supervise the construction and make sure the building follows the approved plans and the council's technical conditions, and is safe and fit to occupy.</p>
+<p>PAM describes the architect's role during construction as calling for and awarding tenders, administering the building contract, and advising you on your rights and responsibilities towards the contractor, while dealing fairly with both sides. For the CCC, the PSP must supervise the construction and make sure the building follows the approved plans and the council's technical conditions, and is safe and fit to occupy. How we carry a design from paper to site, detail by detail, is on our <a href="/services/craftsmanship/">detail design and craftsmanship</a> page.</p>
 
 <h2>Do you need an architect for your home?</h2>
 <ul>
@@ -786,7 +787,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 
 <h2>Interior design in Johor Bahru with HIDI Lau Architect</h2>
 <p>HIDI Lau Architect is led by Ar. Hidi Lau Wei Lin, an Architect registered with the Board of Architects Malaysia, so the same studio can design both the building and its interior. Several of our Johor Bahru homes were designed that way, with the architecture and the interior planned together, including <a href="/project/courtyard-house/">The Courtyard House</a>, <a href="/project/eco-sanctuary/">Eco Sanctuary</a> and <a href="/project/indah-putra/">Indah Putra Bungalow</a>. <a href="/project/east-meets-west/">The East Meets West</a> in Johor Bahru is an interior-only project: we designed the full interior, specified the furniture, fittings and equipment, and designed the bespoke joinery.</p>
-<p>Our interior work follows the steps above. We start from the interior concept and the space plan, then choose materials and colours, plan the lighting, design the built-in cabinets, storage, feature walls and ceilings, select the finishes, and coordinate the interior with the building's structure. See our <a href="/services/interior-design/">interior design service in Johor Bahru</a> for how we work.</p>
+<p>Our interior work follows the steps above. We start from the interior concept and the space plan, then choose materials and colours, plan the lighting, design the built-in cabinets, storage, feature walls and ceilings, select the finishes, and coordinate the interior with the building's structure. See our <a href="/services/interior-design/">interior design service in Johor Bahru</a> for how we work, and our <a href="/services/craftsmanship/">detail design and craftsmanship</a> page for how we carry the joinery, materials and finishes from the drawings to the finished home.</p>
 
 <h2>Common questions</h2>
 <h3>Can an architect do interior design?</h3>
