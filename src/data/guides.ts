@@ -827,7 +827,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     tags: "Authority Submissions",
     image: courtyardHouse,
     title: "Certificate of Completion and Compliance (CCC) in Malaysia: What It Is and Who Issues It",
-    seoTitle: "Certificate of Completion and Compliance (CCC) Malaysia",
+    seoTitle: "CCC Malaysia: Certificate of Completion and Compliance Guide",
     excerpt:
       "The CCC is the certificate that confirms a new building in Malaysia is complete, built to its approved plans and safe to occupy. It is issued by the project's Principal Submitting Person, usually the architect, not by the local council.",
     content: `

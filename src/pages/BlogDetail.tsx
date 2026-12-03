@@ -160,6 +160,11 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
     description:
       "Why one architect and interior design team gives a better home: space planned from the start, fewer costly revisions and council rules checked early.",
   },
+  "certificate-of-completion-and-compliance-malaysia": {
+    title: "CCC Malaysia: Certificate of Completion and Compliance Guide",
+    description:
+      "CCC means Certificate of Completion and Compliance (Form F): proof a Malaysian building matches its approved plans and is fit to occupy. Who signs it, and when.",
+  },
 };
 
 const DEFAULT_NEXT_STEP: NextStep = {
