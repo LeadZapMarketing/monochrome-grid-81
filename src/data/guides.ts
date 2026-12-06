@@ -725,7 +725,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     slug: "interior-design-malaysia",
     path: "/guides/interior-design-malaysia/",
     createdAt: "2026-10-21T14:00:00Z",
-    updatedAt: "2026-11-16T23:54:00Z",
+    updatedAt: "2026-12-06T08:00:00Z",
     author: "HIDI Lau Architect",
     tags: "Interior Design",
     image: aorInterior,
@@ -785,8 +785,19 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <h2>Why plan the interior with the architecture</h2>
 <p>Many problems in finished homes come from designing the inside after the building is fixed: a beam where the wardrobe should go, a socket behind the sofa, a window that floods the TV wall with glare. When the architect and interior designer plan together from the start, the layout, light, storage and structure fit from day one, and fewer changes are needed on site.</p>
 
+<h2>Interior design in practice: examples from our projects</h2>
+<p>Every interior starts from a different problem. These projects show how the steps above answer it in real homes and spaces.</p>
+<h3>A terrace house: The Iconic Terrace, Johor Bahru</h3>
+<p>The challenge was to lift a standard Malaysian terrace house into a distinctive home without making it harder to live in or to build. We designed the architecture, the facade and the interior together, with generous interior volumes and a refined material palette. See <a href="/project/iconic-terrace/">The Iconic Terrace</a>.</p>
+<h3>A corner terrace: Sutera Terrace Corner, Johor Bahru</h3>
+<p>A corner plot allows more windows, so the home uses expansive glazing, open-plan living areas and a carefully chosen interior palette. The design task was to keep all that glass and open space practical and comfortable in Malaysia's tropical climate. See <a href="/project/sutera-terrace/">Sutera Terrace Corner</a>.</p>
+<h3>An interior-only home: The East Meets West, Johor Bahru</h3>
+<p>Here we designed the full interior, specified the furniture, fittings and equipment, and designed the bespoke joinery. The brief was to combine Eastern restraint, layering and a connection to nature with the openness of contemporary Western interiors, without the result feeling eclectic. The answer was warm timber accents, neutral tones and curated furnishings. See <a href="/project/east-meets-west/">The East Meets West</a>.</p>
+<h3>A café and bar: The Rabbit Hole KL</h3>
+<p>Interior design is not only for homes. On Changkat Bukit Bintang in Kuala Lumpur, one venue had to work as a warm café by day and a lively bar by night. We took it from concept through design development. See <a href="/project/rabbit-hole-kl/">The Rabbit Hole KL</a>, and our <a href="/blog/shop-lot-renovation-malaysia">shop lot renovation guide</a> for the approvals a commercial fit-out needs.</p>
+
 <h2>Interior design in Johor Bahru with HIDI Lau Architect</h2>
-<p>HIDI Lau Architect is led by Ar. Hidi Lau Wei Lin, an Architect registered with the Board of Architects Malaysia, so the same studio can design both the building and its interior. Several of our Johor Bahru homes were designed that way, with the architecture and the interior planned together, including <a href="/project/courtyard-house/">The Courtyard House</a>, <a href="/project/eco-sanctuary/">Eco Sanctuary</a> and <a href="/project/indah-putra/">Indah Putra Bungalow</a>. <a href="/project/east-meets-west/">The East Meets West</a> in Johor Bahru is an interior-only project: we designed the full interior, specified the furniture, fittings and equipment, and designed the bespoke joinery.</p>
+<p>HIDI Lau Architect is led by Ar. Hidi Lau Wei Lin, an Architect registered with the Board of Architects Malaysia, so the same studio can design both the building and its interior. Several of our Johor Bahru homes were designed that way, with the architecture and the interior planned together, including <a href="/project/courtyard-house/">The Courtyard House</a>, <a href="/project/eco-sanctuary/">Eco Sanctuary</a> and <a href="/project/indah-putra/">Indah Putra Bungalow</a>.</p>
 <p>Our interior work follows the steps above. We start from the interior concept and the space plan, then choose materials and colours, plan the lighting, design the built-in cabinets, storage, feature walls and ceilings, select the finishes, and coordinate the interior with the building's structure. See our <a href="/services/interior-design/">interior design service in Johor Bahru</a> for how we work, and our <a href="/services/craftsmanship/">detail design and craftsmanship</a> page for how we carry the joinery, materials and finishes from the drawings to the finished home.</p>
 
 <h2>Common questions</h2>
