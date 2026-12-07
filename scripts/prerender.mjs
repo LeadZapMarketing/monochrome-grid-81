@@ -180,10 +180,16 @@ async function prerender() {
 
     // Write the stylesheet into the page itself: the styles come with the HTML, so the
     // page paints without waiting for a second request (vite.config.ts builds one file).
-    const html = (await page.content()).replace(
+    let html = (await page.content()).replace(
       /<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/g,
       (_, href) => `<style>${readFileSync(join(DIST, href)).toString()}</style>`
     );
+
+    // index.html preloads the homepage's first hero photo (150 KB, high priority) for the
+    // homepage. Other pages never show it, so on them it only competes with their own photo.
+    if (route !== "/") {
+      html = html.replace(/<link rel="preload" as="image" href="\/images\/hero\/1\.webp"[^>]*>\s*/g, "");
+    }
 
     // Determine output path
     const outFile = route.endsWith("/")
