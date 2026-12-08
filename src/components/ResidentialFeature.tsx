@@ -1,13 +1,17 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { HERO_FIRST_AVIF } from "./HeroSlider";
 
-// Same photo as the first hero slide, which the homepage already preloads: no second download.
+// Same photo as the first hero slide, which the homepage already preloads: no second download
+// (the AVIF copy where the browser reads AVIF, as in the slideshow).
 const featureImg = "/images/hero/1.webp";
 const ResidentialFeature = () => {
   return (
     <section className="w-full bg-background py-16 md:py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
         <div className="w-full">
+          <picture>
+            <source type="image/avif" srcSet={HERO_FIRST_AVIF} />
           <img
             src={featureImg}
             alt="Architectural Design"
@@ -17,6 +21,7 @@ const ResidentialFeature = () => {
             width="901"
             height="507"
           />
+          </picture>
         </div>
 
         <div className="flex flex-col">

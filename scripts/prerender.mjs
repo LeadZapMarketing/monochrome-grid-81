@@ -188,7 +188,7 @@ async function prerender() {
     // index.html preloads the homepage's first hero photo (150 KB, high priority) for the
     // homepage. Other pages never show it, so on them it only competes with their own photo.
     if (route !== "/") {
-      html = html.replace(/<link rel="preload" as="image" href="\/images\/hero\/1\.webp"[^>]*>\s*/g, "");
+      html = html.replace(/<link rel="preload" as="image" href="\/images\/hero\/1\.(?:webp|avif)"[^>]*>\s*/g, "");
     }
 
     // Determine output path

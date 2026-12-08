@@ -1,5 +1,8 @@
 import { useState, useEffect, useCallback, useMemo } from "react";
 
+// AVIF copy of the first slide (public/images/hero/1.avif); index.html preloads it.
+export const HERO_FIRST_AVIF = "/images/hero/1.avif";
+
 const HeroSlider = () => {
   const [current, setCurrent] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
@@ -40,7 +43,7 @@ const HeroSlider = () => {
     <div className="relative w-full aspect-[3/4] md:aspect-auto md:h-screen overflow-hidden bg-muted">
       {slides.map((src, i) => {
         if (!mounted.has(i)) return null;
-        return (
+        const img = (
           <img
             key={i}
             src={src}
@@ -51,6 +54,16 @@ const HeroSlider = () => {
             decoding="async"
             fetchPriority={i === 0 ? "high" : "low"}
           />
+        );
+        // The first photo is the one phones wait for: browsers that read AVIF take the
+        // AVIF copy (106 KB instead of 155 KB, same size and look); others keep the webp.
+        return i === 0 ? (
+          <picture key={i}>
+            <source type="image/avif" srcSet={HERO_FIRST_AVIF} />
+            {img}
+          </picture>
+        ) : (
+          img
         );
       })}
 
