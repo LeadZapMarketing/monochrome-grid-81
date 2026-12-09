@@ -64,6 +64,13 @@ const NEXT_STEPS: Record<string, NextStep> = {
       { to: "/contact/", label: "tell us about your project" },
     ],
   },
+  "double-storey-terrace-house-malaysia": {
+    lead: "Planning to rebuild or renovate a terrace house and want the light, the air and the approvals worked out together? See our",
+    links: [
+      { to: "/services/architectural-design/", label: "architectural design service" },
+      { to: "/contact/", label: "tell us about your terrace house" },
+    ],
+  },
   "bungalow-house-design-malaysia": {
     lead: "Planning a bungalow and want the layout, the rules and the approvals worked out together? See our",
     links: [
@@ -125,6 +132,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "double-storey-terrace-house-malaysia": {
+    title: "Double Storey Terrace House Malaysia: Design Rules and Ideas",
+    description:
+      "Planning a double-storey terrace house (rumah teres 2 tingkat)? Lot size, setbacks, by-laws on daylight, air wells and party walls, and design ideas that work.",
+  },
   "hiring-an-architect-in-johor-bahru": {
     title: "Hiring an Architect in Johor Bahru: When You Need One | HIDI Lau",
     description:

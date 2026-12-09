@@ -8,12 +8,98 @@ import suteraTerrace from "@/Archive/Projects/sutera_01-min.jpg";
 import kluangFarmhouse from "@/Archive/Projects/KLUANGRESORTFARMHOUSE/bg_01.jpg";
 import eastMeetsWest from "@/Archive/Projects/emw_01-min.jpg";
 import iconicTerraceBedroom from "@/Archive/Projects/71.jpg";
+import suteraLiving from "@/Archive/Projects/sutera_02-min.jpg";
 import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_581814993081392584_n.jpg";
 
 // Journal guides that live in the repo instead of Supabase. They render instantly
 // (no fetch), so the prerendered page carries the full article.
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
+  {
+    id: "double-storey-terrace-house-malaysia",
+    slug: "double-storey-terrace-house-malaysia",
+    createdAt: "2026-12-09T09:39:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Architectural Design",
+    image: suteraLiving,
+    title: "Double-Storey Terrace House in Malaysia: Rules and Design Ideas for a Narrow Lot",
+    seoTitle: "Double Storey Terrace House Malaysia: Design Rules and Ideas",
+    excerpt:
+      "A double-storey terrace house (rumah teres 2 tingkat) sits on a narrow lot with neighbours on both sides. The rules that shape the lot, the by-laws for daylight, air wells and party walls, and the design moves that bring light and air into the middle of the house.",
+    content: `
+<h2>The short answer</h2>
+<p>A double-storey terrace house (<em>rumah teres 2 tingkat</em>) sits on a narrow, deep lot and shares its side walls with the houses next door. Most of its design problems come from that shape, and most good terrace designs solve them the same way: by bringing daylight and fresh air into the middle of the house.</p>
+<ul>
+  <li><strong>The lot:</strong> the national housing planning guideline sets a minimum lot of 5.5 by 19.8 metres (18 by 65 feet) for a medium-cost terrace house of two to three storeys, and Majlis Bandaraya Johor Bahru (MBJB) uses the same 18 by 65 feet for an intermediate unit.</li>
+  <li><strong>The front:</strong> both guidelines ask for a front setback of at least 6.1 metres (20 feet).</li>
+  <li><strong>Light and air:</strong> the Uniform Building By-Laws 1984 ask every room for windows of at least 10% of its floor area, with at least half of that able to let air through.</li>
+  <li><strong>Shared walls:</strong> an opening in a party wall needs the written consent of the owners of the properties concerned.</li>
+</ul>
+<p>This guide covers landed terrace houses in Peninsular Malaysia, with Johor Bahru as the example. For the permits to renovate or extend, see our guides to <a href="/blog/house-renovation-malaysia">house renovation permits</a> and <a href="/blog/house-extension-malaysia">house extensions</a>.</p>
+
+<h2>What makes a terrace house</h2>
+<p>The Uniform Building By-Laws define a terrace house as a residential building designed as a single dwelling unit and forming part of a row of at least three such buildings. A wall that separates two buildings belonging to different owners is a <em>party wall</em>.</p>
+<p>That shape sets the design brief. An intermediate unit has a neighbour on each side, so daylight and breeze can reach it only through the front, the back and the roof. A corner unit also has one open side, which can take windows along its length.</p>
+
+<h2>The lot: what the planning guidelines set</h2>
+<p>The national Housing Planning Guideline (<em>Garis Panduan Perancangan Perumahan</em>) and MBJB's own housing guideline set these standards for terrace housing:</p>
+<ul>
+  <li><strong>Lot size:</strong> at least 5.5 by 19.8 metres (18 by 65 feet) for a medium-cost terrace house of two to three storeys (national guideline). MBJB sets 18 by 65 feet for an intermediate unit of two or three storeys, and 38 by 65 feet for a unit beside a road reserve.</li>
+  <li><strong>Front setback:</strong> at least 6.1 metres (20 feet) in both, and 6.1 metres (20 feet) on the side of a corner unit that faces a road.</li>
+  <li><strong>Car porch:</strong> the national guideline keeps the front end of the car porch at least 3.05 metres (10 feet) from the front boundary.</li>
+  <li><strong>Height:</strong> both allow terrace houses of up to three storeys.</li>
+</ul>
+<p><strong>A worked example:</strong> take the 20-foot front setback off an 18 by 65 foot lot and at most 45 feet of depth is left for the house, two and a half times its width, before the rear-lane rules and your council's other conditions. Every room on each floor has to share that long, narrow strip.</p>
+
+<h2>The four problems of a narrow terrace house</h2>
+<ul>
+  <li><strong>A dark middle.</strong> Rooms in the middle of the plan, often the staircase and the dining area, sit far from the front and back windows.</li>
+  <li><strong>Still air.</strong> With no side windows, air has to cross the full depth of the house to move.</li>
+  <li><strong>Heat.</strong> The roof and the front and back walls take the sun, and the upper floor sits right under the roof.</li>
+  <li><strong>A crowded front.</strong> The car porch, the gate, shoes and bins all compete for the setback area.</li>
+</ul>
+
+<h2>Design moves that work</h2>
+<h3>Bring light in from above</h3>
+<p>A skylight over the staircase, or an open air well in the middle of the plan, gives the centre of the house its own daylight. Where an air well is provided, the by-laws set its size: for a building of up to two storeys, at least 7 square metres and at least 2.5 metres wide in any direction. An air well that serves only bathrooms and toilets may be smaller: 3.5 square metres and 2 metres wide.</p>
+<h3>Let air cross the house</h3>
+<p>Line up openings at the front and the back, keep the ground floor open where you can, and put high windows or vents at the top of the stair so warm air can leave. Every room still needs windows of at least 10% of its floor area, with openings for the free passage of air of at least half of that (5% of the floor area). Every bathroom or toilet needs openings of at least 0.2 square metres.</p>
+<h3>Keep open spaces open</h3>
+<p>Many owners later roof over the back yard or an air well for extra space. Where that open space was provided to meet the by-laws, by-law 31 says no one may alter it or roof over it without the council's written approval, and the council can order the roof removed.</p>
+<h3>Use the facade as shade</h3>
+<p>The front facade is the face the street sees, and the one where design can do the most. Overhangs, screens and recessed windows can shade the rooms behind it and keep them private from the road.</p>
+<h3>Respect the party walls</h3>
+<p>Making or leaving an opening in a party wall, for example to join two units, needs the written consent of the owners of the properties concerned and must follow the by-laws; the by-laws as first gazetted also ask for the council's consent. When the opening is no longer used, it must be closed up and bonded back into the wall. For works near your neighbours, see our <a href="/blog/house-extension-malaysia">house extension guide</a>.</p>
+
+<h2>Examples from our terrace projects</h2>
+<ul>
+  <li><a href="/project/iconic-terrace/">The Iconic Terrace</a>, Johor Bahru: the challenge was to lift a standardised terrace house into a distinctive home without compromising livability or construction efficiency. The answer came through facade detailing, generous interior volumes and a refined material palette.</li>
+  <li><a href="/project/sutera-terrace/">Sutera Terrace Corner</a>, Johor Bahru (its living room is pictured above): a corner unit designed to make the most of its plot, with expansive glazing and open-plan living areas that had to stay practical and comfortable in Malaysia's tropical climate.</li>
+</ul>
+
+<h2>How we design a terrace house</h2>
+<p>At HIDI Lau Architect, we study the site, the surrounding environment, the way you live, the flow between spaces, natural light, ventilation, materials and long-term use before we shape the design. On a terrace lot, that study decides where the light and the breeze come in, and how the rooms line up between the front and the back. See our <a href="/services/architectural-design/">architectural design service</a>, and our <a href="/services/interior-design/">interior design service</a> if you are keeping the shell and reworking the inside.</p>
+<p>For who may submit your plans to the council, read <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a></p>
+
+<h2>Questions to settle before you renovate or rebuild</h2>
+<ul>
+  <li>Is your house an intermediate unit or a corner unit, and which way does the front face?</li>
+  <li>Which rooms are dark or hot today, and at what time of day?</li>
+  <li>Has the back yard or an air well already been roofed over, and was it approved?</li>
+  <li>Do you plan any work on or near a party wall?</li>
+  <li>Will you add a floor, extend at the back, or keep the shell and rework the inside?</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+  <li>Jabatan Perancangan Bandar dan Desa Semenanjung Malaysia (now PLANMalaysia): <a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2021-12/GP_Perumahan.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan Perumahan (2014)</a>, sections 8.2.1 (lot size, table 8.1), 8.2.4 (setbacks, table 8.4) and 8.2.5 (height, table 8.8).</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://www.mbjb.gov.my/sites/default/files/2023-02/GARIS%20PANDUAN%20PERUMAHAN_GP%20PERANCANGAN%20MBJB.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan: Perumahan</a>, PR 05 Rumah Teres.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984, incorporating amendments up to 2021</a>, by-laws 2, 31, 39, 40 and 86, Local Government Department, KPKT.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2019-06/1a.%20Uniform%20Building%20By-Laws%201984-K.GN_.5178_1984.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984 as gazetted (G.N. 5178/1984)</a>, by-laws 2, 31, 39, 40 and 87, Local Government Department, KPKT.</li>
+</ul>
+<p><em>This guide is general information, not legal advice. What your lot allows depends on your land title, the local plan and your council's current guideline.</em></p>
+`,
+  },
   {
     id: "shop-lot-renovation-malaysia",
     slug: "shop-lot-renovation-malaysia",
