@@ -244,7 +244,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 
 <h2>How we plan an extension</h2>
 <p>HIDI Lau Architect takes on structural renovations and architectural additions for landed homes, including bungalows, semi-detached homes and link houses. On an extension, our <a href="/services/architectural-design/">architectural design</a> work starts with site analysis and design feasibility, then space planning, floor plans and elevations, and coordination between the design, the structure and the authority requirements. Our <a href="/services/authority-submissions/">authority submissions</a> work runs alongside: preparing the submission drawings, coordinating the other consultants the submission needs, liaising with the council where required, and follow-up and revisions when they are needed.</p>
-<p>The bedroom pictured above is from <a href="/project/iconic-terrace/">The Iconic Terrace</a>, a terrace house in Johor Bahru transformed into a distinctive modern home, with its architecture, facade and interior designed by our studio.</p>
+<p>The bedroom pictured above is from <a href="/project/iconic-terrace/">The Iconic Terrace</a>, a terrace house in Johor Bahru transformed into a distinctive modern home, with its architecture, facade and interior designed by our studio. If you are extending a terrace house, our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace house design</a> explains the setbacks, air wells and party wall rules that also limit what you can add.</p>
 
 <h2>Questions to settle before you extend</h2>
 <ul>
@@ -605,7 +605,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <p>Getting the approval first is cheaper and faster than putting things right later.</p>
 
 <h2>How we handle renovations</h2>
-<p>HIDI Lau Architect takes on structural renovations, architectural additions and interior transformations for landed homes, including bungalows, semi-detached homes and link houses. <a href="/project/iconic-terrace/">The Iconic Terrace</a> in Johor Bahru, pictured above, is one of them: a terrace house transformed into a distinctive modern home with striking facade detailing, generous interior volumes and a refined material palette, with the architecture, facade and interior designed by our studio.</p>
+<p>HIDI Lau Architect takes on structural renovations, architectural additions and interior transformations for landed homes, including bungalows, semi-detached homes and link houses. <a href="/project/iconic-terrace/">The Iconic Terrace</a> in Johor Bahru, pictured above, is one of them: a terrace house transformed into a distinctive modern home with striking facade detailing, generous interior volumes and a refined material palette, with the architecture, facade and interior designed by our studio. For the lot rules, by-laws and design moves that shape a terrace house, see our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace house design</a>.</p>
 <p>On a renovation, our <a href="/services/authority-submissions/">authority submissions</a> work runs alongside the design: preparing the submission drawings, coordinating the other consultants the submission needs, liaising with the council where required, and follow-up and revisions when they are needed. Because the design and the submissions are planned together, the renovation you approve on paper is one the council can approve too.</p>
 
 <h2>Questions to settle before you renovate</h2>
