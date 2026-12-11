@@ -10,6 +10,30 @@ import { getBlogPostingSchema } from "@/lib/schema";
 import { getLocalGuide } from "@/data/guides";
 import { trackWhatsAppClick, WHATSAPP_LINK } from "@/lib/whatsapp";
 
+// The article body styles, shared by both halves of a guide split around the WhatsApp prompt.
+const PROSE_CLASS = `prose prose-sm max-w-none
+                prose-headings:font-light prose-headings:tracking-[0.15em] prose-headings:uppercase prose-headings:text-foreground
+                prose-h2:text-base prose-h2:mt-10 prose-h2:mb-4
+                prose-h3:text-sm prose-h3:mt-8 prose-h3:mb-3
+                prose-p:text-muted-foreground prose-p:leading-8 prose-p:font-light prose-p:text-xs
+                prose-strong:text-foreground prose-strong:font-medium
+                prose-ul:text-muted-foreground prose-ul:text-xs prose-ul:leading-8
+                prose-ol:text-muted-foreground prose-ol:text-xs prose-ol:leading-8
+                prose-li:marker:text-muted-foreground
+                prose-img:w-full prose-img:my-8
+                prose-a:text-foreground prose-a:underline-offset-4
+                prose-blockquote:border-l-foreground prose-blockquote:text-muted-foreground prose-blockquote:font-light prose-blockquote:italic`;
+
+// Splits article HTML just before its nth <h2>; returns one part when there are fewer sections.
+const splitBeforeSection = (html: string, n: number): string[] => {
+  let idx = -1;
+  for (let i = 0; i < n; i++) {
+    idx = html.indexOf("<h2", idx + 1);
+    if (idx === -1) return [html];
+  }
+  return [html.slice(0, idx), html.slice(idx)];
+};
+
 // A closing paragraph per post that links readers on to the page that answers their next question.
 type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
@@ -360,23 +384,36 @@ const BlogDetail = () => {
               {post.excerpt}
             </p>
           )}
-          {post.content && (
-            <div
-              className="prose prose-sm max-w-none
-                prose-headings:font-light prose-headings:tracking-[0.15em] prose-headings:uppercase prose-headings:text-foreground
-                prose-h2:text-base prose-h2:mt-10 prose-h2:mb-4
-                prose-h3:text-sm prose-h3:mt-8 prose-h3:mb-3
-                prose-p:text-muted-foreground prose-p:leading-8 prose-p:font-light prose-p:text-xs
-                prose-strong:text-foreground prose-strong:font-medium
-                prose-ul:text-muted-foreground prose-ul:text-xs prose-ul:leading-8
-                prose-ol:text-muted-foreground prose-ol:text-xs prose-ol:leading-8
-                prose-li:marker:text-muted-foreground
-                prose-img:w-full prose-img:my-8
-                prose-a:text-foreground prose-a:underline-offset-4
-                prose-blockquote:border-l-foreground prose-blockquote:text-muted-foreground prose-blockquote:font-light prose-blockquote:italic"
-              dangerouslySetInnerHTML={{ __html: post.content }}
-            />
-          )}
+          {post.content && (() => {
+            // Local guides get a WhatsApp prompt before their third section, so a reader
+            // who is planning a project does not have to reach the end to ask.
+            const parts = localGuide ? splitBeforeSection(post.content, 3) : [post.content];
+            return (
+              <>
+                <div className={PROSE_CLASS} dangerouslySetInnerHTML={{ __html: parts[0] }} />
+                {parts.length > 1 && (
+                  <>
+                    <aside className="my-10 border-y border-border py-8">
+                      <p className="text-xs leading-8 text-muted-foreground font-light">
+                        Planning your own project? Send us a message and talk it through with our architect.
+                      </p>
+                      <a
+                        href={WHATSAPP_LINK}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => trackWhatsAppClick("guide_mid")}
+                        className="mt-4 inline-flex items-center gap-3 border border-foreground px-6 py-3 text-[10px] tracking-[0.25em] uppercase text-foreground hover:bg-foreground hover:text-background transition-colors duration-300"
+                      >
+                        WhatsApp our architect
+                        <ArrowUpRight size={12} />
+                      </a>
+                    </aside>
+                    <div className={PROSE_CLASS} dangerouslySetInnerHTML={{ __html: parts[1] }} />
+                  </>
+                )}
+              </>
+            );
+          })()}
           {(() => {
             const next = NEXT_STEPS[post.slug || ""] || DEFAULT_NEXT_STEP;
             return (
