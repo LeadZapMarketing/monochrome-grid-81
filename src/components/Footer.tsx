@@ -134,6 +134,10 @@ const Footer = () => {
         <span className="text-[10px] tracking-[0.15em] text-white">
           Hidi Lau Architect © 2026 All Rights Reserved
         </span>
+        <span className="text-[10px] tracking-[0.15em] text-white/60 mx-3" aria-hidden="true">|</span>
+        <Link to="/privacy-notice/" className="text-[10px] tracking-[0.15em] text-white hover:text-white/70 transition-colors">
+          Privacy Notice
+        </Link>
       </div>
     </footer>
   );

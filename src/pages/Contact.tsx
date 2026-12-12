@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { ArrowUpRight, MapPin, Phone, Mail } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import Header from "@/components/Header";
@@ -367,8 +368,15 @@ const Contact = () => {
                   </div>
 
                   <div className="pt-2">
-                    <p className="text-[11px] leading-relaxed text-muted-foreground mb-4">
+                    <p className="text-[11px] leading-relaxed text-muted-foreground mb-2">
                       After Submitting, Our Team will review your project detail and contact you for more information.
+                    </p>
+                    <p className="text-[11px] leading-relaxed text-muted-foreground mb-4">
+                      We use these details to reply to your enquiry and discuss your project. See our{" "}
+                      <Link to="/privacy-notice/" className="underline underline-offset-2 hover:text-foreground">
+                        Privacy Notice (Notis Privasi)
+                      </Link>
+                      .
                     </p>
                     <Button
                       type="submit"

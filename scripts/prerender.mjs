@@ -16,6 +16,7 @@ const routes = [
   "/services/authority-submissions/",
   "/services/craftsmanship/",
   "/contact/",
+  "/privacy-notice/",
   "/project/ritz-carlton-langkawi/",
   "/project/rabbit-hole-kl/",
   "/project/courtyard-house/",

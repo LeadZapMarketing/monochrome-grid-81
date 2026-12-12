@@ -36,6 +36,7 @@ const architecturalDesign = lazyPage(() => import("./pages/services/Architectura
 const interiorDesign = lazyPage(() => import("./pages/services/InteriorDesign"));
 const authoritySubmissions = lazyPage(() => import("./pages/services/AuthoritySubmissions"));
 const craftsmanship = lazyPage(() => import("./pages/services/Craftsmanship"));
+const privacyNotice = lazyPage(() => import("./pages/PrivacyNotice"));
 const notFound = lazyPage(() => import("./pages/NotFound"));
 
 export const About = about.Page;
@@ -48,6 +49,7 @@ export const ArchitecturalDesign = architecturalDesign.Page;
 export const InteriorDesign = interiorDesign.Page;
 export const AuthoritySubmissions = authoritySubmissions.Page;
 export const PassionateCraftsmanship = craftsmanship.Page;
+export const PrivacyNotice = privacyNotice.Page;
 export const NotFound = notFound.Page;
 
 // Same paths as the routes in App.tsx (trailing slash optional).
@@ -63,6 +65,7 @@ const byPath: [RegExp, () => Promise<unknown>][] = [
   [/^\/services\/interior-design\/?$/, interiorDesign.preload],
   [/^\/services\/authority-submissions\/?$/, authoritySubmissions.preload],
   [/^\/services\/craftsmanship\/?$/, craftsmanship.preload],
+  [/^\/privacy-notice\/?$/, privacyNotice.preload],
 ];
 
 export const preloadRoute = (path: string): Promise<unknown> =>
