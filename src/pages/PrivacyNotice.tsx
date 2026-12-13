@@ -17,7 +17,7 @@ const en: Section[] = [
   {
     heading: "1. Who we are",
     body: [
-      `HIDI Lau Architect ("we", "us", "our"), ${ADDRESS}, collects and uses your personal data when you visit hidilauarchitect.com, send us our contact form, or contact us by WhatsApp, phone or email.`,
+      `HIDI Lau Architect ("we", "us", "our"), ${ADDRESS}, collects and uses your personal data when you visit hidilauarchitect.com, send us a message through our contact form, or contact us by WhatsApp, phone or email.`,
       "We decide how your personal data is used under the Personal Data Protection Act 2010 (PDPA). This notice is given under section 7 of the PDPA, in English and Bahasa Malaysia.",
     ],
   },
