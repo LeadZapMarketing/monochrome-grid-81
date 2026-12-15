@@ -167,9 +167,9 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
       "Building or renovating in Johor Bahru? See when the law requires a registered architect, what an interior designer can do, and how MBJB approval works.",
   },
   "house-renovation-malaysia": {
-    title: "House Renovation Permit Malaysia: Minor Works or Full Plans?",
+    title: "Minor Renovation Permit Malaysia: When Do You Need Plans?",
     description:
-      "Need council approval to renovate your house? See what counts as minor renovation, when an architect must submit plans, and how MBJB handles permits in JB.",
+      "What counts as a minor renovation in Malaysia, when a minor works permit is enough, when an architect must submit plans, and how MBJB handles it in JB.",
   },
   "build-house-on-own-land-malaysia": {
     title: "Building a House on Your Own Land in Malaysia",
