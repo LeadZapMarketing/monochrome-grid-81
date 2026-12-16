@@ -48,6 +48,7 @@ const routes = [
   "/blog/house-extension-malaysia",
   "/blog/shop-lot-renovation-malaysia",
   "/blog/double-storey-terrace-house-malaysia",
+  "/blog/fire-certificate-malaysia",
   // Guides with their own address (a folder, like the service pages)
   "/guides/interior-design-malaysia/",
 ];

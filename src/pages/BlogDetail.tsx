@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "fire-certificate-malaysia": {
+    lead: "Planning a hotel, shop, office or other building with Bomba requirements and want the fire design and the submissions handled with the architecture? See our",
+    links: [
+      { to: "/services/authority-submissions/", label: "authority submissions service" },
+      { to: "/contact/", label: "tell us about your building" },
+    ],
+  },
   "hiring-an-architect-in-johor-bahru": {
     lead: "Planning a home or renovation in Johor Bahru? See how we take a project from brief to approval in our",
     links: [
@@ -156,6 +163,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "fire-certificate-malaysia": {
+    title: "Fire Certificate Malaysia: Which Buildings Need One",
+    description:
+      "Which buildings need a fire certificate (Sijil Perakuan Bomba), how it is applied for and renewed each year, when Bomba needs notice and where design comes in.",
+  },
   "double-storey-terrace-house-malaysia": {
     title: "Double Storey Terrace House Malaysia: Design Rules and Ideas",
     description:

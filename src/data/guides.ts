@@ -9,12 +9,116 @@ import kluangFarmhouse from "@/Archive/Projects/KLUANGRESORTFARMHOUSE/bg_01.jpg"
 import eastMeetsWest from "@/Archive/Projects/emw_01-min.jpg";
 import iconicTerraceBedroom from "@/Archive/Projects/71.jpg";
 import suteraLiving from "@/Archive/Projects/sutera_02-min.jpg";
+import ritzCarlton from "@/Archive/Projects/1211.jpg";
 import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_581814993081392584_n.jpg";
 
 // Journal guides that live in the repo instead of Supabase. They render instantly
 // (no fetch), so the prerendered page carries the full article.
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
+  {
+    id: "fire-certificate-malaysia",
+    slug: "fire-certificate-malaysia",
+    createdAt: "2026-12-16T12:00:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Authority Submissions",
+    image: ritzCarlton,
+    title: "Fire Certificate (Sijil Perakuan Bomba) in Malaysia: Which Buildings Need One and How Design Affects It",
+    seoTitle: "Fire Certificate Malaysia: Which Buildings Need One",
+    excerpt:
+      "A fire certificate (Sijil Perakuan Bomba, FC) is the yearly certificate Bomba issues for designated premises. Which buildings need one, how it is applied for and renewed, what changes need notice, and where the building's design comes in.",
+    content: `
+<h2>The short answer</h2>
+<p>A fire certificate (FC, <em>Sijil Perakuan Bomba</em>) is issued by the Fire and Rescue Department of Malaysia (Bomba) under the Fire Services Act 1988 (Act 341). In short:</p>
+<ul>
+  <li>only <strong>designated premises</strong> need one: buildings whose use and size are listed in a government order, such as larger hotels, hospitals, offices, shops and factories;</li>
+  <li>a house lived in as a single private home does not need one, and nor does a place used mainly for public worship;</li>
+  <li>the certificate is <strong>renewed every year</strong>, and the owner commits an offence if designated premises have no certificate in force;</li>
+  <li>most of what Bomba checks, such as escape routes, fire walls, sprinklers and alarms, is decided when the building is designed, long before anyone applies.</li>
+</ul>
+<p>This guide covers Peninsular Malaysia and the federal fire law.</p>
+
+<h2>A fire certificate is not the CCC's fire safety certificate</h2>
+<p>Two different Bomba documents are easy to mix up:</p>
+<ul>
+  <li><strong>The fire safety certificate for the CCC.</strong> When a new building is finished, the Certificate of Completion and Compliance (CCC) needs a certificate of fire safety from Bomba, attached to Forms G8 and G9. Residential buildings up to 18 metres high do not need it. This happens once, at completion. Read more in our <a href="/blog/certificate-of-completion-and-compliance-malaysia">guide to the CCC</a>.</li>
+  <li><strong>The fire certificate (FC).</strong> This is for designated premises while they are in use, and it is renewed every year for as long as the premises stay designated.</li>
+</ul>
+<p>So a new hotel, for example, deals with Bomba during design and construction, at completion, and then every year once it is open.</p>
+
+<h2>Which buildings need a fire certificate</h2>
+<p>Section 27 of Act 341 lets the Director General of Fire and Rescue decide, by an order published in the Gazette, which uses, sizes or locations of premises are designated. That order is the Fire Services (Designated Premises) Order 1998, amended in 2020. It lists premises by use, with a size for each: designated premises include, for example, hospitals, hotels, factories, office buildings and shops that meet its criteria. A small shop or office is usually below the sizes in the order; a large one may not be.</p>
+<p>Three more points from the Act:</p>
+<ul>
+  <li>if one part of a building is designated, the rest of the building is treated as part of the designated premises (section 27(2));</li>
+  <li>premises used solely or mainly for public religious worship, and a house occupied as a single private dwelling, do not need a fire certificate (section 28(3));</li>
+  <li>even for those, the Director General can order periodic inspections and give directions if there is a fire hazard (section 28(3)).</li>
+</ul>
+<p>Because the sizes depend on the use, the floor area and the number of storeys or rooms, check the current order, or ask Bomba, before you assume your building is in or out.</p>
+
+<h2>How the certificate is applied for and renewed</h2>
+<p>Under section 29 of the Act:</p>
+<ol>
+  <li>the owner, the occupier or the person managing the premises applies to the Director General in the prescribed form;</li>
+  <li>Bomba may ask for plans of the premises and other details within a set time, and the application is treated as withdrawn if they are not sent;</li>
+  <li>Bomba inspects the premises, and issues the certificate, with conditions if it sees fit, when it is satisfied the fire-fighting equipment and fire safety installations are adequate for the building's use;</li>
+  <li>if they are not adequate, Bomba serves a notice saying what must be done, and by when, before the certificate can be issued.</li>
+</ol>
+<p>The certificate must be renewed every year (section 28(2)). Since 2018 the Act has also required the owner, occupier or manager of designated premises to set up a fire safety organisation for the building (section 27A). In October 2026 Bomba said that from 1 April 2027, designated premises will have to appoint a fire safety manager and fire safety officers. Owners will get six to 18 months to prepare, depending on when their certificate expires. If Bomba refuses a certificate or imposes conditions you disagree with, you can appeal in writing to the Minister within 21 days (section 34).</p>
+
+<h2>Changing a building that holds a certificate</h2>
+<p>A renovation can make fire safety facilities inadequate, for example by blocking an escape route or moving partitions away from the sprinklers. That is why section 32(2) requires the occupier to give Bomba notice <em>before</em> starting a material change to premises that hold a fire certificate. Starting without notice is an offence.</p>
+<p>If Bomba finds the change would make the facilities inadequate, it tells the occupier what steps to take, and once they are taken it amends the certificate or issues a new one (section 32(3)). For what else a commercial renovation needs, read our <a href="/blog/shop-lot-renovation-malaysia">guide to shop lot renovation</a>.</p>
+
+<h2>Where the design comes in</h2>
+<p>Most of what decides a fire certificate is fixed long before the application. Part VII (fire safety installation requirements) and Part VIII (fire alarm and extinguishment systems) of the Uniform Building By-Laws 1984 set the fire rules for a building's design, and Bomba is one of the technical agencies in the council approval process:</p>
+<ul>
+  <li><strong>Building plans.</strong> The building plans, drawn by the architect, carry the passive fire design: compartments, fire-rated walls and doors, escape routes and staircases.</li>
+  <li><strong>Fire services plans.</strong> Under by-law 245(2), the plans, drawings and calculations of all fire-fighting installations must be submitted to Bomba and approved before work starts. The council's One Stop Centre manual (OSC 3.0 Plus) has the submitting person send Bomba a detailed fire services plan, covering passive and active fire protection and mechanical ventilation, after the main approvals and before the stage inspections during construction.</li>
+  <li><strong>Completion.</strong> The certificate of fire safety for the CCC (Forms G8 and G9), as above.</li>
+</ul>
+<p>A building whose fire safety was planned into the layout from the first sketch reaches each of these steps with fewer changes, and is better prepared for its yearly renewal once it is in use.</p>
+
+<h2>What happens without one</h2>
+<p>Under section 33 of the Act, as amended in 2018, if designated premises have no fire certificate in force, the owner commits an offence, with a fine of up to RM50,000, up to five years' jail, or both.</p>
+<p>Bomba is enforcing this. In June 2025 its deputy director-general (operations) said that of 9,321 designated premises nationwide, only 5,801 (62.2%) held a valid fire certificate, and that its efforts to improve enforcement include the ePremis platform and digital inspections and monitoring.</p>
+
+<h2>How we handle the submissions</h2>
+<p>At HIDI Lau Architect, authority submissions are a service of their own, run alongside the design, so the rules that apply, fire safety among them, are part of the drawings from the start. The service covers:</p>
+<ol>
+  <li>preparing the submission drawings;</li>
+  <li>coordinating the other consultants the project needs;</li>
+  <li>building plan submission support;</li>
+  <li>liaising with the local authority where required;</li>
+  <li>a compliance review based on your project's requirements;</li>
+  <li>the documents for the approval process;</li>
+  <li>guidance on the rules that apply;</li>
+  <li>follow-up and revisions when they are needed.</li>
+</ol>
+<p>Our own work includes hospitality projects: for The Ritz-Carlton Langkawi, our team's work over six years covered architecture, interior design and material specification. Hotels are one of the uses the designated premises order lists.</p>
+
+<h2>Questions to settle early</h2>
+<ul>
+  <li>Will the building, or any part of it, be designated premises under the current order?</li>
+  <li>If it already holds a fire certificate, has Bomba been given notice of the changes you plan?</li>
+  <li>Who will prepare the fire services plans, and when will they go to Bomba?</li>
+  <li>Who in your organisation will be responsible for the yearly renewal and the fire safety organisation?</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+  <li>Laws of Malaysia: <a href="https://fkt.utm.my/jkkp/wp-content/uploads/sites/198/2023/04/Act-341-Fire-Services-Act-1988.pdf" target="_blank" rel="noopener noreferrer">Fire Services Act 1988 (Act 341)</a>, online updated text as at 1 October 2018, sections 27, 27A, 28, 29, 32, 33 and 34 (copy hosted by Universiti Teknologi Malaysia), and the <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20341.pdf" target="_blank" rel="noopener noreferrer">2009 reprint</a>, Attorney General's Chambers.</li>
+  <li>Bomba: <a href="https://www.bomba.gov.my/images/05-penerbitan/akta-perkhidmatan/Act-A1764-Fire-Services-Amendment-Act-2025.pdf" target="_blank" rel="noopener noreferrer">Fire Services (Amendment) Act 2025 (Act A1764)</a>, which does not change the sections above.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984</a>, by-laws 25 and 245 and Parts VII and VIII, Local Government Department, KPKT.</li>
+  <li>KPKT: <a href="https://osc3plus.kpkt.gov.my/announcement/retrieveFile/81" target="_blank" rel="noopener noreferrer">Manual OSC 3.0 Plus</a> (Bomba's detailed fire services plan).</li>
+  <li>Skrine, advocates and solicitors: <a href="https://www.skrine.com/insights/alerts/november-2020/fire-safety-requirements-enhanced" target="_blank" rel="noopener noreferrer">Fire Safety Requirements Enhanced</a> (6 November 2020).</li>
+  <li>IPM, fire engineering consultants: <a href="https://ipm.my/wp-content/uploads/2024/05/Does-Your-Building-Require-a-Fire-Certifcate-FC.pdf" target="_blank" rel="noopener noreferrer">Does Your Building Require a Fire Certificate (FC)?</a> (27 May 2024).</li>
+  <li>The Star: <a href="https://www.thestar.com.my/news/nation/2025/06/04/only-622-of-designated-premises-have-valid-fire-certs-says-bomba" target="_blank" rel="noopener noreferrer">Only 62.2% of designated premises have valid Fire Certs, says Bomba</a> (4 June 2025), and Kosmo: <a href="https://www.kosmo.com.my/2025/06/04/3520-premis-belum-miliki-sijil-perakuan-bomba/" target="_blank" rel="noopener noreferrer">3,520 premis belum miliki Sijil Perakuan Bomba</a> (4 June 2025).</li>
+  <li>Bernama, via Newswav: <a href="https://newswav.com/article/nearly-9-500-buildings-across-malaysia-must-appoint-fire-safety-managers-fr-A2610_R8p4dD" target="_blank" rel="noopener noreferrer">Nearly 9,500 buildings across Malaysia must appoint fire safety managers from April 2027, Bomba D-G says</a> (6 October 2026).</li>
+</ul>
+<p><em>This guide is general information, not legal advice. Whether your building is designated, and what Bomba requires of it, depends on the current order, your building and Bomba's own assessment.</em></p>
+`,
+  },
   {
     id: "double-storey-terrace-house-malaysia",
     slug: "double-storey-terrace-house-malaysia",
