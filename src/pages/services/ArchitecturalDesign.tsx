@@ -154,7 +154,11 @@ const ArchitecturalDesign = () => {
               <Link to="/blog/architect-fees-malaysia" className="underline underline-offset-4 hover:text-foreground">
                 architect fees in Malaysia
               </Link>{" "}
-              explains how the fee scale works.
+              explains how the fee scale works (also in{" "}
+              <Link to="/blog/yuran-arkitek-malaysia" lang="ms" className="underline underline-offset-4 hover:text-foreground">
+                Bahasa Malaysia
+              </Link>
+              ).
             </p>
           </div>
 

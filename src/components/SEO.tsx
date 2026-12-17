@@ -11,12 +11,15 @@ interface SEOProps {
   // Trail below Home, ending with this page, e.g. [{ name: "Services", path: "/services/" }].
   // Paths are written exactly as their canonical URLs (with or without the trailing slash).
   breadcrumbs?: { name: string; path: string }[];
+  lang?: string; // the page's language for <html lang>; English unless a guide says otherwise
+  // The same page in each language, including this one, as root-relative paths: hreflang links.
+  alternates?: { lang: string; path: string }[];
 }
 
 const SITE_URL = "https://hidilauarchitect.com";
 const DEFAULT_IMAGE = "https://hidilauarchitect.com/logo.png";
 
-const SEO = ({ title, description, path, image, type = "website", schema, trailingSlash = true, breadcrumbs }: SEOProps) => {
+const SEO = ({ title, description, path, image, type = "website", schema, trailingSlash = true, breadcrumbs, lang = "en", alternates }: SEOProps) => {
   // Normalize: strip any leading/trailing slashes from the page-supplied path,
   // then build a single, canonical trailing-slash URL. Prevents "//" (when path
   // already ends in "/") and a missing slash (when it doesn't).
@@ -37,10 +40,16 @@ const SEO = ({ title, description, path, image, type = "website", schema, traili
     : null;
 
   return (
-    <Helmet>
+    <Helmet htmlAttributes={{ lang }}>
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
+      {alternates?.map((alt) => (
+        <link key={alt.lang} rel="alternate" hrefLang={alt.lang} href={`${SITE_URL}${alt.path}`} />
+      ))}
+      {alternates?.some((alt) => alt.lang === "en") && (
+        <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}${alternates.find((alt) => alt.lang === "en")!.path}`} />
+      )}
       <meta property="og:site_name" content="HIDI LAU ARCHITECT" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />

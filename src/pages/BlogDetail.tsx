@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "yuran-arkitek-malaysia": {
+    lead: "Mahu arkitek berdaftar membawa rumah anda dari taklimat hingga CCC, dengan fi dan peringkat bayaran dipersetujui secara bertulis dahulu? Lihat",
+    links: [
+      { to: "/services/architectural-design/", label: "perkhidmatan reka bentuk seni bina kami" },
+      { to: "/contact/", label: "ceritakan projek anda kepada kami" },
+    ],
+  },
   "fire-certificate-malaysia": {
     lead: "Planning a hotel, shop, office or other building with Bomba requirements and want the fire design and the submissions handled with the architecture? See our",
     links: [
@@ -163,6 +170,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "yuran-arkitek-malaysia": {
+    title: "Kos Arkitek Malaysia: Cara Kira Yuran Ikut Skala Fi LAM",
+    description:
+      "Berapa yuran arkitek di Malaysia? Cara skala fi minimum LAM dikira: 10% kos kerja sehingga RM500,000 bagi rumah, contoh kiraan dan lima peringkat bayaran.",
+  },
   "fire-certificate-malaysia": {
     title: "Fire Certificate Malaysia: Which Buildings Need One",
     description:
@@ -227,6 +239,28 @@ const DEFAULT_NEXT_STEP: NextStep = {
     { to: "/contact/", label: "get in touch with our studio" },
   ],
 };
+
+// The page's own words around a guide, in the guide's language.
+const UI = {
+  en: {
+    by: "By",
+    allArticles: "All Articles",
+    back: "Back to Journal",
+    midPrompt: "Planning your own project? Send us a message and talk it through with our architect.",
+    whatsapp: "WhatsApp our architect",
+    or: "or",
+    dateLocale: "en-GB",
+  },
+  ms: {
+    by: "Oleh",
+    allArticles: "Semua Artikel",
+    back: "Kembali ke Jurnal",
+    midPrompt: "Sedang merancang projek anda sendiri? Hantar mesej kepada kami dan bincangkannya dengan arkitek kami.",
+    whatsapp: "WhatsApp arkitek kami",
+    or: "atau",
+    dateLocale: "ms-MY",
+  },
+} as const;
 
 const BlogDetail = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -309,6 +343,8 @@ const BlogDetail = () => {
   const description = searchMeta?.description || post.excerpt || `${post.title} — HIDI Lau Architect Journal`;
   // Repo guides import their cover from the build, so it comes as a root-relative path.
   const image = post.image?.startsWith("/") ? `https://hidilauarchitect.com${post.image}` : post.image;
+  const lang = post.lang === "ms" ? "ms" : "en";
+  const t = UI[lang];
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
@@ -324,6 +360,7 @@ const BlogDetail = () => {
           author: post.author,
           datePublished: postDate,
           dateModified: getPostModified(post),
+          inLanguage: post.lang,
         })}
         trailingSlash={pagePath.endsWith("/")}
         breadcrumbs={[
@@ -332,6 +369,8 @@ const BlogDetail = () => {
         ]}
         image={image}
         type="article"
+        lang={lang}
+        alternates={post.alternates?.length ? [{ lang, path: pagePath }, ...post.alternates] : undefined}
       />
       <Header />
       <main className="flex-1">
@@ -347,7 +386,7 @@ const BlogDetail = () => {
                 )}
                 {postDate && (
                   <time dateTime={postDate} className="text-[9px] tracking-[0.2em] text-muted-foreground">
-                    {new Date(postDate).toLocaleDateString("en-GB", {
+                    {new Date(postDate).toLocaleDateString(t.dateLocale, {
                       day: "numeric",
                       month: "long",
                       year: "numeric",
@@ -361,13 +400,13 @@ const BlogDetail = () => {
               </h1>
               {post.author && (
                 <p className="text-[10px] tracking-[0.2em] text-muted-foreground mt-3 uppercase">
-                  By {post.author}
+                  {t.by} {post.author}
                 </p>
               )}
             </div>
             <Link to="/blog" className="group flex items-center gap-2 shrink-0">
               <span className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground group-hover:text-foreground transition-colors">
-                All Articles
+                {t.allArticles}
               </span>
               <div className="w-6 h-6 border border-border flex items-center justify-center transition-colors duration-300 group-hover:border-foreground">
                 <ArrowUpRight
@@ -407,7 +446,7 @@ const BlogDetail = () => {
                   <>
                     <aside className="my-10 border-y border-border py-8">
                       <p className="text-xs leading-8 text-muted-foreground font-light">
-                        Planning your own project? Send us a message and talk it through with our architect.
+                        {t.midPrompt}
                       </p>
                       <a
                         href={WHATSAPP_LINK}
@@ -416,7 +455,7 @@ const BlogDetail = () => {
                         onClick={() => trackWhatsAppClick("guide_mid")}
                         className="mt-4 inline-flex items-center gap-3 border border-foreground px-6 py-3 text-[10px] tracking-[0.25em] uppercase text-foreground hover:bg-foreground hover:text-background transition-colors duration-300"
                       >
-                        WhatsApp our architect
+                        {t.whatsapp}
                         <ArrowUpRight size={12} />
                       </a>
                     </aside>
@@ -434,7 +473,7 @@ const BlogDetail = () => {
                 <Link to={next.links[0].to} className="text-foreground underline underline-offset-4">
                   {next.links[0].label}
                 </Link>
-                , or{" "}
+                , {t.or}{" "}
                 <Link to={next.links[1].to} className="text-foreground underline underline-offset-4">
                   {next.links[1].label}
                 </Link>
@@ -450,7 +489,7 @@ const BlogDetail = () => {
               onClick={trackWhatsAppClick}
               className="mt-8 inline-flex items-center gap-3 border border-foreground px-6 py-3 text-[10px] tracking-[0.25em] uppercase text-foreground hover:bg-foreground hover:text-background transition-colors duration-300"
             >
-              WhatsApp our architect
+              {t.whatsapp}
               <ArrowUpRight size={12} />
             </a>
           )}
@@ -465,7 +504,7 @@ const BlogDetail = () => {
             >
               <div className="w-8 h-px bg-muted-foreground group-hover:w-12 transition-all duration-300" />
               <span className="text-[10px] tracking-[0.3em] uppercase text-muted-foreground group-hover:text-foreground transition-colors">
-                Back to Journal
+                {t.back}
               </span>
             </Link>
           </div>

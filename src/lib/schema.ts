@@ -466,10 +466,12 @@ export const getBlogPostingSchema = (post: {
   author?: string;
   datePublished?: string;
   dateModified?: string;
+  inLanguage?: string;
 }) => ({
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: post.title,
+  ...(post.inLanguage && { inLanguage: post.inLanguage }),
   description: post.description,
   url: post.url,
   mainEntityOfPage: post.url,

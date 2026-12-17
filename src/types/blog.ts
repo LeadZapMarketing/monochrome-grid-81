@@ -13,6 +13,9 @@ export interface BlogPost {
     slug?: string;
     seoTitle?: string; // <title> when the headline is too long for search results
     path?: string; // its own address when the guide does not live at /blog/<slug>, e.g. "/guides/<slug>/"
+    lang?: "en" | "ms" | "zh"; // the guide's language; English when missing
+    // The same guide in other languages, for hreflang, e.g. [{ lang: "en", path: "/blog/architect-fees-malaysia" }]
+    alternates?: { lang: "en" | "ms" | "zh"; path: string }[];
   }
   
   export type BlogCategory = "All" | "设计知识" | "项目故事";

@@ -17,6 +17,118 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
   {
+    id: "yuran-arkitek-malaysia",
+    slug: "yuran-arkitek-malaysia",
+    createdAt: "2026-12-17T12:00:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Architectural Design",
+    image: eastMeetsWest,
+    lang: "ms",
+    alternates: [{ lang: "en", path: "/blog/architect-fees-malaysia" }],
+    title: "Yuran Arkitek di Malaysia: Cara Skala Fi Minimum LAM Dikira",
+    seoTitle: "Kos Arkitek Malaysia: Cara Kira Yuran Ikut Skala Fi LAM",
+    excerpt:
+      "Yuran arkitek di Malaysia tertakluk kepada skala minimum yang ditetapkan oleh undang-undang. Bagi rumah yang direka khas atau kerja ubah suai, fi asas minimum ialah 10% daripada kos kerja sehingga RM500,000, kemudian peratusan yang semakin kecil, dan ia dibayar dalam lima peringkat.",
+    content: `
+<h2>Jawapan ringkas</h2>
+<p>Berapa kos arkitek di Malaysia? Bagi kerja utama reka bentuk dan penyeliaan, bayaran arkitek berdaftar tidak ditentukan sesuka hati. Undang-undang menetapkan had minimumnya:</p>
+<ul>
+  <li><strong>Peraturannya:</strong> skala fi minimum arkitek, iaitu <em>Architects (Scale of Minimum Fees) Rules 2010</em>, yang dibuat oleh Lembaga Arkitek Malaysia (LAM) di bawah Akta Arkitek 1967. Skala ini terpakai sejak 1 Mac 2010.</li>
+  <li><strong>Asas kiraan:</strong> peratusan daripada kos kerja, iaitu kos untuk membina bangunan itu. Skalanya menurun: makin besar projek, makin kecil peratusannya.</li>
+  <li><strong>Rumah:</strong> rumah yang direka khas dan kerja ubah suai berada dalam kategori tertinggi. Fi asas minimumnya ialah 10% daripada kos kerja sehingga RM500,000.</li>
+  <li><strong>Had bawah, bukan had atas:</strong> arkitek tidak boleh mengenakan fi lebih rendah daripada skala ini. Fi yang lebih tinggi, jika wajar kerana kepakaran khas, pengalaman atau kedudukan firma itu, hanya boleh dikenakan dengan persetujuan anda terlebih dahulu.</li>
+</ul>
+<p>Panduan ini menerangkan cara skala itu dikira supaya anda faham cadangan fi yang diberikan oleh arkitek. Ia tentang minimum yang ditetapkan undang-undang, bukan tentang fi kami sendiri. Panduan ini juga ada dalam <a href="/blog/architect-fees-malaysia">bahasa Inggeris</a>.</p>
+
+<h2>Apa maksud "kos kerja"</h2>
+<p>Yuran arkitek dikira sebagai peratusan daripada kos kerja (<em>cost of works</em>). Peraturan itu mentakrifkannya sebagai jumlah kos semua kerja yang direka bentuk atau diperuntukkan untuk menyiapkan bangunan mengikut standard yang dirancang. Angka yang digunakan bergantung pada peringkat projek:</p>
+<ul>
+  <li><strong>Sebelum tender:</strong> anggaran kos terkini yang telah anda terima.</li>
+  <li><strong>Selepas tender:</strong> harga tender terendah yang boleh diterima, ditolak wang peruntukan luar jangka (<em>contingency sum</em>).</li>
+  <li><strong>Selepas kerja siap:</strong> jumlah kontrak, atau kos akhir termasuk kerja ubahan (<em>variation</em>).</li>
+</ul>
+<p>Kos kerja <strong>tidak</strong> termasuk harga tanah, faedah semasa tempoh pembinaan, kos mendapatkan pembiayaan, kos pentadbiran anda sendiri, atau peralatan operasi yang bukan sebahagian tetap daripada bangunan.</p>
+
+<h2>Projek anda dalam kategori mana</h2>
+<p>Peraturan itu membahagikan bangunan kepada tiga kategori mengikut tahap kerumitannya, dan setiap kategori ada skala sendiri:</p>
+<ul>
+  <li><strong>Kategori 1, ciri dan kerumitan luar biasa:</strong> termasuk rumah yang direka khas dan kerja ubah suai.</li>
+  <li><strong>Kategori 2, kerumitan sederhana:</strong> termasuk skim perumahan, rumah kedai, blok flat dan pangsapuri, serta bangunan pejabat.</li>
+  <li><strong>Kategori 3:</strong> bangunan utiliti yang paling ringkas.</li>
+</ul>
+<p>Jadi, rumah keluarga yang direka khusus untuk lot anda, atau kerja ubah suai rumah anda, termasuk dalam kategori 1.</p>
+
+<h2>Skala minimum bagi kategori 1</h2>
+<ul>
+  <li><strong>Sehingga RM500,000:</strong> 10% daripada kos kerja.</li>
+  <li><strong>RM500,001 hingga RM1,000,000:</strong> RM50,000 campur 9.25% daripada kos yang melebihi RM500,000.</li>
+  <li><strong>RM1,000,001 hingga RM2,000,000:</strong> RM96,250 campur 8.5% daripada kos yang melebihi RM1,000,000.</li>
+  <li><strong>RM2,000,001 hingga RM4,000,000:</strong> RM181,250 campur 7.75% daripada kos yang melebihi RM2,000,000.</li>
+</ul>
+<p>Sebagai perbandingan, kategori 2 bermula pada 7.5% bagi kos sehingga RM500,000, dan kategori 3 pada 5% bagi kos sehingga RM1,000,000.</p>
+
+<h2>Contoh kiraan</h2>
+<p>Katakan anda membina rumah yang direka khas dengan kos kerja RM800,000 (kategori 1):</p>
+<ul>
+  <li>RM50,000 bagi RM500,000 yang pertama;</li>
+  <li>campur 9.25% daripada baki RM300,000, iaitu RM27,750;</li>
+  <li><strong>fi asas minimum: RM77,750</strong>, lebih kurang 9.7% daripada kos kerja.</li>
+</ul>
+<p>Pertubuhan Akitek Malaysia (PAM) menerbitkan jadual kiraan segera (<em>ready reckoner</em>) yang memberi angka yang sama: RM50,000 bagi RM500,000, RM77,750 bagi RM800,000, RM96,250 bagi RM1 juta dan RM181,250 bagi RM2 juta.</p>
+<p>Ini contoh had minimum undang-undang, bukan sebut harga. Fi sebenar untuk projek anda dinyatakan dalam cadangan bertulis daripada arkitek anda.</p>
+
+<h2>Apa yang termasuk dalam fi asas, dan bila ia dibayar</h2>
+<p>Fi asas meliputi lima fasa kerja. Peraturan itu menetapkan bahagian fi yang perlu dibayar apabila setiap fasa siap:</p>
+<ol>
+  <li><strong>Reka bentuk skematik (15%):</strong> mendapatkan taklimat dan keperluan anda, lakaran reka bentuk, anggaran kos pertama dan, jika perlu, permohonan kebenaran merancang.</li>
+  <li><strong>Pembangunan reka bentuk (30%):</strong> memperincikan reka bentuk supaya perunding lain boleh mula bekerja, serta lukisan kerja yang dihantar untuk kelulusan pelan bangunan.</li>
+  <li><strong>Dokumentasi kontrak (25%):</strong> lukisan terperinci, dokumen tender, penilaian tender dan penyediaan kontrak pembinaan.</li>
+  <li><strong>Pelaksanaan dan pengurusan kontrak (25%):</strong> memberi arahan kepada kontraktor, memeriksa kerja di tapak dan mengeluarkan perakuan siap kerja (<em>certificate of practical completion</em>).</li>
+  <li><strong>Penyiapan akhir (5%):</strong> Perakuan Siap dan Pematuhan (CCC), lukisan siap bina (<em>as-built</em>), perakuan pembaikan kecacatan dan akaun muktamad.</li>
+</ol>
+<p>Dalam contoh RM800,000 tadi, bayaran mengikut fasa ialah RM11,662.50, RM23,325, RM19,437.50, RM19,437.50 dan RM3,887.50. Arkitek juga boleh menuntut bayaran setiap bulan atau pada selang masa yang dipersetujui, asalkan jumlahnya pada akhir setiap fasa sama dengan bahagian ini.</p>
+<p>Jika arkitek dilantik hanya untuk dua fasa terakhir (mengambil alih projek yang sudah direka oleh orang lain), fi bagi kedua-dua fasa itu dinaikkan sebanyak 30%.</p>
+
+<h2>Caj di luar fi asas</h2>
+<ul>
+  <li><strong>Perbelanjaan yang dituntut balik:</strong> cetakan dan salinan lukisan, kurier dan pos yang anda minta, perjalanan dan penginapan, serta iklan tender. Anda menerima satu set dokumen secara percuma pada setiap fasa.</li>
+  <li><strong>Perunding lain:</strong> arkitek menasihatkan perunding lain yang diperlukan oleh projek anda dan menyelaraskan kerja mereka. Kecuali dipersetujui sebaliknya, anda sendiri yang melantik dan membayar mereka.</li>
+  <li><strong>Perkhidmatan sampingan dan tambahan:</strong> kerja di luar fasa asas. Reka bentuk dalaman ialah perkhidmatan sampingan (<em>supplementary</em>) dengan minimumnya sendiri, iaitu 10% daripada kos kerjanya. Reka bentuk landskap (15%) dan pengurusan projek (3.5%) pula ialah perkhidmatan tambahan (<em>additional</em>) dengan minimum masing-masing.</li>
+  <li><strong>Cukai:</strong> sebarang cukai perkhidmatan ke atas perkhidmatan arkitek dikenakan kepada anda.</li>
+</ul>
+
+<h2>Jika projek terhenti</h2>
+<p>Jika projek dibatalkan atau ditangguhkan, arkitek dibayar penuh bagi fasa yang telah siap dan sebahagian bagi fasa yang sedang berjalan. Fi arkitek juga tidak dikurangkan walaupun kontraktor membayar anda penalti atau ganti rugi tertentu (LAD) kerana kelewatan.</p>
+
+<h2>Pastikan fi dipersetujui secara bertulis</h2>
+<p>Di bawah <em>Architects Rules 1996</em>, arkitek hanya boleh bersetuju untuk memberi perkhidmatan mengikut skala fi minimum, syarat pelantikan LAM dan memorandum perjanjian standardnya, melainkan Lembaga meluluskan sebaliknya. Arkitek juga mesti mendapatkan persetujuan bertulis anda terhadap fi itu dalam tempoh 60 hari selepas memaklumkannya kepada anda. Mintalah fi, skop perkhidmatan dan jadual bayaran secara bertulis sebelum kerja bermula.</p>
+<p>Untuk rumah yang kecil, Pelukis Pelan Bangunan berdaftar (<em>Building Draughtsman</em>) ialah pilihan lain dengan asas fi yang berbeza. Panduan <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a> (dalam bahasa Inggeris) menerangkan projek yang boleh dikemukakan oleh setiap satu.</p>
+
+<h2>Cara kami bekerja dalam setiap fasa</h2>
+<p>Di HIDI Lau Architect, fasa awal mengikut proses di halaman <a href="/services/architectural-design/">perkhidmatan reka bentuk seni bina</a> kami: analisis tapak dan kebolehlaksanaan reka bentuk, perancangan ruang dan susun atur, hala tuju konsep reka bentuk, pelan lantai dan pandangan sisi (<em>elevation</em>), penambahbaikan reka bentuk berdasarkan maklum balas anda, pemilihan bahan dan fasad, perancangan fungsi untuk kegunaan harian, serta penyelarasan antara reka bentuk, struktur dan keperluan pihak berkuasa. Perkhidmatan <a href="/services/authority-submissions/">penyerahan pelan kepada pihak berkuasa</a> kami kemudian membawa pelan itu sehingga diluluskan oleh majlis, dan fasa akhir ditutup dengan CCC.</p>
+<p>Foto di atas ialah <a href="/project/east-meets-west/">The East Meets West</a>, sebuah rumah di Johor Bahru. Kami mereka bentuk keseluruhan ruang dalamannya, termasuk kerja kayu dan perabot terbina yang dibuat khas (<em>bespoke joinery</em>).</p>
+
+<h2>Soalan untuk ditanya sebelum melantik arkitek</h2>
+<ul>
+  <li>Adakah arkitek ini berdaftar dengan LAM, dan adakah firmanya amalan perunding seni bina yang berdaftar?</li>
+  <li>Projek saya dalam kategori mana, dan berapakah kos kerja yang digunakan untuk mengira fi sekarang?</li>
+  <li>Perkhidmatan mana yang termasuk dalam fi asas, dan mana yang sampingan atau tambahan (reka bentuk dalaman, landskap)?</li>
+  <li>Perunding lain apa yang saya perlukan, dan siapa yang melantik serta membayar mereka?</li>
+  <li>Bilakah setiap bayaran perlu dibuat, dan perbelanjaan apa yang dituntut balik di luar fi?</li>
+</ul>
+<p>Sedang merancang untuk <a href="/blog/build-house-on-own-land-malaysia">membina rumah di atas tanah sendiri</a> atau <a href="/blog/house-renovation-malaysia">mengubah suai rumah</a>? Kedua-dua panduan itu (dalam bahasa Inggeris) menerangkan kelulusan yang diperlukan langkah demi langkah.</p>
+
+<h2>Sumber</h2>
+<ul>
+  <li>Lembaga Arkitek Malaysia (LAM): <a href="https://www.lam.gov.my/my-assets/docs/actRules/LAM%20-%20Architects-Scale%20of%20Minimum%20Fees-Rule%202010.pdf" target="_blank" rel="noopener noreferrer">Architects (Scale of Minimum Fees) Rules 2010, P.U.(A) 53/2010</a>, kaedah 1, 2, 3, 4, 8 hingga 12, 23, 24, 25, 27, 29, 30 dan Jadual.</li>
+  <li>Lembaga Arkitek Malaysia (LAM): <a href="https://www.lam.gov.my/my-assets/docs/actRules/Architect%20Rules%201996%20-%20Amendment%202022.pdf" target="_blank" rel="noopener noreferrer">Architects Rules 1996, termasuk pindaan sehingga Oktober 2022</a>, kaedah 29 dan Jadual Ketiga, Bahagian Satu, perenggan 2, 4 dan 7.</li>
+  <li>Pertubuhan Akitek Malaysia (PAM): <a href="https://www.pam.org.my/images/resources/practice_notes/Ready_Reckoner_fee-prac_notes.pdf" target="_blank" rel="noopener noreferrer">Ready Reckoner for Architects Fee, PAM Practice Notes 2-2020 (Oktober 2020)</a>.</li>
+  <li>Lembaga Arkitek Malaysia (LAM): <a href="https://www.lam.gov.my/my-assets/docs/actRules/architects_act_1967_incorparating_amendments_up_to_february_2015.pdf_-_final.pdf" target="_blank" rel="noopener noreferrer">Akta Arkitek 1967 (Akta 117)</a>, seksyen 4(1)(d) dan 35.</li>
+</ul>
+<p><em>Panduan ini ialah maklumat umum tentang skala fi minimum, bukan nasihat undang-undang atau sebut harga. Fi untuk projek anda dinyatakan dalam cadangan dan perjanjian bertulis daripada arkitek anda.</em></p>
+`,
+  },
+  {
     id: "fire-certificate-malaysia",
     slug: "fire-certificate-malaysia",
     createdAt: "2026-12-16T12:00:00Z",
@@ -380,6 +492,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     author: "HIDI Lau Architect",
     tags: "Architectural Design",
     image: eastMeetsWest,
+    alternates: [{ lang: "ms", path: "/blog/yuran-arkitek-malaysia" }],
     title: "Architect Fees in Malaysia: How the LAM Minimum Fee Scale Works",
     seoTitle: "Architect Fees Malaysia: How the Minimum Fee Scale Works",
     excerpt:
@@ -393,7 +506,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><strong>A house:</strong> an individually designed house and renovation works are in the highest category. The minimum basic fee is 10% of the cost of works up to RM500,000.</li>
   <li><strong>The floor, not the ceiling:</strong> an architect may not charge less than the scale. A higher fee, where justified by the practice's special expertise, experience or standing, is allowed only with the client's prior agreement.</li>
 </ul>
-<p>This guide explains how the scale works so you can read an architect's fee proposal. It is about the law's minimum, not about our own fees.</p>
+<p>This guide explains how the scale works so you can read an architect's fee proposal. It is about the law's minimum, not about our own fees. It is also available in Bahasa Malaysia: <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>.</p>
 
 <h2>What "cost of works" means</h2>
 <p>The fee is a percentage of the cost of works, which the rules define as the total cost of everything designed or allowed for to complete the building to its intended standard. Which figure is used depends on the stage:</p>
