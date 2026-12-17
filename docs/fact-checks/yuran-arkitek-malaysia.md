@@ -64,4 +64,25 @@
 - No market-range percentages from blogs; no repeated-unit discount (r.23(3)); no named consultant types as a rule fact; LAM Circular 1/2024 not used.
 
 ## Chief of Staff fact-check
-- (pending)
+- Round 1 (17 Dec 2026): FIX on three Malay wordings, all figures and rules correct; the Chief said making the three changes word for word is a PASS without sending it back.
+  - Claim 8: "anggaran kos terkini yang telah anda terima" → "yang telah anda persetujui" (rule 4: estimate accepted by the client). Done.
+  - Google description: "10% ... bagi rumah" → "bagi rumah yang direka khas" (only individually designed houses and renovation are category 1). Done, word for word.
+  - Authority submissions sentence: "membawa pelan itu sehingga diluluskan oleh majlis" → "menguruskan pelan itu melalui proses kelulusan majlis" (no promise of approval). Done.
+- Checked by Chief of Staff 2026-12-17: PASS (on the three fixes above, made word for word)
+- ✓ 1, 2: made by LAM under the Act (also s.35), in force since 1 March 2010.
+- ✓ 3, 4, 5: sliding percentage; category 1 includes individually designed houses and renovation works; 10% up to RM500,000.
+- ✓ 6: rule 3, including the client's prior agreement to higher fees.
+- ✓ 7, 9: rule 2, what the cost of works includes and leaves out.
+- ✓ 10, 11, 12: the three categories, every band, the 7.5% and 5% starting rates.
+- ✓ 15, 16, 18, 19: five phases; 15/30/25/25/5%; monthly billing; +30% for the last two phases only.
+- ✓ 20, 23: rule 30, expenses, one free set, service tax.
+- ✓ 22: interior design "sampingan" 10%; landscape (15%) and project management (3.5%) "tambahan".
+- ✓ 24, 25: rules 23(7) and 29.
+- ✓ 13, 14: PAM ready reckoner RM50,000, RM77,750 (9.72%), RM96,250, RM181,250.
+- ✓ 17: five amounts recalculated, sum RM77,750.
+- ✓ 21, 26, 27: Architects Rules 1996 r.29(1), Third Schedule Part One paras 2, 4, 7 (60 days).
+- ✓ 28: Architects Rules 1996 Part V.
+- ✓ 31: Act s.24 (LAM copy to February 2015).
+- ✓ 29, 30: live service page lists the same 8 steps; live project page shows a JB home with full interior design and bespoke joinery.
+- ✓ Still current: LAM's Act and Rules page still lists the 2010 fee rules; no newer scale found (gazette itself not checked).
+- ✓ Page: titles match the content; structured data sets the language and uses the firm as author; client-only items present.

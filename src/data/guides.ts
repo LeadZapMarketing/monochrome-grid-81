@@ -43,7 +43,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <h2>Apa maksud "kos kerja"</h2>
 <p>Yuran arkitek dikira sebagai peratusan daripada kos kerja (<em>cost of works</em>). Peraturan itu mentakrifkannya sebagai jumlah kos semua kerja yang direka bentuk atau diperuntukkan untuk menyiapkan bangunan mengikut standard yang dirancang. Angka yang digunakan bergantung pada peringkat projek:</p>
 <ul>
-  <li><strong>Sebelum tender:</strong> anggaran kos terkini yang telah anda terima.</li>
+  <li><strong>Sebelum tender:</strong> anggaran kos terkini yang telah anda persetujui.</li>
   <li><strong>Selepas tender:</strong> harga tender terendah yang boleh diterima, ditolak wang peruntukan luar jangka (<em>contingency sum</em>).</li>
   <li><strong>Selepas kerja siap:</strong> jumlah kontrak, atau kos akhir termasuk kerja ubahan (<em>variation</em>).</li>
 </ul>
@@ -105,7 +105,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <p>Untuk rumah yang kecil, Pelukis Pelan Bangunan berdaftar (<em>Building Draughtsman</em>) ialah pilihan lain dengan asas fi yang berbeza. Panduan <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a> (dalam bahasa Inggeris) menerangkan projek yang boleh dikemukakan oleh setiap satu.</p>
 
 <h2>Cara kami bekerja dalam setiap fasa</h2>
-<p>Di HIDI Lau Architect, fasa awal mengikut proses di halaman <a href="/services/architectural-design/">perkhidmatan reka bentuk seni bina</a> kami: analisis tapak dan kebolehlaksanaan reka bentuk, perancangan ruang dan susun atur, hala tuju konsep reka bentuk, pelan lantai dan pandangan sisi (<em>elevation</em>), penambahbaikan reka bentuk berdasarkan maklum balas anda, pemilihan bahan dan fasad, perancangan fungsi untuk kegunaan harian, serta penyelarasan antara reka bentuk, struktur dan keperluan pihak berkuasa. Perkhidmatan <a href="/services/authority-submissions/">penyerahan pelan kepada pihak berkuasa</a> kami kemudian membawa pelan itu sehingga diluluskan oleh majlis, dan fasa akhir ditutup dengan CCC.</p>
+<p>Di HIDI Lau Architect, fasa awal mengikut proses di halaman <a href="/services/architectural-design/">perkhidmatan reka bentuk seni bina</a> kami: analisis tapak dan kebolehlaksanaan reka bentuk, perancangan ruang dan susun atur, hala tuju konsep reka bentuk, pelan lantai dan pandangan sisi (<em>elevation</em>), penambahbaikan reka bentuk berdasarkan maklum balas anda, pemilihan bahan dan fasad, perancangan fungsi untuk kegunaan harian, serta penyelarasan antara reka bentuk, struktur dan keperluan pihak berkuasa. Perkhidmatan <a href="/services/authority-submissions/">penyerahan pelan kepada pihak berkuasa</a> kami kemudian menguruskan pelan itu melalui proses kelulusan majlis, dan fasa akhir ditutup dengan CCC.</p>
 <p>Foto di atas ialah <a href="/project/east-meets-west/">The East Meets West</a>, sebuah rumah di Johor Bahru. Kami mereka bentuk keseluruhan ruang dalamannya, termasuk kerja kayu dan perabot terbina yang dibuat khas (<em>bespoke joinery</em>).</p>
 
 <h2>Soalan untuk ditanya sebelum melantik arkitek</h2>

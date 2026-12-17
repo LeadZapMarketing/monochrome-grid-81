@@ -173,7 +173,7 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
   "yuran-arkitek-malaysia": {
     title: "Kos Arkitek Malaysia: Cara Kira Yuran Ikut Skala Fi LAM",
     description:
-      "Berapa yuran arkitek di Malaysia? Cara skala fi minimum LAM dikira: 10% kos kerja sehingga RM500,000 bagi rumah, contoh kiraan dan lima peringkat bayaran.",
+      "Berapa yuran arkitek di Malaysia? Skala minimum LAM: 10% kos kerja sehingga RM500,000 bagi rumah yang direka khas, contoh kiraan dan lima peringkat bayaran.",
   },
   "fire-certificate-malaysia": {
     title: "Fire Certificate Malaysia: Which Buildings Need One",
