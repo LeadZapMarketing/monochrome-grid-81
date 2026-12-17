@@ -201,9 +201,9 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
       "Building a house on your own land? See what your land title must allow, when you need planning permission, how plans are approved and when you get the CCC.",
   },
   "pam-member-in-architect-industry": {
-    title: "PAM Member vs LAM Registered Architect: What It Means",
+    title: "PAM Membership Explained: PAM vs LAM Registered Architect",
     description:
-      "What does PAM membership mean for an architect in Malaysia, how is it different from LAM registration, and why should it matter when you choose one?",
+      "What PAM membership means in Malaysia, how it differs from LAM registration, how an architect becomes a PAM corporate member, and why it matters when you hire one.",
   },
   "design-and-build-your-dream-house": {
     title: "How an Architect Takes Your Building From Concept to Handover",
