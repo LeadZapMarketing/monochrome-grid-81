@@ -158,7 +158,11 @@ const ArchitecturalDesign = () => {
               <Link to="/blog/yuran-arkitek-malaysia" lang="ms" className="underline underline-offset-4 hover:text-foreground">
                 Bahasa Malaysia
               </Link>
-              ).
+              ). Prefer to read about us in Malay? See{" "}
+              <Link to="/arkitek-johor-bahru/" lang="ms" className="underline underline-offset-4 hover:text-foreground">
+                Arkitek di Johor Bahru
+              </Link>
+              .
             </p>
           </div>
 
