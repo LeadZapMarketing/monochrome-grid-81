@@ -56,4 +56,13 @@
 
 ## Chief of Staff
 - Round 1, 18 Dec 2026: FIX on claims 21 and 23 (Langkawi credited as the firm's design). Both rewritten with the Chief's wording; claim 14 source corrected to s.70(21) for supervision; S7 now the current LAM register. All other claims ✓.
-- Round 2: (waiting)
+- Round 2, 18 Dec 2026: approval.
+
+Checked by Chief of Staff 18 Dec 2026: PASS
+- ✓ 23 Projects paragraph: Kluang Resort Farmhouse and The Rabbit Hole KL match project data and live pages; Langkawi matches the About page ("heavily involved"); the firm is no longer credited with the resort's design; the Rabbit Hole KL link loads.
+- ✓ 21 FAQ 5 fixed; FAQ structured data carries the fix.
+- ✓ 14 s.70(20) for the CCC and s.70(21) for supervision; page text right.
+- ✓ 11, FAQ 1 register source https://www.lam.gov.my/architect.
+- ✓ 1-10, 12, 13, 15-20, 22 checked in round 1 against the seven sources and the live site.
+- ✓ Title, Google description, alt text, structured data, only-the-client content, byline, internal links.
+- Limits (not blocking): principal's LAM register entry rests on the client's About page; PAM Silver Award 2019 confirmed on the client's own pages only.
