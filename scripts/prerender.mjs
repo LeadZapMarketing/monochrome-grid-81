@@ -12,6 +12,7 @@ const routes = [
   "/about/",
   "/services/",
   "/services/architectural-design/",
+  "/arkitek-johor-bahru/",
   "/services/interior-design/",
   "/services/authority-submissions/",
   "/services/craftsmanship/",

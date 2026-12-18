@@ -33,6 +33,7 @@ const project = lazyPage(() => import("./pages/ProjectDetail"));
 const blog = lazyPage(() => import("./pages/Blog"));
 const blogDetail = lazyPage(() => import("./pages/BlogDetail"));
 const architecturalDesign = lazyPage(() => import("./pages/services/ArchitecturalDesign"));
+const arkitekJohorBahru = lazyPage(() => import("./pages/ArkitekJohorBahru"));
 const interiorDesign = lazyPage(() => import("./pages/services/InteriorDesign"));
 const authoritySubmissions = lazyPage(() => import("./pages/services/AuthoritySubmissions"));
 const craftsmanship = lazyPage(() => import("./pages/services/Craftsmanship"));
@@ -46,6 +47,7 @@ export const ProjectDetail = project.Page;
 export const BlogPost = blog.Page;
 export const BlogDetail = blogDetail.Page;
 export const ArchitecturalDesign = architecturalDesign.Page;
+export const ArkitekJohorBahru = arkitekJohorBahru.Page;
 export const InteriorDesign = interiorDesign.Page;
 export const AuthoritySubmissions = authoritySubmissions.Page;
 export const PassionateCraftsmanship = craftsmanship.Page;
@@ -62,6 +64,7 @@ const byPath: [RegExp, () => Promise<unknown>][] = [
   [/^\/blog\/?$/, blog.preload],
   [/^\/(blog|guides)\/[^/]+\/?$/, blogDetail.preload],
   [/^\/services\/architectural-design\/?$/, architecturalDesign.preload],
+  [/^\/arkitek-johor-bahru\/?$/, arkitekJohorBahru.preload],
   [/^\/services\/interior-design\/?$/, interiorDesign.preload],
   [/^\/services\/authority-submissions\/?$/, authoritySubmissions.preload],
   [/^\/services\/craftsmanship\/?$/, craftsmanship.preload],

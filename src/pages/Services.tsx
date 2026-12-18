@@ -161,7 +161,12 @@ const Services = () => {
               a new home, renovating an existing property, designing a commercial
               space, or preparing for official approvals, Hidi Lau Architect
               provides a complete approach that balances aesthetics,
-              functionality, compliance, and long-term value.
+              functionality, compliance, and long-term value. In Bahasa
+              Malaysia, see{" "}
+              <Link to="/arkitek-johor-bahru/" lang="ms" className="underline underline-offset-4 hover:text-foreground">
+                Arkitek di Johor Bahru
+              </Link>
+              .
             </p>
           </div>
         </div>

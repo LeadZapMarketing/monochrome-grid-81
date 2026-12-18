@@ -13,6 +13,7 @@ import {
   NotFound,
   PrivacyNotice,
   ArchitecturalDesign,
+  ArkitekJohorBahru,
   InteriorDesign,
   AuthoritySubmissions,
   PassionateCraftsmanship,
@@ -41,6 +42,7 @@ const App = () => (
         <Route path="/services/interior-design/" element={<InteriorDesign />} />
         <Route path="/services/authority-submissions/" element={<AuthoritySubmissions />} />
         <Route path="/services/craftsmanship/" element={<PassionateCraftsmanship />} />
+        <Route path="/arkitek-johor-bahru/" element={<ArkitekJohorBahru />} />
         <Route path="/privacy-notice/" element={<PrivacyNotice />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
