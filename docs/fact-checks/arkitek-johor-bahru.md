@@ -14,7 +14,7 @@
 - S4 JKT/KPKT CCC FAQ: https://jkt.kpkt.gov.my/about-lgd/faqs/certificate-of-completion-and-compliance-ccc-faq
 - S5 Architects (Scale of Minimum Fees) Rules 2010, LAM: https://www.lam.gov.my/my-assets/docs/actRules/LAM%20-%20Architects-Scale%20of%20Minimum%20Fees-Rule%202010.pdf
 - S6 Architects Rules 1996, amendments up to October 2022, LAM: https://www.lam.gov.my/my-assets/docs/actRules/Architect%20Rules%201996%20-%20Amendment%202022.pdf
-- S7 LAM registration check: https://classic.lam.gov.my/registration-check
+- S7 LAM public register of architects: https://www.lam.gov.my/architect (the classic registration-check list links return 404, Chief 18 Dec)
 - C1 Client's own site: src/pages/About.tsx (principal's registration, membership, degrees, experience, Ritz-Carlton Langkawi, Architecture Malaysia)
 - C2 Client's own site: src/data/projects.ts (project titles, places, descriptions, cover photos)
 - C3 Client's own site: src/pages/services/ArchitecturalDesign.tsx processItems (8 steps) and src/pages/services/AuthoritySubmissions.tsx processItems (8 items); Malay wording of the 8 design steps already approved in docs/fact-checks/yuran-arkitek-malaysia.md claim 29
@@ -39,20 +39,21 @@
 | 11 | The title is protected by law and can be checked in LAM's register | S1 s.7; S7 |
 | 12 | Building plans go to the council through a qualified person: architect, professional engineer or registered building draughtsman | S2 s.70(2) and s.3 (qualified person); S3 by-law 3(2) |
 | 13 | KPKT names the architect as the suitable principal submitting person (PSP) for residential projects | S4 ("PSP yang sesuai untuk projek kediaman atau perumahan adalah Arkitek") |
-| 14 | The PSP supervises so the building follows the approved plans and council technical conditions, then issues the CCC when the building is safe and fit to occupy; the CCC is issued by the PSP, not the council | S2 s.70(20); S4 ("bukan Pihak Berkuasa Tempatan"; "selamat dan layak untuk diduduki") |
+| 14 | The PSP supervises so the building follows the approved plans and council technical conditions, then issues the CCC when the building is safe and fit to occupy; the CCC is issued by the PSP, not the council | S2 s.70(20) (CCC by the PSP) and s.70(21) (supervision); S4 ("bukan Pihak Berkuasa Tempatan"; "selamat dan layak untuk diduduki") |
 | 15 | A registered building draughtsman may only submit plans for buildings of not more than two storeys and not more than 300 m² total gross floor area | S1 s.24(5) (approved in the pelukis-pelan guide) |
 | 16 | Buildings above that limit need an architect or professional engineer | S2 s.70(2) + s.3 with S1 s.24(5) (only those three qualified persons; the draughtsman is limited) |
 | 17 | Minimum fees are set by the Architects (Scale of Minimum Fees) Rules 2010, as a percentage of the cost of works | S5 r.23(1)(b) (yuran guide claims 1, 3) |
 | 18 | The architect must get the client's written agreement to the fee | S6 Third Schedule Part One para 7(1) (yuran guide claim 27) |
 | 19 | Submission service: preparing submission drawings, coordinating consultants, building plan submission support, liaison with local authorities where needed, follow-up and revisions when needed | C3 AuthoritySubmissions processItems 1-4 and 8 |
 | 20 | Studio in Taman Pelangi, Johor Bahru (1, Jalan Biru 2, 80400) | C4 |
-| 21 | Projects also in Kluang, Langkawi and Kuala Lumpur | C2 (kluang-resort-farmhouse; ritz-carlton-langkawi, langkawi-kitchen, beach-grill; rabbit-hole-kl) |
+| 21 | FAQ 5 (fixed round 1): "Kami juga mempunyai projek di Kluang dan Kuala Lumpur, dan pengasas kami terlibat dalam The Ritz-Carlton Langkawi." | C2 (kluang-resort-farmhouse; rabbit-hole-kl "designed by Hidi Lau Architect"); C1 ("heavily involved in the Ritz Carlton Langkawi") |
 | 22 | The six JB project cards: Courtyard House (central courtyard, light and cross-ventilation), Iconic Terrace (terrace house, bold facade, generous interiors), Sutera Terrace Corner (corner lot, expansive glazing, open-plan living), Indah Putra Bungalow (clean lines, proportions, bright interiors flowing outdoors), Horizon Hills (premium home in the gated Horizon Hills township, generous spaces, connection to greenery), Eco Sanctuary (tropical landscape, generous overhangs, layered landscaping) | C2 descriptions, rendered in Malay |
-| 23 | "Projek hospitaliti di Langkawi dan Kuala Lumpur" | C2 (Ritz-Carlton Langkawi resort; The Rabbit Hole KL café-bar interior designed by Hidi Lau Architect) |
+| 23 | Fixed round 1: "Di luar Johor Bahru, kami mereka bentuk Kluang Resort Farmhouse di Kluang dan reka bentuk dalaman The Rabbit Hole KL di Kuala Lumpur. Pengasas kami juga terlibat secara mendalam dalam The Ritz-Carlton Langkawi." (no claim that the firm designed the Langkawi work; S6 conduct rule on stating the scope of work claimed) | C2 kluang-resort-farmhouse, rabbit-hole-kl; C1 |
 
 ## Wording notes
 - Malay names as in the approved guides: Lembaga Arkitek Malaysia (LAM), Pertubuhan Akitek Malaysia (PAM, its own spelling), Akta Arkitek 1967, Akta Jalan, Parit dan Bangunan 1974, Undang-Undang Kecil Bangunan Seragam 1984, Perakuan Siap dan Pematuhan (CCC). Rule title kept in English (official title).
 - The Services link labels and the English guides say "(dalam bahasa Inggeris)" where the linked page is in English.
 
 ## Chief of Staff
-- (waiting)
+- Round 1, 18 Dec 2026: FIX on claims 21 and 23 (Langkawi credited as the firm's design). Both rewritten with the Chief's wording; claim 14 source corrected to s.70(21) for supervision; S7 now the current LAM register. All other claims ✓.
+- Round 2: (waiting)

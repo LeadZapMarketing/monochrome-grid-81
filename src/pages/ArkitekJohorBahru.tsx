@@ -87,7 +87,7 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "Adakah anda mengambil projek di luar Johor Bahru?",
     answer:
-      "Studio kami terletak di Taman Pelangi, Johor Bahru. Projek kami juga termasuk di Kluang, Langkawi dan Kuala Lumpur. Beritahu kami lokasi tapak anda semasa menghubungi kami.",
+      "Studio kami terletak di Taman Pelangi, Johor Bahru. Kami juga mempunyai projek di Kluang dan Kuala Lumpur, dan pengasas kami terlibat dalam The Ritz-Carlton Langkawi. Beritahu kami lokasi tapak anda semasa menghubungi kami.",
   },
 ];
 
@@ -366,7 +366,10 @@ const ArkitekJohorBahru = () => {
           <p className={`${body} px-6 md:px-10 py-6 md:py-8`}>
             Di luar Johor Bahru, kami mereka bentuk{" "}
             <Link to="/project/kluang-resort-farmhouse/" className={link}>Kluang Resort Farmhouse</Link>{" "}
-            di Kluang, serta projek hospitaliti di Langkawi dan Kuala Lumpur.
+            di Kluang dan reka bentuk dalaman{" "}
+            <Link to="/project/rabbit-hole-kl/" className={link}>The Rabbit Hole KL</Link>{" "}
+            di Kuala Lumpur. Pengasas kami juga terlibat secara mendalam dalam The
+            Ritz-Carlton Langkawi.
           </p>
         </div>
 
