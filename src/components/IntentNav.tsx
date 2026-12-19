@@ -25,9 +25,9 @@ const intents = [
   },
   {
     number: "04",
-    question: "Need an interior architect?",
-    cta: "About Us",
-    href: "/about/",
+    question: "Need interior design in Johor Bahru?",
+    cta: "Interior Design Service",
+    href: "/services/interior-design/",
     filter: null,
   },
 
