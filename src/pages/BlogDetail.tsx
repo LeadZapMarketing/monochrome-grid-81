@@ -180,6 +180,11 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
     description:
       "Which buildings need a fire certificate (Sijil Perakuan Bomba), how it is applied for and renewed each year, when Bomba needs notice and where design comes in.",
   },
+  "bungalow-house-design-malaysia": {
+    title: "Bungalow House Design Malaysia: Rules, Layout and 3 Examples",
+    description:
+      "Bungalow house design in Malaysia: the setbacks (20 ft front, 10 ft sides and rear), the three-storey limit, by-law room sizes and three of our own bungalows.",
+  },
   "double-storey-terrace-house-malaysia": {
     title: "Double Storey Terrace House Malaysia: Design Rules and Ideas",
     description:

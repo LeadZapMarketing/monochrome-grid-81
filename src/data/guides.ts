@@ -604,7 +604,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     tags: "Architectural Design",
     image: kluangFarmhouse,
     title: "Bungalow House Design in Malaysia: The Rules That Shape Your Floor Plan",
-    seoTitle: "Bungalow House Design Malaysia: Rules That Shape the Plan",
+    seoTitle: "Bungalow House Design Malaysia: Rules, Layout and 3 Examples",
     excerpt:
       "A bungalow design starts with how you live, but the lot and the rules decide what fits: setbacks of about 20 feet at the front and 10 feet at the sides and rear, up to three storeys, and minimum room sizes, ceiling heights and windows set by the building by-laws.",
     content: `
