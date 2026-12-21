@@ -17,6 +17,96 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
   {
+    id: "bina-rumah-atas-tanah-sendiri",
+    slug: "bina-rumah-atas-tanah-sendiri",
+    createdAt: "2026-12-21T14:00:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Authority Submissions",
+    image: indahPutraBungalow,
+    lang: "ms",
+    alternates: [{ lang: "en", path: "/blog/build-house-on-own-land-malaysia" }],
+    title: "Bina Rumah Atas Tanah Sendiri: Kelulusan yang Diperlukan, Langkah demi Langkah",
+    seoTitle: "Bina Rumah Atas Tanah Sendiri: Kelulusan yang Diperlukan",
+    excerpt:
+      "Untuk bina rumah atas tanah sendiri, hak milik tanah mesti membenarkan rumah, anda perlukan kebenaran merancang atau pengecualian, pelan bangunan yang diluluskan dan, apabila siap, CCC. Panduan ini menerangkan setiap kelulusan mengikut urutan dan siapa yang menguruskannya.",
+    content: `
+<h2>Jawapan ringkas</h2>
+<p>Mahu bina rumah atas tanah sendiri? Empat perkara mesti selari sebelum rumah itu boleh dibina dan didiami:</p>
+<ol>
+  <li>kategori dan syarat pada hak milik tanah anda mesti membenarkan rumah;</li>
+  <li>anda perlukan kebenaran merancang, kecuali jika majlis mengecualikan rumah itu;</li>
+  <li>pelan bangunan mesti diluluskan oleh pihak berkuasa tempatan sebelum kerja bermula;</li>
+  <li>apabila rumah siap, ia perlu Perakuan Siap dan Pematuhan (CCC) sebelum sesiapa masuk tinggal.</li>
+</ol>
+<p>Panduan ini untuk Semenanjung Malaysia. Sabah dan Sarawak mempunyai undang-undang tanah dan perancangan mereka sendiri. Panduan ini juga ada dalam <a href="/blog/build-house-on-own-land-malaysia">bahasa Inggeris</a>.</p>
+
+<h2>Langkah 1: Semak apa yang dibenarkan oleh hak milik tanah anda</h2>
+<p>Di bawah Kanun Tanah Negara, tanah di Semenanjung Malaysia diberi salah satu daripada tiga kategori kegunaan tanah: "pertanian", "bangunan" atau "industri". Hak milik anda juga membawa syarat, sama ada yang ditulis pada hak milik itu sendiri (syarat nyata) atau yang tersirat di bawah Kanun (syarat tersirat).</p>
+<ul>
+  <li><strong>Tanah bangunan:</strong> kategori biasa untuk rumah, selagi syarat nyata pada hak milik membenarkan kegunaan kediaman.</li>
+  <li><strong>Tanah pertanian:</strong> Kanun membenarkan tuan tanah, atau orang yang mendiami tanah itu secara sah, membina sebuah rumah kediaman di atasnya. Rumah itu tidak boleh mengambil lebih daripada satu perlima keluasan tanah atau dua hektar, mengikut mana yang lebih kecil, dan syarat nyata pada hak milik tidak boleh menyatakan sebaliknya.</li>
+  <li><strong>Selain itu:</strong> tuan tanah boleh memohon kepada Pihak Berkuasa Negeri di bawah seksyen 124 Kanun untuk mengubah kategori atau syarat tanah (ubah syarat atau tukar syarat). Di Johor, permohonan ini diuruskan oleh Pejabat Tanah dan Galian negeri.</li>
+</ul>
+<p><strong>Tip:</strong> baca kategori dan syarat nyata pada hak milik anda sebelum membayar untuk sebarang kerja reka bentuk. Kedua-duanya menentukan apa yang boleh dibina di atas tanah itu.</p>
+
+<h2>Langkah 2: Kebenaran merancang</h2>
+<p>Di bawah seksyen 19 Akta Perancangan Bandar dan Desa 1976 (Akta 172), tiada sesiapa, selain pihak berkuasa tempatan, boleh memulakan apa-apa pemajuan tanpa kebenaran merancang. "Pemajuan" termasuk kerja bangunan di atas tanah.</p>
+<p>Ada pengecualian penting bagi sebuah rumah. Di bawah garis panduan PLANMalaysia tentang pengecualian kebenaran merancang (ExPA), yang diguna pakai oleh majlis seperti Majlis Bandaraya Johor Bahru, rumah sesebuah baharu yang tidak melebihi 3 tingkat boleh dikecualikan. Contohnya, apabila rumah itu berada di atas lot yang mempunyai suratan hak milik yang sah, di kawasan yang dizonkan untuk perumahan dalam rancangan tempatan, syarat nyata tanah itu ialah kediaman, tapak itu sudah ada jalan masuk dan urusan tanahnya telah selesai, serta tiada kerja memotong atau menambak tanah.</p>
+<p>Dikecualikan atau tidak, rumah itu tetap memerlukan pelan bangunan yang diluluskan (Langkah 3). Arkitek anda akan menyemak dengan majlis laluan mana yang terpakai bagi lot anda.</p>
+
+<h2>Langkah 3: Kelulusan pelan bangunan</h2>
+<p>Di bawah seksyen 70 Akta Jalan, Parit dan Bangunan 1974 (Akta 133), tiada sesiapa boleh mendirikan bangunan tanpa kebenaran bertulis terlebih dahulu daripada pihak berkuasa tempatan. Pelan mesti dikemukakan oleh orang utama yang mengemukakan (<em>principal submitting person</em>, PSP) atau orang yang mengemukakan, iaitu orang yang berkelayakan: arkitek profesional, jurutera profesional atau pelukis pelan bangunan berdaftar. Undang-Undang Kecil Bangunan Seragam 1984 (UBBL) menetapkan cara pelan itu dikemukakan.</p>
+<p>Majlis di Semenanjung Malaysia menerima permohonan ini melalui Pusat Setempat (OSC) masing-masing, yang menyelaraskan permohonan pemajuan yang diperlukan oleh sesuatu projek. Di Johor Bahru, ia ialah Unit Pusat Setempat Majlis Bandaraya Johor Bahru.</p>
+<p>Tidak pasti sama ada pelukis pelan atau arkitek yang patut melukis pelan rumah anda? Panduan <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a> (dalam bahasa Inggeris) menerangkan projek yang boleh dikemukakan oleh setiap satu.</p>
+
+<h2>Langkah 4: Pembinaan yang diselia</h2>
+<p>Pembinaan hanya bermula selepas kelulusan diperoleh. Semasa pembinaan, PSP mesti menyelia kerja supaya rumah itu mengikut pelan yang diluluskan dan syarat teknikal majlis, serta selamat dan layak untuk diduduki. Penyeliaan inilah yang membolehkan PSP memperakui rumah itu apabila ia siap.</p>
+
+<h2>Langkah 5: CCC sebelum anda masuk rumah</h2>
+<p>Perakuan Siap dan Pematuhan (CCC) dikeluarkan oleh PSP, bukan oleh majlis. Panduan CCC Kementerian Perumahan dan Kerajaan Tempatan (KPKT) menyatakan bahawa PSP yang sesuai bagi projek kediaman ialah arkitek.</p>
+<p>Jangan masuk awal. Di bawah seksyen 70(27) Akta 133, menduduki bangunan, atau membenarkan orang lain mendudukinya, tanpa CCC ialah satu kesalahan. Hukumannya denda sehingga RM250,000, penjara sehingga 10 tahun, atau kedua-duanya. Baca lebih lanjut dalam <a href="/blog/certificate-of-completion-and-compliance-malaysia">panduan CCC kami</a> (dalam bahasa Inggeris).</p>
+
+<h2>Cara kami menguruskan penyerahan pelan</h2>
+<p>Di HIDI Lau Architect, penyerahan pelan kepada pihak berkuasa ialah perkhidmatan tersendiri yang berjalan seiring dengan reka bentuk. Bagi rumah di atas tanah sendiri, kerjanya meliputi:</p>
+<ol>
+  <li>penyediaan lukisan untuk penyerahan;</li>
+  <li>penyelarasan dengan perunding lain yang berkaitan;</li>
+  <li>sokongan penyerahan pelan bangunan;</li>
+  <li>berurusan dengan pihak berkuasa tempatan apabila perlu;</li>
+  <li>semakan pematuhan berdasarkan keperluan projek anda;</li>
+  <li>dokumentasi untuk proses kelulusan;</li>
+  <li>panduan tentang peraturan yang terpakai;</li>
+  <li>susulan dan sokongan pindaan apabila diperlukan.</li>
+</ol>
+<p>Oleh sebab reka bentuk dan penyerahan dirancang bersama, rumah yang anda persetujui di atas kertas sudah direka dengan mengambil kira keperluan majlis. Kenali arkitek kami dan projek kami di halaman <a href="/arkitek-johor-bahru/">Arkitek di Johor Bahru</a>, dan lihat cara yuran arkitek dikira dalam <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>.</p>
+<p>Foto di atas ialah <a href="/project/indah-putra/">Indah Putra Bungalow</a>, sebuah rumah banglo di Johor Bahru. Kami mereka bentuk seni binanya dan reka bentuk dalamannya, serta menyelaraskan landskapnya.</p>
+
+<h2>Soalan untuk diselesaikan sebelum bermula</h2>
+<ul>
+  <li>Apakah kategori dan syarat nyata pada hak milik tanah saya?</li>
+  <li>Adakah rumah saya memerlukan kebenaran merancang, atau layak untuk pengecualian majlis?</li>
+  <li>Siapakah PSP yang akan mengemukakan pelan dan mengeluarkan CCC?</li>
+  <li>Adakah urusan tanah perlu diselesaikan dahulu, seperti permohonan tukar syarat?</li>
+</ul>
+
+<h2>Sumber</h2>
+<ul>
+  <li>Undang-undang Malaysia: <a href="https://e-perundangan.pkns.gov.my/img/National%20Land%20Code%20Act%20828.pdf" target="_blank" rel="noopener noreferrer">Kanun Tanah Negara (Akta 828)</a>, seksyen 52 (kategori kegunaan tanah), 115 (syarat tersirat, pertanian) dan 124 (permohonan mengubah kategori atau syarat).</li>
+  <li>Undang-undang Malaysia: <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1684325_BI/Act%20172%20Bersih%20As%20at%201st%20June%202021.pdf" target="_blank" rel="noopener noreferrer">Akta Perancangan Bandar dan Desa 1976 (Akta 172)</a>, seksyen 2 dan 19, Jabatan Peguam Negara.</li>
+  <li>Undang-undang Malaysia: <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20133.pdf" target="_blank" rel="noopener noreferrer">Akta Jalan, Parit dan Bangunan 1974 (Akta 133)</a>, seksyen 3 dan 70, Jabatan Peguam Negara.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Undang-Undang Kecil Bangunan Seragam 1984</a>, undang-undang kecil 2, 3 dan 25, Jabatan Kerajaan Tempatan, KPKT.</li>
+  <li>PLANMalaysia: <a href="https://www.mdkt.gov.my/sites/default/files/1-panduan_pelaksanaan_expa-compressed.pdf" target="_blank" rel="noopener noreferrer">Panduan Pelaksanaan Pengecualian Kebenaran Merancang (ExPA)</a>.</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://www.mbjb.gov.my/sites/default/files/2023-02/PENGENALAN_GARIS%20PANDUAN%20PERANCANGAN%20MAJLIS%20BANDARAYA%20JOHOR%20BAHRU.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan</a> dan <a href="https://www.mbjb.gov.my/sites/default/files/2025-01/Borang%20Senarai%20Semak%20Permohonan%20Kebenaran%20Merancang%202025.pdf" target="_blank" rel="noopener noreferrer">senarai semak permohonan kebenaran merancang (2025)</a>.</li>
+  <li>KPKT: <a href="https://osc3plus.kpkt.gov.my/announcement/retrieveFile/81" target="_blank" rel="noopener noreferrer">Manual OSC 3.0 Plus</a>.</li>
+  <li>Jabatan Kerajaan Tempatan, KPKT: <a href="https://jkt.kpkt.gov.my/about-lgd/faqs/certificate-of-completion-and-compliance-ccc-faq" target="_blank" rel="noopener noreferrer">Soalan lazim Perakuan Siap dan Pematuhan (CCC)</a>.</li>
+  <li>Pejabat Tanah dan Galian Johor: <a href="https://ptj.johor.gov.my/piagam-pelanggan-pembangunan-tanah/" target="_blank" rel="noopener noreferrer">piagam pelanggan, pembangunan tanah</a> (permohonan seksyen 124).</li>
+  <li>Dewan Negeri Selangor: <a href="https://dewan.selangor.gov.my/question/penyelenggaraan-kawasan-rumah-lot/" target="_blank" rel="noopener noreferrer">jawapan bertulis tentang rumah di atas tanah lot</a>.</li>
+  <li>Majlis Bandaraya Seberang Perai: <a href="https://www.mbsp.gov.my/db/kenyataan/2023/jun.pdf" target="_blank" rel="noopener noreferrer">kenyataan media, Jun 2023</a> (hukuman seksyen 70(27)(f)).</li>
+</ul>
+<p><em>Panduan ini ialah maklumat umum, bukan nasihat undang-undang. Apa yang diperlukan oleh tanah dan rumah anda bergantung pada hak milik anda, rancangan tempatan dan majlis anda. Syarat hak milik yang luar biasa sebaiknya disemak dengan pejabat tanah atau peguam.</em></p>
+`,
+  },
+  {
     id: "yuran-arkitek-malaysia",
     slug: "yuran-arkitek-malaysia",
     createdAt: "2026-12-17T12:00:00Z",
@@ -116,7 +206,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li>Perunding lain apa yang saya perlukan, dan siapa yang melantik serta membayar mereka?</li>
   <li>Bilakah setiap bayaran perlu dibuat, dan perbelanjaan apa yang dituntut balik di luar fi?</li>
 </ul>
-<p>Sedang merancang untuk <a href="/blog/build-house-on-own-land-malaysia">membina rumah di atas tanah sendiri</a> atau <a href="/blog/house-renovation-malaysia">mengubah suai rumah</a>? Kedua-dua panduan itu (dalam bahasa Inggeris) menerangkan kelulusan yang diperlukan langkah demi langkah.</p>
+<p>Sedang merancang untuk <a href="/blog/bina-rumah-atas-tanah-sendiri">bina rumah atas tanah sendiri</a> atau <a href="/blog/house-renovation-malaysia">mengubah suai rumah</a> (dalam bahasa Inggeris)? Kedua-dua panduan itu menerangkan kelulusan yang diperlukan langkah demi langkah.</p>
 
 <h2>Sumber</h2>
 <ul>
@@ -853,6 +943,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     author: "HIDI Lau Architect",
     tags: "Authority Submissions",
     image: indahPutraBungalow,
+    alternates: [{ lang: "ms", path: "/blog/bina-rumah-atas-tanah-sendiri" }],
     title: "Building a House on Your Own Land in Malaysia: The Approvals, Step by Step",
     seoTitle: "Building a House on Your Own Land in Malaysia",
     excerpt:
@@ -866,7 +957,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li>your building plans must be approved by the local council before work starts (<em>kelulusan pelan bangunan</em>);</li>
   <li>when the house is finished, it needs a Certificate of Completion and Compliance (CCC) before anyone moves in.</li>
 </ol>
-<p>This guide covers Peninsular Malaysia. Sabah and Sarawak have their own land and planning laws.</p>
+<p>This guide covers Peninsular Malaysia. Sabah and Sarawak have their own land and planning laws. It is also available in Bahasa Malaysia: <a href="/blog/bina-rumah-atas-tanah-sendiri">Bina Rumah Atas Tanah Sendiri</a>.</p>
 
 <h2>Step 1: Check what your land title allows</h2>
 <p>Under the National Land Code, land in Peninsular Malaysia carries one of three categories of land use: "agriculture", "building" or "industry". Your title also carries conditions, some written on the title (express conditions) and some implied by the Code.</p>

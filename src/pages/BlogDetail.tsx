@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "bina-rumah-atas-tanah-sendiri": {
+    lead: "Mahu membina di atas tanah sendiri dengan lukisan, penyerahan pelan dan kelulusan diuruskan oleh arkitek berdaftar? Lihat",
+    links: [
+      { to: "/services/authority-submissions/", label: "perkhidmatan penyerahan pelan kepada pihak berkuasa kami" },
+      { to: "/contact/", label: "ceritakan tentang tanah anda kepada kami" },
+    ],
+  },
   "yuran-arkitek-malaysia": {
     lead: "Mahu arkitek berdaftar membawa rumah anda dari taklimat hingga CCC, dengan fi dan peringkat bayaran dipersetujui secara bertulis dahulu? Lihat",
     links: [
@@ -170,6 +177,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "bina-rumah-atas-tanah-sendiri": {
+    title: "Bina Rumah Atas Tanah Sendiri: Kelulusan yang Diperlukan",
+    description:
+      "Mahu bina rumah atas tanah sendiri? Syarat hak milik tanah, bila perlu kebenaran merancang, kelulusan pelan bangunan oleh majlis dan CCC sebelum masuk rumah.",
+  },
   "yuran-arkitek-malaysia": {
     title: "Kos Arkitek Malaysia: Cara Kira Yuran Ikut Skala Fi LAM",
     description:
