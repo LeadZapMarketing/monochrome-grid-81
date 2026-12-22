@@ -68,8 +68,15 @@
 
 ## Page metadata
 - Title tag: "马来西亚房屋装修指南：准证、图则与建筑师" (20 characters). H1: "马来西亚房屋装修指南：哪些工程要申请准证，什么时候需要建筑师".
-- Description (66 characters): "在马来西亚装修房子要申请准证吗？哪些小工程只需小型工程准证，哪些扩建要由建筑师呈交图则，新山市政厅要什么文件，没有批准就动工会怎样。" (claims #1-#3, #16, #24-#25).
+- Description (72 characters): "在马来西亚装修房子要申请准证吗？哪些小工程只需小型工程准证，哪些扩建要由建筑师等主要提交人呈交图则，新山市政厅要什么文件，没有批准就动工会怎样。" (claims #1-#3, #16, #24-#25).
 - Structured data: BlogPosting (inLanguage zh), author = Organization HIDI Lau Architect.
 
 ## Chief of Staff
-Waiting for the Chief's check.
+Checked by Chief of Staff 2026-12-22: PASS (all eight sources opened 22 Dec 2026, plus the client's code and live site).
+- ✓ 1 MBPJ Q1-Q2; PPj. ✓ 2 MBPJ Q17; MDSB Category A. ✓ 3 MDSB definitions; s.70(2), s.70(20). ✓ 4 The four councils' lists differ. ✓ 5 s.1(2).
+- ✓ 6 s.70(1), AGC and HBA. ✓ 7 s.70(16)(b)(i)-(ii), both texts. ✓ 8 MBPJ Q1. ✓ 9 MDSB Category A. ✓ 10 Category B. ✓ 11 Category C, all six items.
+- ✓ 12 MBPJ Q17. ✓ 13 PPj. ✓ 14 MDSB Category B; PPj definition. ✓ 15 MBJB checklist title. ✓ 16 MBJB items 4, 5, 6, 8, 9, 11, 12. ✓ 17 MBJB item 4.
+- ✓ 18 s.70(2); s.3; UBBL by-law 3(2); KPKT FAQ. ✓ 19 MBPJ Q2. ✓ 20 PPj item 5; MDSB document table. ✓ 21 PPj item 3; MDSB table. ✓ 22 MBPJ Q17.
+- ✓ 23 s.70(20), s.70(21)(a); KPKT FAQ; MDSB. ✓ 24 s.70(11). ✓ 25 s.70(14). ✓ 26 Site FAQ. ✓ 27 Project record and live page. ✓ 28 Process items 1, 2, 4, 8. ✓ 29 Live About page (LAM registered).
+- ✓ Chinese names are faithful translations (no Malaysian Chinese source found that fixes a standard form for the two law names; the page says they are translations). ✓ Six Malay terms. ✓ "Mostly in Malay": five of eight sources. ✓ Title, H1, description, structured data, language links, byline, client-only item, alt text.
+- Small points from the check, applied before publishing: （马来文） added to the MBPJ and CCC FAQ source lines; description now says 建筑师等主要提交人; entry time set to the publishing day.

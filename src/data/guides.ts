@@ -19,7 +19,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   {
     id: "zhuangxiu-malaysia",
     slug: "zhuangxiu-malaysia",
-    createdAt: "2026-12-22T14:00:00Z",
+    createdAt: "2026-12-22T13:00:00Z",
     author: "HIDI Lau Architect",
     tags: "Authority Submissions",
     image: iconicTerrace,
@@ -113,11 +113,11 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <ul>
   <li>马来西亚法律：<a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20133.pdf" target="_blank" rel="noopener noreferrer">Street, Drainage and Building Act 1974 (Act 133)</a>，第1、3和70条，马来西亚总检察署。第70条也刊登于<a href="https://www.hba.org.my/laws/street/partV.htm" target="_blank" rel="noopener noreferrer">全国购屋者协会（HBA）</a>。</li>
   <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984</a>，第2和3条，房屋及地方政府部（KPKT）地方政府局。</li>
-  <li>八打灵再也市政厅（MBPJ）：<a href="https://www.mbpj.gov.my/en/node/1344" target="_blank" rel="noopener noreferrer">Building Control Department FAQ</a>。</li>
+  <li>八打灵再也市政厅（MBPJ）：<a href="https://www.mbpj.gov.my/en/node/1344" target="_blank" rel="noopener noreferrer">Building Control Department FAQ</a>（马来文）。</li>
   <li>沙白安南县议会（MDSB）：<a href="https://www.mdsb.gov.my/images/panduan-ubah-suai-bangunan-mdsb/buku_ubah_suai_bangunan_mdsb_.pdf" target="_blank" rel="noopener noreferrer">Panduan Ubah Suai Bangunan</a>（马来文）。</li>
   <li>布城机构（PPj）：<a href="https://www.ppj.gov.my/storage/prosedur/164/164.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Kerja-Kerja Kecil dan Ubahsuai Bangunan Kediaman</a>（马来文）。</li>
   <li>新山市政厅（MBJB）：<a href="https://www.mbjb.gov.my/sites/default/files/2023-01/Borang%20Senarai%20Semak%20Permohonan%20Pelan%20Permit%20(Kerja%20Ubahsuaian%20Kecil)%20-MBJBOSCUTP2_14_Dec2022%20(1).pdf" target="_blank" rel="noopener noreferrer">小型装修图则准证申请清单</a>（马来文）。</li>
-  <li>房屋及地方政府部（KPKT）地方政府局：<a href="https://jkt.kpkt.gov.my/about-lgd/faqs/certificate-of-completion-and-compliance-ccc-faq" target="_blank" rel="noopener noreferrer">Certificate of Completion and Compliance (CCC) FAQ</a>。</li>
+  <li>房屋及地方政府部（KPKT）地方政府局：<a href="https://jkt.kpkt.gov.my/about-lgd/faqs/certificate-of-completion-and-compliance-ccc-faq" target="_blank" rel="noopener noreferrer">Certificate of Completion and Compliance (CCC) FAQ</a>（马来文）。</li>
 </ul>
 <p><em>本指南只提供一般资讯，不是法律意见。法令的中文名称是翻译，以官方文本为准。您的装修需要什么手续，要看房屋、工程内容和您所在地方政府的现行规定。</em></p>
 `,

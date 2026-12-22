@@ -187,7 +187,7 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
   "zhuangxiu-malaysia": {
     title: "马来西亚房屋装修指南：准证、图则与建筑师",
     description:
-      "在马来西亚装修房子要申请准证吗？哪些小工程只需小型工程准证，哪些扩建要由建筑师呈交图则，新山市政厅要什么文件，没有批准就动工会怎样。",
+      "在马来西亚装修房子要申请准证吗？哪些小工程只需小型工程准证，哪些扩建要由建筑师等主要提交人呈交图则，新山市政厅要什么文件，没有批准就动工会怎样。",
   },
   "bina-rumah-atas-tanah-sendiri": {
     title: "Bina Rumah Atas Tanah Sendiri: Kelulusan yang Diperlukan",
