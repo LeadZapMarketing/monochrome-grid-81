@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "zhuangxiu-malaysia": {
+    lead: "打算扩建或做结构装修，想由注册建筑师处理图则和呈交？请看我们的",
+    links: [
+      { to: "/services/authority-submissions/", label: "图则呈交服务（英文）" },
+      { to: "/contact/", label: "告诉我们您的装修计划" },
+    ],
+  },
   "bina-rumah-atas-tanah-sendiri": {
     lead: "Mahu membina di atas tanah sendiri dengan lukisan, penyerahan pelan dan kelulusan diuruskan oleh arkitek berdaftar? Lihat",
     links: [
@@ -177,6 +184,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "zhuangxiu-malaysia": {
+    title: "马来西亚房屋装修指南：准证、图则与建筑师",
+    description:
+      "在马来西亚装修房子要申请准证吗？哪些小工程只需小型工程准证，哪些扩建要由建筑师呈交图则，新山市政厅要什么文件，没有批准就动工会怎样。",
+  },
   "bina-rumah-atas-tanah-sendiri": {
     title: "Bina Rumah Atas Tanah Sendiri: Kelulusan yang Diperlukan",
     description:
@@ -265,7 +277,8 @@ const UI = {
     back: "Back to Journal",
     midPrompt: "Planning your own project? Send us a message and talk it through with our architect.",
     whatsapp: "WhatsApp our architect",
-    or: "or",
+    or: ", or ",
+    stop: ".",
     dateLocale: "en-GB",
   },
   ms: {
@@ -274,8 +287,19 @@ const UI = {
     back: "Kembali ke Jurnal",
     midPrompt: "Sedang merancang projek anda sendiri? Hantar mesej kepada kami dan bincangkannya dengan arkitek kami.",
     whatsapp: "WhatsApp arkitek kami",
-    or: "atau",
+    or: ", atau ",
+    stop: ".",
     dateLocale: "ms-MY",
+  },
+  zh: {
+    by: "作者：",
+    allArticles: "所有文章",
+    back: "返回文章列表",
+    midPrompt: "正在计划自己的项目？发信息给我们，和我们的建筑师谈谈。",
+    whatsapp: "WhatsApp 我们的建筑师",
+    or: "，或",
+    stop: "。",
+    dateLocale: "zh-CN",
   },
 } as const;
 
@@ -360,7 +384,7 @@ const BlogDetail = () => {
   const description = searchMeta?.description || post.excerpt || `${post.title} — HIDI Lau Architect Journal`;
   // Repo guides import their cover from the build, so it comes as a root-relative path.
   const image = post.image?.startsWith("/") ? `https://hidilauarchitect.com${post.image}` : post.image;
-  const lang = post.lang === "ms" ? "ms" : "en";
+  const lang = post.lang ?? "en";
   const t = UI[lang];
 
   return (
@@ -486,15 +510,16 @@ const BlogDetail = () => {
             const next = NEXT_STEPS[post.slug || ""] || DEFAULT_NEXT_STEP;
             return (
               <p className="mt-12 pt-8 border-t border-border text-xs leading-8 text-muted-foreground font-light">
-                {next.lead}{" "}
+                {next.lead}
+                {lang !== "zh" && " "}
                 <Link to={next.links[0].to} className="text-foreground underline underline-offset-4">
                   {next.links[0].label}
                 </Link>
-                , {t.or}{" "}
+                {t.or}
                 <Link to={next.links[1].to} className="text-foreground underline underline-offset-4">
                   {next.links[1].label}
                 </Link>
-                .
+                {t.stop}
               </p>
             );
           })()}

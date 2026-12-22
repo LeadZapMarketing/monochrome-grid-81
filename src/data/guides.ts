@@ -17,6 +17,112 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
   {
+    id: "zhuangxiu-malaysia",
+    slug: "zhuangxiu-malaysia",
+    createdAt: "2026-12-22T14:00:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Authority Submissions",
+    image: iconicTerrace,
+    lang: "zh",
+    alternates: [{ lang: "en", path: "/blog/house-renovation-malaysia" }],
+    title: "马来西亚房屋装修指南：哪些工程要申请准证，什么时候需要建筑师",
+    seoTitle: "马来西亚房屋装修指南：准证、图则与建筑师",
+    excerpt:
+      "在马来西亚装修房子，动工前通常要先得到地方政府批准。小工程申请小型工程准证；扩建和结构改动要由建筑师或其他主要提交人呈交图则，完工后还要有CCC。",
+    content: `
+<h2>先说答案</h2>
+<p>在马来西亚装修房子，动工前通常要先得到地方政府（市政厅、市议会或县议会）的批准。要办哪一种手续，看您改动什么：</p>
+<ul>
+  <li><strong>不动结构的小工程</strong>，例如更换地板或屋顶的饰面、门或窗，通常申请小型工程准证（<em>permit kerja kecil</em>）。</li>
+  <li><strong>扩建和结构改动</strong>，例如增加楼面面积、加建阁楼或夹层、重做屋顶、拆除并重建部分房屋，需要先批准图则。图则由建筑师或其他主要提交人（PSP）呈交，完工后还要有完工及合格证书（CCC）。</li>
+</ul>
+<p>每个地方政府的分界线不一样，所以请先查清楚您所在地方政府的清单，再聘请装修承包商。本指南适用于马来西亚半岛的有地住宅：排屋、半独立式洋房和独立式洋房。英文版：<a href="/blog/house-renovation-malaysia" hreflang="en">House Renovation in Malaysia</a>。</p>
+
+<h2>法律怎么说</h2>
+<p>根据《1974年道路、沟渠及建筑物法令》（第133号法令）第70(1)条，没有地方政府事先的书面批准，任何人都不可以兴建建筑物。扩建也算“兴建”：第70(16)条列明，加建或更改现有建筑物时，如果涉及新的地基，或在现有的墙或地基上做新的、部分新的或更大的上层结构或屋顶，就视为兴建建筑物。</p>
+<p>地方政府也把这条法律用在装修上。例如，八打灵再也市政厅（MBPJ）说明，没有事先得到批准的加建或装修，或没有按照已批准图则施工的工程，都违反第70条。</p>
+
+<h2>装修准证的三个级别</h2>
+<p>各地方政府的叫法不同，但分法相近。以沙白安南县议会（MDSB）的装修指南为例，工程分为三类：</p>
+<ol>
+  <li><strong>小型工程准证</strong>（<em>Permit Binaan Sementara</em>）：最简单的工程，例如油漆、板材天花板、工厂预制的铁花，以及不超过6.5平方米的地砖或墙砖。</li>
+  <li><strong>装修准证</strong>（<em>Permit Pelan 24 Jam</em>）：例如更改或维修现有的篱笆和围墙、沟渠、会改变房屋外观的饰面、水管、卫浴配件、嵌入式橱柜，以及超过6.5平方米的瓷砖工程。</li>
+  <li><strong>经一站式中心（OSC）批准的图则，加上CCC</strong>：例如增加超过6.5平方米的扩建、新的阁楼或夹层、拆除并重建部分房屋、建造或重建屋顶、建造围墙，或任何影响或可能影响排水和卫生的加建或更改。</li>
+</ol>
+<p>八打灵再也市政厅的分法类似：不改变现有结构的工程申请小型工程准证，业主可以自己申请；在现有结构上加建的工程，则要申请加建和更改图则的批准。</p>
+<p>有些地方更严格。在布城，布城机构（PPj）不允许任何改变房屋外观的装修；加建的结构只可以是木制凉棚，配聚碳酸酯屋顶。</p>
+<p><strong>室内装修也可能需要准证。</strong>沙白安南县议会把水管、卫浴配件和嵌入式橱柜列入装修准证；布城的指南也把室内饰面，以及水管和电线的改动算作装修。</p>
+
+<h2>在新山装修：新山市政厅的小型装修准证</h2>
+<p>在新山，小型装修要通过 OSC 3.0 Plus Online 向新山市政厅（MBJB）提出图则准证申请（<em>Permohonan Pelan Permit, Kerja Ubahsuai Kecil</em>）。它的清单要求：</p>
+<ul>
+  <li>装修图则，由业主和建筑师、注册建筑绘图员或顾问工程师签名，并盖上专业执业印章；</li>
+  <li>正式申请信；</li>
+  <li>最新的门牌税（<em>cukai harta</em>）和地税（<em>cukai tanah</em>）收据，以及地契的副本；</li>
+  <li>现场的彩色照片；</li>
+  <li>房屋的CCC或入伙纸（CF）副本。</li>
+</ul>
+<p>也就是说，在新山，即使是小型装修，也要从一份有专业人士签名的图则开始。</p>
+
+<h2>扩建和结构改动：谁可以呈交图则</h2>
+<p>需要批准图则的工程，按照第133号法令第70(2)条和《1984年统一建筑条例》（UBBL），图则必须由主要提交人或提交人呈交，也就是专业建筑师、专业工程师或注册建筑绘图员。八打灵再也市政厅也提醒业主，在任何建筑工程开始之前，先委任顾问呈交申请。</p>
+<p>除了建筑图则，地方政府还可能要求：</p>
+<ul>
+  <li><strong>结构图。</strong>工程涉及钢筋混凝土或改变原有结构时，布城要求由注册结构工程师核证的结构图和计算书。沙白安南县议会的第三类工程，要有建筑师图则和钢筋混凝土图则。</li>
+  <li><strong>邻居的同意。</strong>工程涉及与邻居相连的部分时，布城要求邻居的不反对信。沙白安南县议会的第二和第三类工程，都要有邻居的同意书。</li>
+  <li><strong>规划许可（如适用）。</strong>八打灵再也市政厅说明，如果工程牵涉规划问题，就要先取得规划许可（<em>kebenaran merancang</em>）。</li>
+</ul>
+
+<h2>完工之后：CCC</h2>
+<p>按照已批准图则进行的装修，由主要提交人监督工程，并在完工后发出完工及合格证书（CCC）。发证的是主要提交人，不是地方政府。详情请看我们的<a href="/blog/certificate-of-completion-and-compliance-malaysia" hreflang="en">CCC指南</a>（英文）。</p>
+
+<h2>没有申请准证就装修，会怎样？</h2>
+<p>根据第133号法令第70(11)条，没有地方政府事先的书面批准就更改建筑物，属于违法，罚款最高RM25,000；地方政府提出申请后，推事庭会下令更改或拆除该建筑物。如果没有被提控，事后才补交图则，第70(14)条规定要先缴付正常收费的五倍至二十倍，地方政府才会接受图则。</p>
+
+<h2>我们怎样处理装修工程</h2>
+<p>HIDI Lau Architect 承接有地住宅的结构装修、建筑加建和室内改造，包括独立式洋房、半独立式洋房和排屋。上图是我们在新山的项目 <a href="/project/iconic-terrace/" hreflang="en">The Iconic Terrace</a>：一间排屋，经过改造后成为有鲜明外观的现代住宅。建筑、外观和室内都由我们设计。</p>
+<p>装修时，我们的<a href="/services/authority-submissions/" hreflang="en">图则呈交服务</a>（英文）和设计同步进行：</p>
+<ul>
+  <li>准备呈交用的图则；</li>
+  <li>协调呈交时需要的其他顾问；</li>
+  <li>有需要时与地方政府沟通；</li>
+  <li>有需要时跟进和修改图则。</li>
+</ul>
+<p>设计和呈交一起规划，地方政府的要求从一开始就纳入设计考虑。</p>
+
+<h2>表格上常见的马来文</h2>
+<p>本指南引用的地方政府清单和指南多数是马来文。里面会看到这几个词：</p>
+<ul>
+  <li><em>Ubah suai</em>：装修、更改</li>
+  <li><em>Tambahan</em>：加建</li>
+  <li><em>Pelan</em>：图则</li>
+  <li><em>Jiran</em>：邻居</li>
+  <li><em>Arkitek</em>：建筑师</li>
+  <li><em>Pelukis pelan berdaftar</em>：注册建筑绘图员</li>
+</ul>
+
+<h2>动工前先问清楚</h2>
+<ul>
+  <li>工程会不会增加楼面面积，或动到结构、屋顶、外观，或与邻居共用的墙？</li>
+  <li>我的地方政府对这类工程要求哪一种准证或批准？</li>
+  <li>谁负责准备图则和签名？谁负责呈交？</li>
+  <li>完工后需不需要CCC？</li>
+</ul>
+
+<h2>资料来源</h2>
+<ul>
+  <li>马来西亚法律：<a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20133.pdf" target="_blank" rel="noopener noreferrer">Street, Drainage and Building Act 1974 (Act 133)</a>，第1、3和70条，马来西亚总检察署。第70条也刊登于<a href="https://www.hba.org.my/laws/street/partV.htm" target="_blank" rel="noopener noreferrer">全国购屋者协会（HBA）</a>。</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984</a>，第2和3条，房屋及地方政府部（KPKT）地方政府局。</li>
+  <li>八打灵再也市政厅（MBPJ）：<a href="https://www.mbpj.gov.my/en/node/1344" target="_blank" rel="noopener noreferrer">Building Control Department FAQ</a>。</li>
+  <li>沙白安南县议会（MDSB）：<a href="https://www.mdsb.gov.my/images/panduan-ubah-suai-bangunan-mdsb/buku_ubah_suai_bangunan_mdsb_.pdf" target="_blank" rel="noopener noreferrer">Panduan Ubah Suai Bangunan</a>（马来文）。</li>
+  <li>布城机构（PPj）：<a href="https://www.ppj.gov.my/storage/prosedur/164/164.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Kerja-Kerja Kecil dan Ubahsuai Bangunan Kediaman</a>（马来文）。</li>
+  <li>新山市政厅（MBJB）：<a href="https://www.mbjb.gov.my/sites/default/files/2023-01/Borang%20Senarai%20Semak%20Permohonan%20Pelan%20Permit%20(Kerja%20Ubahsuaian%20Kecil)%20-MBJBOSCUTP2_14_Dec2022%20(1).pdf" target="_blank" rel="noopener noreferrer">小型装修图则准证申请清单</a>（马来文）。</li>
+  <li>房屋及地方政府部（KPKT）地方政府局：<a href="https://jkt.kpkt.gov.my/about-lgd/faqs/certificate-of-completion-and-compliance-ccc-faq" target="_blank" rel="noopener noreferrer">Certificate of Completion and Compliance (CCC) FAQ</a>。</li>
+</ul>
+<p><em>本指南只提供一般资讯，不是法律意见。法令的中文名称是翻译，以官方文本为准。您的装修需要什么手续，要看房屋、工程内容和您所在地方政府的现行规定。</em></p>
+`,
+  },
+  {
     id: "bina-rumah-atas-tanah-sendiri",
     slug: "bina-rumah-atas-tanah-sendiri",
     createdAt: "2026-12-21T14:00:00Z",
@@ -856,6 +962,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     author: "HIDI Lau Architect",
     tags: "Authority Submissions",
     image: iconicTerrace,
+    alternates: [{ lang: "zh", path: "/blog/zhuangxiu-malaysia" }],
     title: "House Renovation in Malaysia: Which Permit You Need and When an Architect Must Submit",
     seoTitle: "Minor Renovation Permit Malaysia: When Do You Need Plans?",
     excerpt:
@@ -867,7 +974,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><strong>Small works that leave the structure alone</strong>, such as new floor or roof finishes, doors or windows, usually go through the council's minor works permit (<em>permit kerja kecil</em>).</li>
   <li><strong>Extensions and structural changes</strong>, such as more floor area, a loft or mezzanine, a new roof or rebuilding part of the house, need approved plans. The plans are submitted by an architect or another principal submitting person, and the work ends with a Certificate of Completion and Compliance (CCC).</li>
 </ul>
-<p>Each council draws the line in its own way, so check your council's list before you hire a contractor. This guide covers landed houses (terrace, semi-detached and bungalow) in Peninsular Malaysia.</p>
+<p>Each council draws the line in its own way, so check your council's list before you hire a contractor. This guide covers landed houses (terrace, semi-detached and bungalow) in Peninsular Malaysia. It is also available in Chinese: <a href="/blog/zhuangxiu-malaysia" hreflang="zh" lang="zh">马来西亚房屋装修指南</a>.</p>
 
 <h2>What the law says</h2>
 <p>Under section 70(1) of the Street, Drainage and Building Act 1974 (Act 133), no one may erect a building without the local authority's prior written permission. The Act counts an extension as "erecting" a building: under section 70(16), anyone who adds to or alters an existing building in a way that involves new foundations, or a new, partly new or bigger structure or roof on existing walls or foundations, is treated as erecting a building.</p>
