@@ -70,7 +70,7 @@ Page numbers for S5 and S6 below are the numbers printed on the page.
 | N7 | Rumah teres berkongsi dinding dengan rumah sebelah (general knowledge, introduces the section) | - |
 
 - Left out on purpose: MDSB's own fee table (S5 p.8), "cheaper and faster" (opinion), any promise of approval.
-- "Rumah teres" is used for "link house"; "CF (sijil layak menduduki)" for the older certificate.
+- "Rumah teres" is used for "link house"; "CFO (perakuan kelayakan menduduki)" for the older certificate, as in MBJB's list (the Chief's suggestion, applied).
 
 ## Other lines changed with this guide
 - English guide: one sentence now names both the Malay and the Chinese versions. Chinese guide: the Malay version is added next to the English link. Malay fees guide: "mengubah suai rumah (dalam bahasa Inggeris)" now says "renovate rumah" and links to this guide.
@@ -85,4 +85,10 @@ Page numbers for S5 and S6 below are the numbers printed on the page.
 - Structured data: BlogPosting (inLanguage ms), author = Organization HIDI Lau Architect.
 
 ## Chief of Staff
-(waiting for the check)
+Checked by Chief of Staff 2026-12-23: PASS (all eight sources opened 23 Dec 2026, plus the live site; nothing to change).
+- New points: ✓ N1 MDSB p.7 rows 1, 4, 5, 8. ✓ N2 rows 6, 7. ✓ N3 rows 2, 3 and note. ✓ N4 PPj p.6 item 8. ✓ N5 Act 133 s.3 and by-law definitions; fair inference. ✓ N6 MDSB p.6 chart order; PPj p.7. ✓ N7 general knowledge.
+- ✓ 1 MBPJ Q1-Q2; MDSB p.2. ✓ 2 MBPJ Q17. ✓ 3 MDSB p.2, p.5; s.70(2), s.70(20). ✓ 4 The four councils differ. ✓ 5 s.1(2). ✓ 6 s.70(1), AGC and HBA. ✓ 7 s.70(16)(b)(i)-(ii), both copies. ✓ 8 MBPJ Q1.
+- ✓ 9 MDSB p.3. ✓ 10 p.4. ✓ 11 p.5. ✓ 12 MBPJ Q17. ✓ 13 PPj p.4. ✓ 14 MDSB p.4; PPj p.3. ✓ 15 MBJB title. ✓ 16 MBJB items 4, 5, 6, 8, 9, 11, 12. ✓ 17 MBJB item 4.
+- ✓ 18 s.70(2), s.3; by-laws; KPKT FAQ. ✓ 19 MBPJ Q2. ✓ 20 PPj p.6 item 5. ✓ 21 PPj p.5 item 3; MDSB p.7 row 6. ✓ 22 MBPJ Q17. ✓ 23 s.70(20); KPKT FAQ; MDSB p.6. ✓ 24 s.70(11); MDSB p.9. ✓ 25 s.70(14).
+- ✓ 26 Site FAQ. ✓ 27 Project record and live page. ✓ 28 Process items 1, 2, 4, 8. ✓ 29 Same closing as the approved Malay guides.
+- ✓ Title, description, structured data, language links, internal links, client-only item, byline, "Wei Lin" spelling.

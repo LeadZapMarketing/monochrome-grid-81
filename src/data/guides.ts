@@ -70,7 +70,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li>surat permohonan rasmi;</li>
   <li>salinan cukai harta dan cukai tanah terkini, serta geran tanah;</li>
   <li>gambar tapak berwarna;</li>
-  <li>salinan CCC atau CF (sijil layak menduduki) rumah.</li>
+  <li>salinan CCC atau CFO (perakuan kelayakan menduduki) rumah.</li>
 </ul>
 <p>Maknanya, di Johor Bahru, ubah suai kecil pun bermula dengan pelan yang ditandatangani oleh orang yang berkelayakan.</p>
 
