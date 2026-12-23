@@ -17,6 +17,128 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
   {
+    id: "renovate-rumah-malaysia",
+    slug: "renovate-rumah-malaysia",
+    createdAt: "2026-12-23T14:30:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Authority Submissions",
+    image: iconicTerrace,
+    lang: "ms",
+    alternates: [
+      { lang: "en", path: "/blog/house-renovation-malaysia" },
+      { lang: "zh", path: "/blog/zhuangxiu-malaysia" },
+    ],
+    title: "Renovate Rumah di Malaysia: Permit yang Diperlukan dan Bila Perlu Arkitek",
+    seoTitle: "Renovate Rumah di Malaysia: Permit, Pelan dan Dokumen",
+    excerpt:
+      "Sebelum renovate rumah, anda biasanya perlukan kebenaran majlis. Kerja kecil memadai dengan permit; tambahan ruang dan perubahan struktur perlukan pelan yang dikemukakan oleh arkitek atau orang utama yang mengemukakan yang lain, serta CCC apabila siap.",
+    content: `
+<h2>Jawapan ringkas</h2>
+<p>Sebelum renovate rumah di Malaysia, anda biasanya perlu mendapatkan kebenaran pihak berkuasa tempatan (majlis) dahulu. Jenis kebenaran bergantung pada apa yang anda ubah:</p>
+<ul>
+  <li><strong>Kerja kecil yang tidak mengusik struktur</strong>, seperti menukar kemasan lantai atau bumbung, pintu dan tingkap, biasanya memadai dengan permit kerja kecil.</li>
+  <li><strong>Tambahan ruang dan perubahan struktur</strong>, seperti menyambung rumah, menambah loteng, membina semula bumbung atau merobohkan sebahagian rumah, perlukan pelan yang diluluskan. Pelan itu dikemukakan oleh arkitek atau orang utama yang mengemukakan (PSP) yang lain, dan kerja berakhir dengan Perakuan Siap dan Pematuhan (CCC).</li>
+</ul>
+<p>Setiap majlis menetapkan sempadannya sendiri, jadi semak senarai majlis anda sebelum mengupah kontraktor. Panduan ini untuk rumah atas tanah (teres, berkembar dan banglo) di Semenanjung Malaysia. Panduan ini juga ada dalam <a href="/blog/house-renovation-malaysia" hreflang="en">bahasa Inggeris</a> dan <a href="/blog/zhuangxiu-malaysia" hreflang="zh">bahasa Cina</a>.</p>
+
+<h2>Perlukah permit untuk renovate rumah?</h2>
+<p>Ya, bagi kebanyakan kerja. Seksyen 70(1) Akta Jalan, Parit dan Bangunan 1974 (Akta 133) melarang sesiapa mendirikan bangunan tanpa kebenaran bertulis terlebih dahulu daripada pihak berkuasa tempatan. Di bawah seksyen 70(16), menambah atau mengubah bangunan sedia ada juga dikira "mendirikan bangunan" jika ia melibatkan asas baharu, atau struktur atas atau bumbung yang baharu, sebahagiannya baharu atau lebih besar di atas dinding atau asas sedia ada.</p>
+<p>Majlis memakai peruntukan ini untuk kerja ubah suai. Majlis Bandaraya Petaling Jaya (MBPJ), misalnya, menyatakan bahawa tambahan atau ubah suai tanpa kebenaran majlis, atau yang tidak mengikut pelan yang diluluskan, melanggar seksyen 70.</p>
+
+<h2>Tiga kategori kerja ubahsuai rumah</h2>
+<p>Nama permit berbeza antara majlis, tetapi coraknya hampir sama. Panduan ubah suai Majlis Daerah Sabak Bernam (MDSB) ialah contoh yang jelas:</p>
+<ol>
+  <li><strong>Kategori A, Permit Binaan Sementara.</strong> Kerja minimum seperti mengecat, siling berpanel, gril siap dari kilang, menukar pintu atau tingkap, serta jubin lantai atau dinding yang tidak melebihi 6.5 meter persegi.</li>
+  <li><strong>Kategori B, Permit Pelan 24 Jam.</strong> Kerja seperti mengubah suai atau membaiki pagar dan tembok sedia ada, longkang, kemasan yang mengubah fasad, sistem perpaipan, aksesori sanitari, kabinet bina dalam dan jubin melebihi 6.5 meter persegi.</li>
+  <li><strong>Kategori C, pelan lulus OSC dan CCC.</strong> Kerja seperti tambahan ruang melebihi 6.5 meter persegi, loteng atau lantai mezanin, meroboh dan membina semula sebahagian rumah, membuat atau membina semula bumbung, membina pagar tembok, dan apa-apa perubahan yang menjejaskan atau mungkin menjejaskan susunan parit dan kebersihan.</li>
+</ol>
+<p>MBPJ membuat pembahagian yang serupa. Pemilik rumah boleh memohon sendiri permit bagi kerja yang tidak mengubah struktur, seperti kemasan bumbung, lantai, pintu atau tingkap. Kerja yang menambah struktur sedia ada pula perlukan kelulusan pelan tambahan dan perubahan.</p>
+<p>Ada majlis yang lebih ketat. Perbadanan Putrajaya tidak membenarkan ubah suai yang mengubah fasad rumah. Struktur tambahan yang dibenarkan hanyalah pergola kayu berbumbung polikarbonat.</p>
+<p><strong>Kerja di dalam rumah pun mungkin perlukan permit.</strong> Kabinet bina dalam, paip dan aksesori sanitari berada dalam kategori B di Sabak Bernam. Takrifan ubah suai Putrajaya pula merangkumi kemasan dalaman serta perubahan paip dan pendawaian.</p>
+
+<h2>Dokumen yang perlu disediakan</h2>
+<p>MDSB menyenaraikan dokumen mengikut kategori, dan senarai itu memberi gambaran yang baik tentang apa yang akan diminta:</p>
+<ul>
+  <li><strong>Semua kategori:</strong> pelan lakar, salinan geran atau dokumen jual beli rumah, salinan cukai pintu dan CCC, serta bayaran yuran.</li>
+  <li><strong>Kategori B dan C:</strong> tambah surat kebenaran jiran sebelah dan gambar rumah sedia ada.</li>
+  <li><strong>Kategori C sahaja:</strong> tambah pelan arkitek dan pelan konkrit bertulang (pelan RC).</li>
+</ul>
+<h3>Renovate rumah di Johor Bahru (MBJB)</h3>
+<p>Di Johor Bahru, ubah suai kecil dimohon sebagai <em>Permohonan Pelan Permit (Kerja Ubahsuai Kecil)</em> kepada Majlis Bandaraya Johor Bahru melalui OSC 3.0 Plus Online. Antara yang diminta dalam senarai semaknya:</p>
+<ul>
+  <li>pelan yang ditandatangani oleh pemilik dan oleh arkitek, pelukis pelan berdaftar atau jurutera perunding, dengan cop praktis mereka;</li>
+  <li>surat permohonan rasmi;</li>
+  <li>salinan cukai harta dan cukai tanah terkini, serta geran tanah;</li>
+  <li>gambar tapak berwarna;</li>
+  <li>salinan CCC atau CFO (perakuan kelayakan menduduki) rumah.</li>
+</ul>
+<p>Maknanya, di Johor Bahru, ubah suai kecil pun bermula dengan pelan yang ditandatangani oleh orang yang berkelayakan.</p>
+
+<h2>Renovate rumah teres: jiran, dinding kongsi dan struktur</h2>
+<p>Rumah teres berkongsi dinding dengan rumah sebelah, jadi beberapa perkara perlu diselesaikan lebih awal:</p>
+<ul>
+  <li><strong>Surat jiran.</strong> Putrajaya meminta surat tiada halangan daripada jiran jika kerja melibatkan bahagian rumah yang bersempadan dengan rumah mereka. MDSB meminta surat kebenaran jiran bagi kategori B dan C.</li>
+  <li><strong>Dinding kongsi (<em>party wall</em>).</strong> Di Putrajaya, kerja yang memecahkan dinding ini perlu disertakan dengan surat kelulusan pelan kebombaan daripada Jabatan Bomba dan Penyelamat Malaysia.</li>
+  <li><strong>Pelan struktur.</strong> Putrajaya meminta pelan dan kiraan struktur yang disahkan oleh jurutera struktur berdaftar jika kerja melibatkan konkrit bertulang atau mengubah struktur asal.</li>
+  <li><strong>Kebenaran merancang.</strong> MBPJ menyatakan bahawa jika kerja itu melibatkan isu perancangan, kebenaran merancang mesti diluluskan dahulu.</li>
+</ul>
+<p>Untuk peraturan lot dan idea reka bentuk, baca panduan <a href="/blog/double-storey-terrace-house-malaysia" hreflang="en">rumah teres dua tingkat</a> dan <a href="/blog/house-extension-malaysia" hreflang="en">sambungan rumah</a> kami (kedua-duanya dalam bahasa Inggeris).</p>
+
+<h2>Bila anda perlukan arkitek?</h2>
+<p>Apabila kerja memerlukan pelan yang diluluskan, seksyen 70(2) Akta 133 dan Undang-Undang Kecil Bangunan Seragam 1984 (UBBL) menghendaki pelan itu dikemukakan oleh PSP atau orang yang mengemukakan, iaitu arkitek profesional, jurutera profesional atau pelukis pelan bangunan berdaftar. Kontraktor semata-mata tidak termasuk dalam senarai ini. MBPJ menasihatkan pemilik rumah melantik perunding untuk mengemukakan permohonan sebelum apa-apa kerja bangunan bermula.</p>
+
+<h2>Urutan kerja, dari pelan hingga siap</h2>
+<p>Berdasarkan carta proses dalam panduan MDSB, kerja ubah suai yang teratur berjalan begini:</p>
+<ol>
+  <li>Lakar cadangan kasar dan tetapkan bajet, kemudian rujuk garis panduan majlis atau perunding.</li>
+  <li>Lantik perunding untuk menyediakan lukisan. Di Sabak Bernam, langkah ini pilihan bagi kategori A dan B.</li>
+  <li>Jelaskan yuran dan dapatkan permit atau kelulusan pelan.</li>
+  <li>Lantik kontraktor yang berdaftar dengan CIDB (Lembaga Pembangunan Industri Pembinaan) dan tandatangani kontrak kerja ubah suai.</li>
+  <li>Bagi kategori C, perunding mengemukakan notis mula kerja kepada majlis sebelum kontraktor bermula.</li>
+  <li>Pamerkan permit atau kelulusan di tapak sepanjang kerja berjalan.</li>
+  <li>Bagi kategori C, PSP mengeluarkan CCC apabila kerja siap.</li>
+</ol>
+<p>CCC dikeluarkan oleh PSP yang menyelia kerja, bukan oleh majlis. Baca lebih lanjut dalam <a href="/blog/certificate-of-completion-and-compliance-malaysia" hreflang="en">panduan CCC kami</a> (dalam bahasa Inggeris).</p>
+
+<h2>Apa jadi jika renovate rumah tanpa permit?</h2>
+<ul>
+  <li><strong>Denda dan perintah mahkamah.</strong> Di bawah seksyen 70(11) Akta 133, mengubah bangunan tanpa kebenaran bertulis terlebih dahulu ialah kesalahan yang boleh didenda sehingga RM25,000. Atas permohonan majlis, Mahkamah Majistret akan memerintahkan bangunan itu diubah atau dirobohkan.</li>
+  <li><strong>Bayaran berganda.</strong> Jika tiada kes dibawa ke mahkamah dan pelan dikemukakan kemudian, seksyen 70(14) menghendaki bayaran lima hingga dua puluh kali ganda fi biasa sebelum majlis menerima pelan itu.</li>
+</ul>
+
+<h2>Cara kami mengendalikan ubah suai rumah</h2>
+<p>HIDI Lau Architect mengendalikan ubah suai struktur, tambahan seni bina dan perubahan ruang dalaman bagi rumah atas tanah, termasuk banglo, rumah berkembar dan rumah teres. Foto di atas ialah <a href="/project/iconic-terrace/">The Iconic Terrace</a> di Johor Bahru, sebuah rumah teres yang kami ubah menjadi kediaman moden dengan fasad yang tersendiri. Seni bina, fasad dan reka bentuk dalamannya direka oleh studio kami.</p>
+<p>Kerja <a href="/services/authority-submissions/">penyerahan pelan kepada pihak berkuasa</a> kami berjalan seiring dengan reka bentuk:</p>
+<ul>
+  <li>menyediakan lukisan untuk penyerahan;</li>
+  <li>menyelaras perunding lain yang berkaitan;</li>
+  <li>berurusan dengan majlis apabila perlu;</li>
+  <li>membuat susulan dan pindaan apabila diperlukan.</li>
+</ul>
+<p>Dengan cara ini, keperluan majlis diambil kira sejak peringkat reka bentuk. Kenali kami di halaman <a href="/arkitek-johor-bahru/">Arkitek di Johor Bahru</a>, dan lihat cara fi arkitek dikira dalam <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>. Jika anda mahu membina rumah baharu, baca <a href="/blog/bina-rumah-atas-tanah-sendiri">Bina Rumah Atas Tanah Sendiri</a>.</p>
+
+<h2>Soalan untuk diselesaikan sebelum renovate</h2>
+<ul>
+  <li>Adakah kerja ini menambah ruang lantai, atau mengusik struktur, bumbung, fasad atau dinding yang dikongsi dengan jiran?</li>
+  <li>Permit atau kelulusan apa yang diminta oleh majlis saya untuk kerja ini?</li>
+  <li>Siapa yang menyediakan dan menandatangani pelan, dan siapa yang mengemukakannya?</li>
+  <li>Adakah kerja ini perlukan CCC apabila siap?</li>
+</ul>
+
+<h2>Sumber</h2>
+<ul>
+  <li>Undang-undang Malaysia: <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20133.pdf" target="_blank" rel="noopener noreferrer">Akta Jalan, Parit dan Bangunan 1974 (Akta 133)</a>, seksyen 1, 3 dan 70, Jabatan Peguam Negara. Seksyen 70 juga diterbitkan oleh <a href="https://www.hba.org.my/laws/street/partV.htm" target="_blank" rel="noopener noreferrer">Persatuan Pembeli Rumah Kebangsaan (HBA)</a>.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Undang-Undang Kecil Bangunan Seragam 1984</a>, undang-undang kecil 2 dan 3, Jabatan Kerajaan Tempatan, KPKT.</li>
+  <li>Majlis Bandaraya Petaling Jaya: <a href="https://www.mbpj.gov.my/en/node/1344" target="_blank" rel="noopener noreferrer">soalan lazim Jabatan Kawalan Bangunan</a>.</li>
+  <li>Majlis Daerah Sabak Bernam: <a href="https://www.mdsb.gov.my/images/panduan-ubah-suai-bangunan-mdsb/buku_ubah_suai_bangunan_mdsb_.pdf" target="_blank" rel="noopener noreferrer">Panduan Ubah Suai Bangunan</a>.</li>
+  <li>Perbadanan Putrajaya: <a href="https://www.ppj.gov.my/storage/prosedur/164/164.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Kerja-Kerja Kecil dan Ubahsuai Bangunan Kediaman</a>.</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://www.mbjb.gov.my/sites/default/files/2023-01/Borang%20Senarai%20Semak%20Permohonan%20Pelan%20Permit%20(Kerja%20Ubahsuaian%20Kecil)%20-MBJBOSCUTP2_14_Dec2022%20(1).pdf" target="_blank" rel="noopener noreferrer">senarai semak permohonan pelan permit (kerja ubahsuai kecil)</a>.</li>
+  <li>Jabatan Kerajaan Tempatan, KPKT: <a href="https://jkt.kpkt.gov.my/about-lgd/faqs/certificate-of-completion-and-compliance-ccc-faq" target="_blank" rel="noopener noreferrer">Soalan lazim Perakuan Siap dan Pematuhan (CCC)</a>.</li>
+</ul>
+<p><em>Panduan ini ialah maklumat umum, bukan nasihat undang-undang. Apa yang diperlukan untuk ubah suai anda bergantung pada rumah anda, jenis kerja dan peraturan semasa majlis anda.</em></p>
+`,
+  },
+  {
     id: "zhuangxiu-malaysia",
     slug: "zhuangxiu-malaysia",
     createdAt: "2026-12-22T13:00:00Z",
@@ -24,7 +146,10 @@ export const LOCAL_GUIDES: BlogPost[] = [
     tags: "Authority Submissions",
     image: iconicTerrace,
     lang: "zh",
-    alternates: [{ lang: "en", path: "/blog/house-renovation-malaysia" }],
+    alternates: [
+      { lang: "en", path: "/blog/house-renovation-malaysia" },
+      { lang: "ms", path: "/blog/renovate-rumah-malaysia" },
+    ],
     title: "马来西亚房屋装修指南：哪些工程要申请准证，什么时候需要建筑师",
     seoTitle: "马来西亚房屋装修指南：准证、图则与建筑师",
     excerpt:
@@ -36,7 +161,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><strong>不动结构的小工程</strong>，例如更换地板或屋顶的饰面、门或窗，通常申请小型工程准证（<em>permit kerja kecil</em>）。</li>
   <li><strong>扩建和结构改动</strong>，例如增加楼面面积、加建阁楼或夹层、重做屋顶、拆除并重建部分房屋，需要先批准图则。图则由建筑师或其他主要提交人（PSP）呈交，完工后还要有完工及合格证书（CCC）。</li>
 </ul>
-<p>每个地方政府的分界线不一样，所以请先查清楚您所在地方政府的清单，再聘请装修承包商。本指南适用于马来西亚半岛的有地住宅：排屋、半独立式洋房和独立式洋房。英文版：<a href="/blog/house-renovation-malaysia" hreflang="en">House Renovation in Malaysia</a>。</p>
+<p>每个地方政府的分界线不一样，所以请先查清楚您所在地方政府的清单，再聘请装修承包商。本指南适用于马来西亚半岛的有地住宅：排屋、半独立式洋房和独立式洋房。英文版：<a href="/blog/house-renovation-malaysia" hreflang="en">House Renovation in Malaysia</a>；马来文版：<a href="/blog/renovate-rumah-malaysia" hreflang="ms">Renovate Rumah di Malaysia</a>。</p>
 
 <h2>法律怎么说</h2>
 <p>根据《1974年道路、沟渠及建筑物法令》（第133号法令）第70(1)条，没有地方政府事先的书面批准，任何人都不可以兴建建筑物。扩建也算“兴建”：第70(16)条列明，加建或更改现有建筑物时，如果涉及新的地基，或在现有的墙或地基上做新的、部分新的或更大的上层结构或屋顶，就视为兴建建筑物。</p>
@@ -312,7 +437,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li>Perunding lain apa yang saya perlukan, dan siapa yang melantik serta membayar mereka?</li>
   <li>Bilakah setiap bayaran perlu dibuat, dan perbelanjaan apa yang dituntut balik di luar fi?</li>
 </ul>
-<p>Sedang merancang untuk <a href="/blog/bina-rumah-atas-tanah-sendiri">bina rumah atas tanah sendiri</a> atau <a href="/blog/house-renovation-malaysia">mengubah suai rumah</a> (dalam bahasa Inggeris)? Kedua-dua panduan itu menerangkan kelulusan yang diperlukan langkah demi langkah.</p>
+<p>Sedang merancang untuk <a href="/blog/bina-rumah-atas-tanah-sendiri">bina rumah atas tanah sendiri</a> atau <a href="/blog/renovate-rumah-malaysia">renovate rumah</a>? Kedua-dua panduan itu menerangkan kelulusan yang diperlukan langkah demi langkah.</p>
 
 <h2>Sumber</h2>
 <ul>
@@ -962,7 +1087,10 @@ export const LOCAL_GUIDES: BlogPost[] = [
     author: "HIDI Lau Architect",
     tags: "Authority Submissions",
     image: iconicTerrace,
-    alternates: [{ lang: "zh", path: "/blog/zhuangxiu-malaysia" }],
+    alternates: [
+      { lang: "zh", path: "/blog/zhuangxiu-malaysia" },
+      { lang: "ms", path: "/blog/renovate-rumah-malaysia" },
+    ],
     title: "House Renovation in Malaysia: Which Permit You Need and When an Architect Must Submit",
     seoTitle: "Minor Renovation Permit Malaysia: When Do You Need Plans?",
     excerpt:
@@ -974,7 +1102,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><strong>Small works that leave the structure alone</strong>, such as new floor or roof finishes, doors or windows, usually go through the council's minor works permit (<em>permit kerja kecil</em>).</li>
   <li><strong>Extensions and structural changes</strong>, such as more floor area, a loft or mezzanine, a new roof or rebuilding part of the house, need approved plans. The plans are submitted by an architect or another principal submitting person, and the work ends with a Certificate of Completion and Compliance (CCC).</li>
 </ul>
-<p>Each council draws the line in its own way, so check your council's list before you hire a contractor. This guide covers landed houses (terrace, semi-detached and bungalow) in Peninsular Malaysia. It is also available in Chinese: <a href="/blog/zhuangxiu-malaysia" hreflang="zh" lang="zh">马来西亚房屋装修指南</a>.</p>
+<p>Each council draws the line in its own way, so check your council's list before you hire a contractor. This guide covers landed houses (terrace, semi-detached and bungalow) in Peninsular Malaysia. It is also available in Bahasa Malaysia: <a href="/blog/renovate-rumah-malaysia" hreflang="ms" lang="ms">Renovate Rumah di Malaysia</a>, and in Chinese: <a href="/blog/zhuangxiu-malaysia" hreflang="zh" lang="zh">马来西亚房屋装修指南</a>.</p>
 
 <h2>What the law says</h2>
 <p>Under section 70(1) of the Street, Drainage and Building Act 1974 (Act 133), no one may erect a building without the local authority's prior written permission. The Act counts an extension as "erecting" a building: under section 70(16), anyone who adds to or alters an existing building in a way that involves new foundations, or a new, partly new or bigger structure or roof on existing walls or foundations, is treated as erecting a building.</p>
