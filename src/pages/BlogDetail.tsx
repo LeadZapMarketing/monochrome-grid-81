@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "renovate-rumah-malaysia": {
+    lead: "Mahu menyambung rumah atau mengubah strukturnya, dengan pelan dan penyerahan diuruskan oleh arkitek berdaftar? Lihat",
+    links: [
+      { to: "/services/authority-submissions/", label: "perkhidmatan penyerahan pelan kepada pihak berkuasa kami" },
+      { to: "/contact/", label: "ceritakan rancangan ubah suai anda kepada kami" },
+    ],
+  },
   "zhuangxiu-malaysia": {
     lead: "打算扩建或做结构装修，想由注册建筑师处理图则和呈交？请看我们的",
     links: [
@@ -184,6 +191,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "renovate-rumah-malaysia": {
+    title: "Renovate Rumah di Malaysia: Permit, Pelan dan Dokumen",
+    description:
+      "Nak renovate rumah? Kerja yang memadai dengan permit kecil, kerja yang perlukan pelan dan CCC, dokumen majlis dan MBJB, serta denda jika tiada permit.",
+  },
   "zhuangxiu-malaysia": {
     title: "马来西亚房屋装修指南：准证、图则与建筑师",
     description:
