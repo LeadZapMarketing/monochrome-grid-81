@@ -815,7 +815,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     image: eastMeetsWest,
     alternates: [{ lang: "ms", path: "/blog/yuran-arkitek-malaysia" }],
     title: "Architect Fees in Malaysia: How the LAM Minimum Fee Scale Works",
-    seoTitle: "Architect Fees Malaysia: How the Minimum Fee Scale Works",
+    seoTitle: "Architect Scale of Minimum Fees Malaysia: Rates and Example",
     excerpt:
       "Architect fees in Malaysia follow a legal minimum scale, the Architects (Scale of Minimum Fees) Rules 2010. For an individually designed house or a renovation, the minimum basic fee is 10% of the cost of works up to RM500,000, then a reducing percentage, paid in five stages.",
     content: `

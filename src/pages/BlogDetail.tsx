@@ -211,6 +211,11 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
     description:
       "Berapa yuran arkitek di Malaysia? Skala minimum LAM: 10% kos kerja sehingga RM500,000 bagi rumah yang direka khas, contoh kiraan dan lima peringkat bayaran.",
   },
+  "architect-fees-malaysia": {
+    title: "Architect Scale of Minimum Fees Malaysia: Rates and Example",
+    description:
+      "The scale of minimum fees for architects in Malaysia: 10% of the cost of works up to RM500,000 for a custom house, a worked example and five payment stages.",
+  },
   "fire-certificate-malaysia": {
     title: "Fire Certificate Malaysia: Which Buildings Need One",
     description:
