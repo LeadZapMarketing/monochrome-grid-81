@@ -4,12 +4,13 @@ import SEO from "@/components/SEO";
 
 // Personal Data Protection Act 2010 (PDPA) s.7 notice, in English and Bahasa Malaysia (s.7(3)).
 // Keep it true to what the site does: the two enquiry forms (Apps Script + Google Sheet + email,
-// plus the LeadZap backup copy in src/lib/lzEnquiry.ts), WhatsApp / call buttons, GA4 + GTM + Google Ads.
+// plus the LeadZap backup copy in src/lib/lzEnquiry.ts), WhatsApp / call buttons, GA4 + GTM + Google Ads,
+// and the LeadZap behaviour tracker in index.html.
 // If a new tracking tool or form is added, add it here in BOTH languages.
 
 type Section = { heading: string; body: (string | string[])[] };
 
-const LAST_UPDATED = { en: "12 December 2026", ms: "12 Disember 2026" };
+const LAST_UPDATED = { en: "25 December 2026", ms: "25 Disember 2026" };
 
 const ADDRESS = "1, Jalan Biru 2, Taman Pelangi, 80400 Johor Bahru, Johor, Malaysia";
 
@@ -28,6 +29,7 @@ const en: Section[] = [
         "When you send our contact form: your name, contact number and email address, and the project type, property location and scope of work you choose.",
         "When you WhatsApp, call or email us: your phone number or email address, your name if you give it, and what you tell us about your project.",
         "When you use this website: the pages you view, the buttons you tap (including the WhatsApp and call buttons), your device and browser type, your approximate area and the website or Google ad you came from. This is collected by Google Analytics, Google Tag Manager and Google Ads conversion tracking, which use cookies (see section 8).",
+        "We also measure how visitors use this site (pages, clicks, scrolling, and which form fields are used) without cookies and without recording what you type or your IP address. Our agency LeadZap does this for us.",
       ],
     ],
   },
@@ -55,7 +57,7 @@ const en: Section[] = [
     heading: "5. Who we share it with",
     body: [
       [
-        "Our digital marketing agency, LeadZap, which runs this website for us and keeps a backup copy of form enquiries so that none are lost.",
+        "Our digital marketing agency, LeadZap, which runs this website for us, measures how it is used and keeps a backup copy of form enquiries so that none are lost.",
         "Google, which delivers our form enquiries (Google Apps Script, Google Sheets and email) and provides Google Analytics and Google Ads.",
         "WhatsApp (Meta), when you message us on WhatsApp.",
         "Our website hosting provider.",
@@ -81,6 +83,7 @@ const en: Section[] = [
     heading: "8. Cookies",
     body: [
       "Google Analytics, Google Tag Manager and Google Ads use cookies to count visits and measure enquiries from our ads. You can block or delete cookies in your browser settings, use Google's Analytics opt-out browser add-on, and change your ad settings in your Google account.",
+      "LeadZap's measurement uses no cookies. It keeps a random number in your browser until you close the tab, so that pages viewed in one visit are counted together. It does not run if your browser sends a \"Do Not Track\" or \"Global Privacy Control\" signal.",
     ],
   },
   {
@@ -125,6 +128,7 @@ const ms: Section[] = [
         "Apabila anda menghantar borang hubungan kami: nama, nombor telefon dan alamat e-mel anda, serta jenis projek, lokasi hartanah dan skop kerja yang anda pilih.",
         "Apabila anda menghubungi kami melalui WhatsApp, telefon atau e-mel: nombor telefon atau alamat e-mel anda, nama anda jika diberikan, dan maklumat projek yang anda kongsikan.",
         "Apabila anda menggunakan laman web ini: halaman yang anda lihat, butang yang anda tekan (termasuk butang WhatsApp dan panggilan), jenis peranti dan pelayar anda, kawasan anggaran anda dan laman web atau iklan Google yang membawa anda ke sini. Maklumat ini dikumpul oleh Google Analytics, Google Tag Manager dan penjejakan penukaran Google Ads, yang menggunakan kuki (lihat seksyen 8).",
+        "Kami juga mengukur cara pelawat menggunakan laman ini (halaman, klik, tatalan dan ruangan borang yang digunakan) tanpa kuki dan tanpa merekod apa yang anda taip atau alamat IP anda. Agensi kami, LeadZap, melakukannya bagi pihak kami.",
       ],
     ],
   },
@@ -152,7 +156,7 @@ const ms: Section[] = [
     heading: "5. Dengan siapa kami berkongsi",
     body: [
       [
-        "Agensi pemasaran digital kami, LeadZap, yang mengendalikan laman web ini bagi pihak kami dan menyimpan salinan sandaran pertanyaan borang supaya tiada yang hilang.",
+        "Agensi pemasaran digital kami, LeadZap, yang mengendalikan laman web ini bagi pihak kami, mengukur cara ia digunakan dan menyimpan salinan sandaran pertanyaan borang supaya tiada yang hilang.",
         "Google, yang menghantar pertanyaan borang kami (Google Apps Script, Google Sheets dan e-mel) serta menyediakan Google Analytics dan Google Ads.",
         "WhatsApp (Meta), apabila anda menghantar mesej kepada kami melalui WhatsApp.",
         "Penyedia pengehosan laman web kami.",
@@ -178,6 +182,7 @@ const ms: Section[] = [
     heading: "8. Kuki",
     body: [
       "Google Analytics, Google Tag Manager dan Google Ads menggunakan kuki untuk mengira lawatan dan mengukur pertanyaan daripada iklan kami. Anda boleh menyekat atau memadam kuki dalam tetapan pelayar anda, menggunakan alat tambah pelayar Google untuk menolak Google Analytics, dan menukar tetapan iklan dalam akaun Google anda.",
+      "Pengukuran oleh LeadZap tidak menggunakan kuki. Ia menyimpan satu nombor rawak dalam pelayar anda sehingga anda menutup tab, supaya halaman yang dilihat dalam satu lawatan dikira bersama. Ia tidak berjalan jika pelayar anda menghantar isyarat \"Do Not Track\" atau \"Global Privacy Control\".",
     ],
   },
   {

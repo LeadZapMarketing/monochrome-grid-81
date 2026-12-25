@@ -17,6 +17,7 @@ export default function WhatsAppChatWidget() {
       target="_blank"
       rel="noopener noreferrer"
       onClick={trackWhatsAppClick}
+      data-lz="whatsapp_float"
       className="fixed bottom-5 right-5 z-[9999] h-14 w-14 rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center hover:scale-105 transition-transform duration-200"
       aria-label="Contact us on WhatsApp"
     >

@@ -511,6 +511,7 @@ const BlogDetail = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={() => trackWhatsAppClick("guide_mid")}
+                        data-lz="whatsapp_guide_mid"
                         className="mt-4 inline-flex items-center gap-3 border border-foreground px-6 py-3 text-[10px] tracking-[0.25em] uppercase text-foreground hover:bg-foreground hover:text-background transition-colors duration-300"
                       >
                         {t.whatsapp}
@@ -546,6 +547,7 @@ const BlogDetail = () => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={trackWhatsAppClick}
+              data-lz="whatsapp_guide_end"
               className="mt-8 inline-flex items-center gap-3 border border-foreground px-6 py-3 text-[10px] tracking-[0.25em] uppercase text-foreground hover:bg-foreground hover:text-background transition-colors duration-300"
             >
               {t.whatsapp}
