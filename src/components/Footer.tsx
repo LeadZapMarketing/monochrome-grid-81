@@ -89,6 +89,11 @@ const Footer = () => {
                   Detail Design &amp; Craftsmanship
                 </Link>
               </li>
+              <li>
+                <Link to="/arkitek-johor-bahru/" lang="ms" hrefLang="ms" className="hover:text-foreground transition-colors">
+                  Arkitek Johor Bahru (BM)
+                </Link>
+              </li>
             </ul>
           </div>
 
