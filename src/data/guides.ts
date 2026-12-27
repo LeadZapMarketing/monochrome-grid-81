@@ -17,6 +17,114 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
   {
+    id: "pelan-rumah-malaysia",
+    slug: "pelan-rumah-malaysia",
+    createdAt: "2026-12-28T00:00:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Architectural Design",
+    image: courtyardHouse,
+    lang: "ms",
+    title: "Pelan Rumah di Malaysia: Isi Set Pelan, Cara Membacanya dan Saiz Bilik Minimum",
+    seoTitle: "Pelan Rumah: Contoh, Cara Baca dan Saiz Bilik Minimum",
+    excerpt:
+      "Pelan rumah untuk kelulusan majlis bukan sekadar pelan lantai. Ia satu set lukisan: pelan tapak, pelan lantai, keratan dan tampak. Panduan ini menunjukkan cara membaca setiap satu, saiz bilik minimum yang perlu disemak dan bagaimana pelan rumah dilukis.",
+    content: `
+<h2>Jawapan ringkas</h2>
+<p>Pelan rumah ialah satu set lukisan berskala yang menerangkan rumah anda sebelum ia dibina. Untuk kelulusan majlis, set pelan bangunan biasanya mengandungi:</p>
+<ul>
+  <li><strong>Pelan tapak:</strong> kedudukan rumah di atas lot anda.</li>
+  <li><strong>Pelan lantai:</strong> susunan dan ukuran bilik bagi setiap tingkat.</li>
+  <li><strong>Pelan keratan:</strong> rumah yang "dipotong" dari atas ke bawah untuk menunjukkan ketinggian dan binaannya.</li>
+  <li><strong>Pelan tampak (<em>elevation</em>):</strong> rupa rumah dari depan, belakang dan sisi.</li>
+</ul>
+<p>Sesiapa pun boleh melakar idea rumahnya sendiri. Pelan yang dikemukakan kepada majlis pula mesti datang daripada orang yang berkelayakan. Panduan ini untuk rumah di Semenanjung Malaysia.</p>
+
+<h2>Contoh pelan lantai rumah dan cara membacanya</h2>
+<p>Pelan lantai ialah pandangan dari atas, seolah-olah bumbung rumah telah diangkat. Contoh di bawah ialah rumah setingkat dengan tiga bilik tidur dan dua bilik air, berukuran 12 × 9 meter.</p>
+<img src="/images/guides/contoh-pelan-rumah.svg" alt="Contoh pelan lantai rumah setingkat 3 bilik tidur dan 2 bilik air, 12 × 9 meter, dengan tujuh nombor penunjuk" width="1060" height="930" loading="lazy" />
+<p><em>Lukisan ini dibuat untuk panduan ini sahaja. Ia bukan pelan projek kami dan tidak boleh digunakan untuk permohonan majlis.</em></p>
+<p>Baca pelan mengikut nombor:</p>
+<ol>
+  <li><strong>Nama dan ukuran bilik.</strong> Setiap ruang dinamakan mengikut kegunaannya. Darabkan panjang dengan lebar untuk mendapat keluasan: 3.5 × 4.0 meter ialah 14 meter persegi.</li>
+  <li><strong>Garis ukuran.</strong> Ukuran bahagian mesti sama dengan ukuran penuh: 5.0 + 3.5 + 3.5 = 12.0 meter.</li>
+  <li><strong>Dinding.</strong> Dalam contoh ini, garis tebal ialah dinding luar dan garis yang lebih nipis ialah dinding dalam.</li>
+  <li><strong>Pintu.</strong> Lengkung menunjukkan arah daun pintu dibuka. Pastikan ia tidak berlanggar dengan perabot atau pintu lain.</li>
+  <li><strong>Tingkap.</strong> Lihat bilik mana yang mendapat cahaya, dan dari arah mana.</li>
+  <li><strong>Arah utara.</strong> Ia membantu anda menjangka bilik yang menerima matahari pagi (timur) dan petang (barat).</li>
+  <li><strong>Skala.</strong> Pada skala 1:100, 1 cm di atas kertas bersamaan 1 meter di tapak.</li>
+</ol>
+
+<h2>Apa yang ada dalam set pelan rumah untuk majlis?</h2>
+<p>Undang-undang kecil 10 dalam Undang-Undang Kecil Bangunan Seragam 1984 (UBBL) menyenaraikan perkara yang perlu ditunjukkan dalam pelan bangunan. Antaranya:</p>
+<h3>Pelan tapak</h3>
+<p>Nombor lot, jalan masuk, jarak rumah dari sempadan, paras tanah sedia ada dan yang dicadangkan, serta aliran saliran. Bagi banglo dan rumah berkembar dengan keluasan bumbung 100 meter persegi atau lebih, sistem pengumpulan dan penggunaan semula air hujan (SPAH) juga perlu ditunjukkan.</p>
+<h3>Pelan lantai</h3>
+<p>Satu pelan bagi setiap tingkat, melainkan tingkat itu serupa. Ia menunjukkan ukuran bangunan dan bilik, ketebalan dinding, bukaan pintu dan tingkap, serta nama dan kegunaan setiap bilik.</p>
+<h3>Pelan keratan</h3>
+<p>Asas, dinding, lantai, tangga, rasuk dan bumbung, bersama tinggi setiap tingkat dan bahan yang digunakan.</p>
+<h3>Pelan tampak</h3>
+<p>Bahagian depan, belakang dan sisi rumah, termasuk bahan dinding, tingkap dan bumbung.</p>
+<p>UBBL menetapkan skala pelan tapak tidak kurang daripada 1:1000, dan pelan bangunan am yang lain biasanya tidak kurang daripada 1:100. Majlis boleh menambah keperluannya sendiri. Majlis Daerah Kampar, misalnya, turut meminta pelan kunci, pelan lokasi dan pelan bumbung, serta arah utara dan kiblat pada pelan tapak. Majlis Bandaraya Diraja Klang meminta satu set lukisan perspektif.</p>
+
+<h2>Saiz bilik minimum yang perlu disemak</h2>
+<p>Sebelum anda jatuh hati pada sesuatu pelan, bandingkan ukurannya dengan had minimum UBBL bagi bangunan kediaman:</p>
+<ul>
+  <li><strong>Bilik kediaman pertama:</strong> 11 meter persegi (kira-kira 118 kaki persegi).</li>
+  <li><strong>Bilik kediaman kedua:</strong> 9.3 meter persegi (kira-kira 100 kaki persegi).</li>
+  <li><strong>Bilik kediaman lain:</strong> 6.5 meter persegi setiap satu (kira-kira 70 kaki persegi).</li>
+  <li><strong>Lebar setiap bilik kediaman:</strong> 2 meter.</li>
+  <li><strong>Dapur:</strong> 4.5 meter persegi, dengan lebar 1.5 meter.</li>
+  <li><strong>Bilik mandi yang mempunyai tandas:</strong> 2 meter persegi, dengan lebar 0.75 meter.</li>
+  <li><strong>Tinggi:</strong> 2.5 meter bagi bilik kediaman dan bilik tidur, 2.25 meter bagi dapur, 2 meter bagi bilik mandi.</li>
+</ul>
+<p>Tingkap pun ada hadnya. Bagi bilik yang bergantung pada cahaya dan udara semula jadi, jumlah keluasan tingkap mesti sekurang-kurangnya 10% daripada keluasan lega lantai, dan sekurang-kurangnya separuh daripada itu boleh dibuka. Bilik seluas 12 meter persegi, contohnya, perlukan tingkap 1.2 meter persegi, dengan 0.6 meter persegi yang boleh dibuka.</p>
+<p>Ini had minimum, bukan saiz yang selesa. Lukiskan katil, almari dan ruang berjalan di atas pelan sebelum anda bersetuju. Majlis anda juga mungkin mempunyai syarat tambahan.</p>
+
+<h2>Cara lukis pelan rumah: daripada idea hingga pelan majlis</h2>
+<p>Di HIDI Lau Architect, pelan lantai bukan perkara pertama yang dilukis. Ia lahir daripada proses <a href="/services/architectural-design/">reka bentuk seni bina</a> kami:</p>
+<ol>
+  <li>analisis tapak dan kebolehlaksanaan reka bentuk;</li>
+  <li>perancangan ruang dan susun atur;</li>
+  <li>hala tuju konsep reka bentuk;</li>
+  <li>pelan lantai dan pandangan sisi (<em>elevation</em>);</li>
+  <li>penambahbaikan reka bentuk berdasarkan maklum balas anda;</li>
+  <li>pemilihan bahan dan fasad;</li>
+  <li>perancangan fungsi untuk kegunaan harian;</li>
+  <li>penyelarasan antara reka bentuk, struktur dan keperluan pihak berkuasa.</li>
+</ol>
+<p>Foto di atas menunjukkan sebab tapak didahulukan. <a href="/project/courtyard-house/">The Courtyard House</a> di Johor Bahru direka di sekeliling halaman tengah. Halaman itu membawa cahaya semula jadi dan pengudaraan silang jauh ke dalam ruang kediaman, sambil mengekalkan privasi. Keputusan seperti ini dibuat pada pelan, sebelum fasad dan kemasan dipilih.</p>
+
+<h2>Siapa yang boleh mengemukakan pelan rumah?</h2>
+<p>Di bawah seksyen 70 Akta Jalan, Parit dan Bangunan 1974 (Akta 133), anda perlukan kebenaran bertulis majlis sebelum mendirikan bangunan. Pelan dikemukakan oleh orang yang berkelayakan: arkitek profesional, jurutera profesional atau pelukis pelan bangunan berdaftar.</p>
+<p>Pelukis pelan bangunan berdaftar terhad kepada bangunan sehingga dua tingkat dengan jumlah keluasan lantai tidak melebihi 300 meter persegi. Lihat perbandingannya dalam panduan <a href="/blog/pelukis-pelan-vs-architect-malaysia" hreflang="en">Pelukis Pelan or Architect?</a> (dalam bahasa Inggeris).</p>
+
+<h2>Bolehkah guna pelan rumah siap dari internet?</h2>
+<p>Boleh sebagai idea, tetapi bukan sebagai pelan untuk dibina terus. Pelan siap tidak tahu nombor lot, sempadan, paras tanah, jalan masuk atau saliran anda, sedangkan semua itu perlu ada pada pelan tapak. Ia juga masih perlu disesuaikan dan dikemukakan oleh orang yang berkelayakan.</p>
+<p>Cara terbaik menggunakannya: simpan dua atau tiga pelan yang anda suka, tandakan apa yang menarik dan apa yang tidak, kemudian bawa kepada arkitek anda.</p>
+<p>Untuk mengubah rumah sedia ada, pelannya berbeza sedikit. UBBL menghendaki bahagian yang akan dirobohkan ditunjukkan dengan garisan bertitik. Baca panduan <a href="/blog/renovate-rumah-malaysia">Renovate Rumah di Malaysia</a>.</p>
+
+<h2>Soalan untuk dijawab sebelum pelan dilukis</h2>
+<ul>
+  <li>Berapa orang akan tinggal di rumah ini sekarang, dan dalam sepuluh tahun lagi?</li>
+  <li>Perlukah bilik tidur dan bilik air di tingkat bawah untuk ibu bapa?</li>
+  <li>Adakah anda perlukan dapur basah dan dapur kering yang berasingan?</li>
+  <li>Berapa buah kereta, dan di mana pintu masuk utama?</li>
+  <li>Ruang mana yang perlu terbuka, dan ruang mana yang perlu privasi?</li>
+</ul>
+<p>Jika anda sudah ada tanah, semak dahulu kelulusan yang diperlukan dalam <a href="/blog/bina-rumah-atas-tanah-sendiri">Bina Rumah Atas Tanah Sendiri</a>. Untuk memahami kos reka bentuk, baca <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>. Kenali kami di halaman <a href="/arkitek-johor-bahru/">Arkitek di Johor Bahru</a>.</p>
+
+<h2>Sumber</h2>
+<ul>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Undang-Undang Kecil Bangunan Seragam 1984</a>, undang-undang kecil 9, 10, 14, 39, 41, 42, 43 dan 44, Jabatan Kerajaan Tempatan, KPKT.</li>
+  <li>Undang-undang Malaysia: <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20133.pdf" target="_blank" rel="noopener noreferrer">Akta Jalan, Parit dan Bangunan 1974 (Akta 133)</a>, seksyen 3 dan 70, Jabatan Peguam Negara.</li>
+  <li>Lembaga Arkitek Malaysia (LAM): <a href="https://www.lam.gov.my/my-assets/docs/actRules/architects_act_1967_incorparating_amendments_up_to_february_2015.pdf_-_final.pdf" target="_blank" rel="noopener noreferrer">Akta Arkitek 1967</a>, seksyen 24.</li>
+  <li>Majlis Daerah Kampar: <a href="https://www.mdkampar.gov.my/images/Muat-Turun/Kejuruteraan/Bangunan/3.1-checklist-PB.pdf" target="_blank" rel="noopener noreferrer">senarai semak pelan bangunan</a>.</li>
+  <li>Majlis Bandaraya Diraja Klang: <a href="https://www.mbdk.gov.my/sites/default/files/media/document/2024-04/1.%20SENARAI%20SEMAK%20PERMOHONAN%20PELAN%20ATAU%20PINDAAN%20PELAN%20BANGUNAN.pdf" target="_blank" rel="noopener noreferrer">senarai semak permohonan pelan bangunan</a>.</li>
+</ul>
+<p><em>Panduan ini ialah maklumat umum, bukan nasihat undang-undang. Pelan yang diperlukan bergantung pada lot anda, jenis rumah dan peraturan semasa majlis anda.</em></p>
+`,
+  },
+  {
     id: "renovate-rumah-malaysia",
     slug: "renovate-rumah-malaysia",
     createdAt: "2026-12-23T14:30:00Z",
@@ -115,7 +223,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li>berurusan dengan majlis apabila perlu;</li>
   <li>membuat susulan dan pindaan apabila diperlukan.</li>
 </ul>
-<p>Dengan cara ini, keperluan majlis diambil kira sejak peringkat reka bentuk. Kenali kami di halaman <a href="/arkitek-johor-bahru/">Arkitek di Johor Bahru</a>, dan lihat cara fi arkitek dikira dalam <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>. Jika anda mahu membina rumah baharu, baca <a href="/blog/bina-rumah-atas-tanah-sendiri">Bina Rumah Atas Tanah Sendiri</a>.</p>
+<p>Dengan cara ini, keperluan majlis diambil kira sejak peringkat reka bentuk. Kenali kami di halaman <a href="/arkitek-johor-bahru/">Arkitek di Johor Bahru</a>, dan lihat cara fi arkitek dikira dalam <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>. Jika anda mahu membina rumah baharu, baca <a href="/blog/bina-rumah-atas-tanah-sendiri">Bina Rumah Atas Tanah Sendiri</a> dan <a href="/blog/pelan-rumah-malaysia">panduan pelan rumah</a> kami.</p>
 
 <h2>Soalan untuk diselesaikan sebelum renovate</h2>
 <ul>
@@ -288,7 +396,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <h2>Langkah 3: Kelulusan pelan bangunan</h2>
 <p>Di bawah seksyen 70 Akta Jalan, Parit dan Bangunan 1974 (Akta 133), tiada sesiapa boleh mendirikan bangunan tanpa kebenaran bertulis terlebih dahulu daripada pihak berkuasa tempatan. Pelan mesti dikemukakan oleh orang utama yang mengemukakan (<em>principal submitting person</em>, PSP) atau orang yang mengemukakan, iaitu orang yang berkelayakan: arkitek profesional, jurutera profesional atau pelukis pelan bangunan berdaftar. Undang-Undang Kecil Bangunan Seragam 1984 (UBBL) menetapkan cara pelan itu dikemukakan.</p>
 <p>Majlis di Semenanjung Malaysia menerima permohonan ini melalui Pusat Setempat (OSC) masing-masing, yang menyelaraskan permohonan pemajuan yang diperlukan oleh sesuatu projek. Di Johor Bahru, ia ialah Unit Pusat Setempat Majlis Bandaraya Johor Bahru.</p>
-<p>Tidak pasti sama ada pelukis pelan atau arkitek yang patut melukis pelan rumah anda? Panduan <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a> (dalam bahasa Inggeris) menerangkan projek yang boleh dikemukakan oleh setiap satu.</p>
+<p>Tidak pasti sama ada pelukis pelan atau arkitek yang patut melukis pelan rumah anda? Panduan <a href="/blog/pelukis-pelan-vs-architect-malaysia">Pelukis Pelan or Architect?</a> (dalam bahasa Inggeris) menerangkan projek yang boleh dikemukakan oleh setiap satu. Untuk melihat isi satu set pelan dan saiz bilik minimum, baca <a href="/blog/pelan-rumah-malaysia">Pelan Rumah di Malaysia</a>.</p>
 
 <h2>Langkah 4: Pembinaan yang diselia</h2>
 <p>Pembinaan hanya bermula selepas kelulusan diperoleh. Semasa pembinaan, PSP mesti menyelia kerja supaya rumah itu mengikut pelan yang diluluskan dan syarat teknikal majlis, serta selamat dan layak untuk diduduki. Penyeliaan inilah yang membolehkan PSP memperakui rumah itu apabila ia siap.</p>
@@ -437,7 +545,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li>Perunding lain apa yang saya perlukan, dan siapa yang melantik serta membayar mereka?</li>
   <li>Bilakah setiap bayaran perlu dibuat, dan perbelanjaan apa yang dituntut balik di luar fi?</li>
 </ul>
-<p>Sedang merancang untuk <a href="/blog/bina-rumah-atas-tanah-sendiri">bina rumah atas tanah sendiri</a> atau <a href="/blog/renovate-rumah-malaysia">renovate rumah</a>? Kedua-dua panduan itu menerangkan kelulusan yang diperlukan langkah demi langkah.</p>
+<p>Sedang merancang untuk <a href="/blog/bina-rumah-atas-tanah-sendiri">bina rumah atas tanah sendiri</a> atau <a href="/blog/renovate-rumah-malaysia">renovate rumah</a>? Kedua-dua panduan itu menerangkan kelulusan yang diperlukan langkah demi langkah. Untuk memahami lukisan yang anda terima, baca panduan <a href="/blog/pelan-rumah-malaysia">pelan rumah</a> kami.</p>
 
 <h2>Sumber</h2>
 <ul>

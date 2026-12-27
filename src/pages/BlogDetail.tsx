@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "pelan-rumah-malaysia": {
+    lead: "Mahu pelan rumah yang direka untuk lot dan keluarga anda oleh arkitek berdaftar? Lihat",
+    links: [
+      { to: "/services/architectural-design/", label: "perkhidmatan reka bentuk seni bina kami" },
+      { to: "/contact/", label: "ceritakan rumah yang anda bayangkan kepada kami" },
+    ],
+  },
   "renovate-rumah-malaysia": {
     lead: "Mahu menyambung rumah atau mengubah strukturnya, dengan pelan dan penyerahan diuruskan oleh arkitek berdaftar? Lihat",
     links: [
@@ -191,6 +198,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "pelan-rumah-malaysia": {
+    title: "Pelan Rumah: Contoh, Cara Baca dan Saiz Bilik Minimum",
+    description:
+      "Contoh pelan rumah 3 bilik dan cara membacanya: isi set pelan untuk majlis, saiz bilik minimum UBBL, cara pelan dilukis dan siapa boleh mengemukakannya.",
+  },
   "renovate-rumah-malaysia": {
     title: "Renovate Rumah di Malaysia: Permit, Pelan dan Dokumen",
     description:
