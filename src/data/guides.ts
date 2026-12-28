@@ -9,6 +9,7 @@ import kluangFarmhouse from "@/Archive/Projects/KLUANGRESORTFARMHOUSE/bg_01.jpg"
 import eastMeetsWest from "@/Archive/Projects/emw_01-min.jpg";
 import iconicTerraceBedroom from "@/Archive/Projects/71.jpg";
 import suteraLiving from "@/Archive/Projects/sutera_02-min.jpg";
+import suteraSideWindow from "@/Archive/Projects/sutera_04-min.jpg";
 import ritzCarlton from "@/Archive/Projects/1211.jpg";
 import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_581814993081392584_n.jpg";
 
@@ -16,6 +17,113 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // (no fetch), so the prerendered page carries the full article.
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
+  {
+    id: "semi-d-house-malaysia",
+    slug: "semi-d-house-malaysia",
+    createdAt: "2026-12-28T15:10:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Architectural Design",
+    image: suteraSideWindow,
+    title: "Semi-D House in Malaysia: What It Is, the Lot Rules and How Much You Can Build",
+    seoTitle: "Semi-D House in Malaysia: Meaning, Lot Size and Setbacks",
+    excerpt:
+      "A semi-D (rumah berkembar) is one of a pair of houses sharing one wall. How it differs from a terrace, cluster house and bungalow, the minimum lot size, the setbacks and how much you can build on each floor.",
+    content: `
+<h2>The short answer</h2>
+<p>A semi-D, short for semi-detached house (<em>rumah semi-D</em> or <em>rumah berkembar</em>), is one of two houses built as a pair with one shared wall between them. The other three sides are open, so a semi-D can have windows and a garden along its side, which a terrace house in the middle of a row cannot.</p>
+<ul>
+  <li><strong>The lot:</strong> the national housing planning guideline sets a minimum lot of 40 by 65 feet (2,600 square feet) for a semi-D. Councils can set their own figures: Majlis Bandaraya Johor Bahru (MBJB) starts at 30 by 70 feet for a semi-D of two or three storeys.</li>
+  <li><strong>The setbacks:</strong> 20 feet at the front, and 10 feet at the side and the back, in both guidelines.</li>
+  <li><strong>What is left:</strong> on the smallest national lot, about 30 by 35 feet, or 1,050 square feet on each floor.</li>
+  <li><strong>The shared wall:</strong> it is a party wall, so the by-laws set how thick it must be and who must agree before you open it.</li>
+</ul>
+<p>This guide covers landed semi-D and cluster houses in Peninsular Malaysia, with Johor Bahru as the example.</p>
+
+<h2>Semi-D, terrace, cluster or bungalow: what is the difference?</h2>
+<p>The difference is how many sides of the house touch a neighbour. The drawing shows the smallest lot the national guideline allows for each type, all at the same scale, with the setbacks taken off.</p>
+<img src="/images/guides/semi-d-lot-comparison.svg" alt="Terrace, cluster, semi-D and bungalow lots drawn to the same scale, showing the setbacks and the space left for each house" width="720" height="1010" loading="lazy" />
+<p><em>We drew this for the guide from the national guideline's figures for houses of two to three storeys (for the terrace house, the medium-cost type). It is not a plan of any project. The terrace figure is before the rear-lane rules.</em></p>
+<ul>
+  <li><strong>Terrace house:</strong> part of a row of at least three. A unit in the middle of the row has a neighbour on both sides. Our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace houses</a> covers its rules.</li>
+  <li><strong>Cluster house (<em>rumah kluster</em>):</strong> a small group of joined houses, with at most four units in one cluster under the national guideline. In MBJB's sketch, each unit shares one side wall and its back wall, so only the front and one side are open.</li>
+  <li><strong>Semi-D:</strong> one of a pair. One shared wall, with the front, one side and the back open.</li>
+  <li><strong>Bungalow:</strong> a detached house with all four sides open. See our guide to <a href="/blog/bungalow-house-design-malaysia">bungalow house design</a>.</li>
+</ul>
+<p>From outside, a cluster house can look much like a semi-D. To tell them apart, look at the back: a semi-D has its own back garden, while a cluster house of this kind has another house behind its back wall.</p>
+
+<h2>How big must a semi-D lot be?</h2>
+<h3>National guideline</h3>
+<ul>
+  <li><strong>Semi-D:</strong> at least 12.2 by 19.8 metres (40 by 65 feet), with a floor area of at least 97.5 square metres (1,050 square feet).</li>
+  <li><strong>Cluster house:</strong> at least 9.1 by 16.8 metres (30 by 55 feet) for two to three storeys, or 12.2 by 15 metres (40 by 50 feet) for one storey.</li>
+</ul>
+<h3>Johor Bahru (MBJB)</h3>
+<ul>
+  <li><strong>Semi-D or cluster house of two or three storeys:</strong> 30 by 70 feet, or 40 by 70 feet for a lot beside a road reserve.</li>
+  <li><strong>Semi-D or cluster house of one storey:</strong> 35 by 70 feet, or 45 by 70 feet beside a road reserve.</li>
+  <li><strong>Smallest floor area:</strong> 1,000 square feet for a semi-D and 1,250 square feet for a cluster house, each with at least three bedrooms.</li>
+</ul>
+<p>MBJB also lists smaller semi-D lots, but only where a lot is being divided among family members. These are the planning minimums for new lots. The size of your own lot is on your land title.</p>
+
+<h2>Setbacks: how close to the boundary can you build?</h2>
+<p>For a semi-D, the national guideline asks for at least:</p>
+<ul>
+  <li><strong>Front:</strong> 6.1 metres (20 feet), with the front end of the car porch at least 3.05 metres (10 feet) from the boundary.</li>
+  <li><strong>Side and back:</strong> 3.0 metres (10 feet) from the wall to the boundary, and 2.0 metres (6.5 feet) from the edge of the roof.</li>
+  <li><strong>Corner lot:</strong> 6.1 metres (20 feet) from the wall on the side that faces a road.</li>
+</ul>
+<p>MBJB uses the same 20 feet at the front and on a side facing a road, and the same 10 feet at the side and the back. Both guidelines allow up to three storeys.</p>
+
+<h2>How much can you build on a semi-D lot?</h2>
+<p>Take the setbacks off the lot and you get the largest footprint for each floor. There is only one side setback to take off, because the other side is the shared wall.</p>
+<ul>
+  <li><strong>National minimum lot, 40 by 65 feet:</strong> 30 feet wide by 35 feet deep, or 1,050 square feet on each floor.</li>
+  <li><strong>MBJB two-storey lot, 30 by 70 feet:</strong> 20 feet wide by 40 feet deep, or 800 square feet on each floor.</li>
+</ul>
+<p>So a wider lot matters more than a deeper one. Ten more feet of width on the 40 by 65 foot lot adds 350 square feet to each floor, while ten more feet of depth adds 300, and the extra width goes to the rooms that face the garden. These sums come before your council's other conditions.</p>
+
+<h2>The shared wall: what the by-laws say</h2>
+<ul>
+  <li><strong>Thickness:</strong> under the Uniform Building By-Laws 1984, a party wall should generally be at least 200 millimetres thick in solid masonry. The text as amended in 2021 also accepts other materials that meet the fire and structural rules and a sound rating of at least STC 50. STC measures how much noise a wall stops.</li>
+  <li><strong>Openings:</strong> any opening in the party wall needs the written consent of the owners of the properties concerned.</li>
+  <li><strong>Works next to it:</strong> for works on a semi-D or cluster house that involve the shared structure, MBJB asks for your neighbour's acknowledgement. Our <a href="/blog/house-extension-malaysia">house extension guide</a> lists what else councils ask for.</li>
+</ul>
+<p>There is one more rule for larger semi-Ds. If the roof area is 100 square metres or more, the by-laws ask for a rainwater collection and reuse system (SPAH), and it must be shown on the building plans.</p>
+
+<h2>Design ideas for a semi-D</h2>
+<h3>Give the open side to the rooms you use most</h3>
+<p>The open side is what you pay for in a semi-D. Put the living, dining and family rooms along it, with wide windows or sliding doors to the garden, instead of using it only as a passage to the back.</p>
+<h3>Put the quiet work on the shared wall</h3>
+<p>Stairs, bathrooms, store rooms and built-in wardrobes need less daylight. Placed along the shared wall, they also put some distance between your bedrooms and your neighbour's.</p>
+<h3>Let air cross from side to back</h3>
+<p>With three open sides, most rooms can have windows on two walls. Openings on two sides let the breeze pass through the room instead of stopping in it.</p>
+<h3>Shade the side that takes the sun</h3>
+<p>Check which way the open side faces before you fix the window sizes. A side that faces west takes the afternoon sun and needs deeper roof edges, screens or planting.</p>
+
+<h2>How we would start on your semi-D</h2>
+<p>HIDI Lau Architect takes on structural renovations, additions and interior work for landed homes, including semi-detached homes. Before we shape a design, we study the site, the surrounding environment, the way you live, the flow between spaces, natural light, ventilation, materials and long-term use.</p>
+<p>The room pictured above is from <a href="/project/sutera-terrace/">Sutera Terrace Corner</a> in Johor Bahru. It is a corner terrace house, not a semi-D, but the question was a similar one: how to make the most of a house with one open side. The answer was expansive glazing and open-plan living areas that stay practical and comfortable in Malaysia's tropical climate.</p>
+
+<h2>Questions to settle before you buy, rebuild or extend</h2>
+<ul>
+  <li>What are the width and depth of the lot on the land title?</li>
+  <li>Which way does the open side face?</li>
+  <li>Has the side or the back already been extended into the setback, and was it approved?</li>
+  <li>Is it a semi-D or a cluster house? Is there another house behind the back wall?</li>
+  <li>Will you renovate inside, extend, or rebuild? Our <a href="/blog/house-renovation-malaysia">house renovation guide</a> shows which works need full plans.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+  <li>Jabatan Perancangan Bandar dan Desa Semenanjung Malaysia (now PLANMalaysia): <a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2021-12/GP_Perumahan.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan Perumahan (2014)</a>, sections 8.2.1 (lot size, table 8.1), 8.2.4 (setbacks, tables 8.4 to 8.6) and 8.2.5 (height, table 8.8), and table 8.9 (units in a cluster).</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://www.mbjb.gov.my/sites/default/files/2023-02/GARIS%20PANDUAN%20PERUMAHAN_GP%20PERANCANGAN%20MBJB.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan: Perumahan</a>, PR 03 Rumah Berkembar and PR 04 Rumah Kluster.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984, incorporating amendments up to 2021</a>, by-laws 2, 10 and 86, Local Government Department, KPKT.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2019-06/1a.%20Uniform%20Building%20By-Laws%201984-K.GN_.5178_1984.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984 as gazetted (G.N. 5178/1984)</a>, by-laws 2, 86 and 87, Local Government Department, KPKT.</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://www.mbjb.gov.my/sites/default/files/2023-01/Garispanduan%20UBT%20kecil.pdf" target="_blank" rel="noopener noreferrer">Kerja-kerja Kecil Rumah Kediaman, Permohonan Kelulusan Ubahan Tambahan</a> (updated 2016), condition 1.9.</li>
+</ul>
+<p><em>This guide is general information, not legal advice. What your lot allows depends on your land title, the local plan and your council's current guideline.</em></p>
+`,
+  },
   {
     id: "pelan-rumah-malaysia",
     slug: "pelan-rumah-malaysia",
@@ -684,7 +792,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 
 <h2>What makes a terrace house</h2>
 <p>The Uniform Building By-Laws define a terrace house as a residential building designed as a single dwelling unit and forming part of a row of at least three such buildings. A wall that separates two buildings belonging to different owners is a <em>party wall</em>.</p>
-<p>That shape sets the design brief. An intermediate unit has a neighbour on each side, so daylight and breeze can reach it only through the front, the back and the roof. A corner unit also has one open side, which can take windows along its length.</p>
+<p>That shape sets the design brief. An intermediate unit has a neighbour on each side, so daylight and breeze can reach it only through the front, the back and the roof. A corner unit also has one open side, which can take windows along its length. If your house shares only one wall, it is a <a href="/blog/semi-d-house-malaysia">semi-D</a>, with its own lot rules.</p>
 
 <h2>The lot: what the planning guidelines set</h2>
 <p>The national Housing Planning Guideline (<em>Garis Panduan Perancangan Perumahan</em>) and MBJB's own housing guideline set these standards for terrace housing:</p>
@@ -889,7 +997,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 
 <h2>How we plan an extension</h2>
 <p>HIDI Lau Architect takes on structural renovations and architectural additions for landed homes, including bungalows, semi-detached homes and link houses. On an extension, our <a href="/services/architectural-design/">architectural design</a> work starts with site analysis and design feasibility, then space planning, floor plans and elevations, and coordination between the design, the structure and the authority requirements. Our <a href="/services/authority-submissions/">authority submissions</a> work runs alongside: preparing the submission drawings, coordinating the other consultants the submission needs, liaising with the council where required, and follow-up and revisions when they are needed.</p>
-<p>The bedroom pictured above is from <a href="/project/iconic-terrace/">The Iconic Terrace</a>, a terrace house in Johor Bahru transformed into a distinctive modern home, with its architecture, facade and interior designed by our studio. If you are extending a terrace house, our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace house design</a> explains the setbacks, air wells and party wall rules that also limit what you can add.</p>
+<p>The bedroom pictured above is from <a href="/project/iconic-terrace/">The Iconic Terrace</a>, a terrace house in Johor Bahru transformed into a distinctive modern home, with its architecture, facade and interior designed by our studio. If you are extending a terrace house, our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace house design</a> explains the setbacks, air wells and party wall rules that also limit what you can add. For a semi-D or a cluster house, see our <a href="/blog/semi-d-house-malaysia">semi-D house guide</a>.</p>
 
 <h2>Questions to settle before you extend</h2>
 <ul>
@@ -1067,7 +1175,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><strong>Car porch:</strong> its front end must stay at least 3.05 metres (10 feet) from the front boundary.</li>
 </ul>
 <p>Majlis Bandaraya Johor Bahru's own planning guideline for a detached house uses the same figures: 20 feet at the front and on a side facing a road reserve, and 10 feet at the side and rear.</p>
-<p><strong>A worked example:</strong> the national guideline's minimum lot for a standard detached house is 50 feet by 75 feet. Take away 10 feet on each side, 20 feet at the front and 10 feet at the rear, and the walls of the house must fit within about 30 feet by 45 feet, or 1,350 square feet per floor, before your council's other conditions. On a lot like this, more space has to come from another storey, not a wider footprint.</p>
+<p><strong>A worked example:</strong> the national guideline's minimum lot for a standard detached house is 50 feet by 75 feet. Take away 10 feet on each side, 20 feet at the front and 10 feet at the rear, and the walls of the house must fit within about 30 feet by 45 feet, or 1,350 square feet per floor, before your council's other conditions. On a lot like this, more space has to come from another storey, not a wider footprint. A house joined to its neighbour on one side follows different figures: see our <a href="/blog/semi-d-house-malaysia">semi-D house guide</a>.</p>
 
 <h2>How many storeys</h2>
 <p>The national guideline allows landed houses of up to three storeys, not counting a floor below road level, with no more than 18.3 metres (60 feet) from the ground to the roof. Majlis Bandaraya Johor Bahru's guideline also allows a detached house of up to three storeys, but counts a sub-basement as one of them.</p>
@@ -1255,7 +1363,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <p>Getting the approval first is cheaper and faster than putting things right later.</p>
 
 <h2>How we handle renovations</h2>
-<p>HIDI Lau Architect takes on structural renovations, architectural additions and interior transformations for landed homes, including bungalows, semi-detached homes and link houses. <a href="/project/iconic-terrace/">The Iconic Terrace</a> in Johor Bahru, pictured above, is one of them: a terrace house transformed into a distinctive modern home with striking facade detailing, generous interior volumes and a refined material palette, with the architecture, facade and interior designed by our studio. For the lot rules, by-laws and design moves that shape a terrace house, see our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace house design</a>.</p>
+<p>HIDI Lau Architect takes on structural renovations, architectural additions and interior transformations for landed homes, including bungalows, semi-detached homes and link houses. <a href="/project/iconic-terrace/">The Iconic Terrace</a> in Johor Bahru, pictured above, is one of them: a terrace house transformed into a distinctive modern home with striking facade detailing, generous interior volumes and a refined material palette, with the architecture, facade and interior designed by our studio. For the lot rules, by-laws and design moves that shape a terrace house, see our guide to <a href="/blog/double-storey-terrace-house-malaysia">double-storey terrace house design</a>. For a house that shares one wall, see our <a href="/blog/semi-d-house-malaysia">semi-D house guide</a>.</p>
 <p>On a renovation, our <a href="/services/authority-submissions/">authority submissions</a> work runs alongside the design: preparing the submission drawings, coordinating the other consultants the submission needs, liaising with the council where required, and follow-up and revisions when they are needed. Because the design and the submissions are planned together, the renovation you approve on paper is one the council can approve too.</p>
 
 <h2>Questions to settle before you renovate</h2>

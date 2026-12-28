@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "semi-d-house-malaysia": {
+    lead: "Planning to rebuild, extend or renovate a semi-D, with the open side, the shared wall and the approvals worked out together? See our",
+    links: [
+      { to: "/services/architectural-design/", label: "architectural design service" },
+      { to: "/contact/", label: "tell us about your semi-D" },
+    ],
+  },
   "pelan-rumah-malaysia": {
     lead: "Mahu pelan rumah yang direka untuk lot dan keluarga anda oleh arkitek berdaftar? Lihat",
     links: [
@@ -198,6 +205,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "semi-d-house-malaysia": {
+    title: "Semi-D House in Malaysia: Meaning, Lot Size and Setbacks",
+    description:
+      "What is a semi-D house (rumah berkembar)? Semi-D vs terrace, cluster and bungalow, minimum lot size, setbacks, how much you can build and shared wall rules.",
+  },
   "pelan-rumah-malaysia": {
     title: "Pelan Rumah: Contoh, Cara Baca dan Saiz Bilik Minimum",
     description:
