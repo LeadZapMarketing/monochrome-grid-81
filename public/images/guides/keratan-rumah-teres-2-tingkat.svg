@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 870" width="720" height="870" font-family="Arial, Helvetica, sans-serif" fill="#111">
+<title>Contoh keratan rumah teres dua tingkat di atas lot 18 × 65 kaki</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f6f8f"/></marker><marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect width="720" height="870" fill="#fff"/>
+<text x="360.0" y="34.0" font-size="26" text-anchor="middle" font-weight="700" fill="#111">Contoh keratan: rumah teres 2 tingkat</text>
+<text x="360.0" y="64.0" font-size="22" text-anchor="middle" font-weight="400" fill="#111">Lot 18 × 65 kaki, dilihat dari sisi</text>
+<rect x="3.0" y="330.0" width="35.0" height="11.2" fill="#dcdcdc" stroke="#dcdcdc" stroke-width="0"/>
+<rect x="38.0" y="330.0" width="140.0" height="11.2" fill="#eef2ea" stroke="#eef2ea" stroke-width="0"/>
+<rect x="178.0" y="330.0" width="315.0" height="11.2" fill="#8d8d8d" stroke="#8d8d8d" stroke-width="0"/>
+<rect x="493.0" y="330.0" width="140.0" height="11.2" fill="#dcdcdc" stroke="#dcdcdc" stroke-width="0"/>
+<rect x="178.0" y="183.0" width="126.0" height="147.0" fill="#c9b48f" stroke="#111" stroke-width="2"/>
+<rect x="367.0" y="183.0" width="126.0" height="147.0" fill="#c9b48f" stroke="#111" stroke-width="2"/>
+<rect x="304.0" y="183.0" width="63.0" height="147.0" fill="#eef2ea" stroke="#111" stroke-width="1.5"/>
+<line x1="178.0" y1="256.5" x2="304.0" y2="256.5" stroke="#111" stroke-width="4" />
+<line x1="367.0" y1="256.5" x2="384.5" y2="256.5" stroke="#111" stroke-width="4" />
+<line x1="430.0" y1="256.5" x2="493.0" y2="256.5" stroke="#111" stroke-width="4" />
+<polygon points="164.0,183.0 304.0,183.0 304.0,141.0" fill="#6b6257" stroke="#111" stroke-width="2"/>
+<polygon points="367.0,183.0 493.0,183.0 367.0,141.0" fill="#6b6257" stroke="#111" stroke-width="2"/>
+<line x1="430.0" y1="256.5" x2="430.0" y2="183.0" stroke="#111" stroke-width="1.5" />
+<polyline points="426.5,330.0 426.5,320.8 421.2,320.8 421.2,311.6 416.0,311.6 416.0,302.4 410.8,302.4 410.8,293.2 405.5,293.2 405.5,284.1 400.2,284.1 400.2,274.9 395.0,274.9 395.0,265.7 389.8,265.7 389.8,256.5" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="381.0" y1="145.7" x2="416.0" y2="157.3" stroke="#8fc7de" stroke-width="7" />
+<line x1="108.0" y1="267.0" x2="178.0" y2="267.0" stroke="#111" stroke-width="5" />
+<line x1="110.8" y1="330.0" x2="110.8" y2="267.0" stroke="#111" stroke-width="4" />
+<line x1="178.0" y1="309.0" x2="178.0" y2="274.0" stroke="#8fc7de" stroke-width="7" />
+<line x1="178.0" y1="235.5" x2="178.0" y2="200.5" stroke="#8fc7de" stroke-width="7" />
+<line x1="304.0" y1="323.0" x2="304.0" y2="274.0" stroke="#8fc7de" stroke-width="7" />
+<line x1="304.0" y1="235.5" x2="304.0" y2="200.5" stroke="#8fc7de" stroke-width="7" />
+<line x1="367.0" y1="323.0" x2="367.0" y2="274.0" stroke="#8fc7de" stroke-width="7" />
+<line x1="367.0" y1="235.5" x2="367.0" y2="200.5" stroke="#8fc7de" stroke-width="7" />
+<line x1="493.0" y1="309.0" x2="493.0" y2="274.0" stroke="#8fc7de" stroke-width="7" />
+<line x1="493.0" y1="235.5" x2="493.0" y2="200.5" stroke="#8fc7de" stroke-width="7" />
+<path d="M129.0 288.0 L206.0 288.0" fill="none" stroke="#2f6f8f" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M276.0 314.6 L335.5 314.6 L335.5 267.0" fill="none" stroke="#2f6f8f" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M335.5 204.0 L335.5 127.0" fill="none" stroke="#2f6f8f" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M542.0 288.0 L472.0 288.0" fill="none" stroke="#2f6f8f" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="241.0" y="213.8" font-size="22" text-anchor="middle" font-weight="400" fill="#111">Bilik</text>
+<text x="241.0" y="236.2" font-size="22" text-anchor="middle" font-weight="400" fill="#111">tidur</text>
+<text x="244.5" y="279.6" font-size="22" text-anchor="middle" font-weight="400" fill="#111">Ruang</text>
+<text x="244.5" y="303.4" font-size="22" text-anchor="middle" font-weight="400" fill="#111">tamu</text>
+<text x="461.5" y="225.0" font-size="22" text-anchor="middle" font-weight="400" fill="#111">Bilik</text>
+<text x="461.5" y="323.0" font-size="20" text-anchor="middle" font-weight="400" fill="#111">Dapur</text>
+<circle cx="73.0" cy="302.0" r="16" fill="#111"/>
+<text x="73.0" y="310.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">1</text>
+<circle cx="143.0" cy="246.0" r="16" fill="#111"/>
+<text x="143.0" y="254.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">2</text>
+<circle cx="335.5" cy="235.5" r="16" fill="#111"/>
+<text x="335.5" y="243.5" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">3</text>
+<circle cx="444.0" cy="130.5" r="16" fill="#111"/>
+<text x="444.0" y="138.5" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">4</text>
+<circle cx="563.0" cy="302.0" r="16" fill="#111"/>
+<text x="563.0" y="310.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">5</text>
+<line x1="38.0" y1="120.0" x2="38.0" y2="394.4" stroke="#b23b2e" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="493.0" y1="120.0" x2="493.0" y2="394.4" stroke="#b23b2e" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="178.0" y1="341.2" x2="178.0" y2="360.8" stroke="#111" stroke-width="1.2" />
+<line x1="40.0" y1="357.0" x2="176.0" y2="357.0" stroke="#111" stroke-width="1.8" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="108.0" y="384.0" font-size="22" text-anchor="middle" font-weight="400" fill="#111">20 kaki</text>
+<line x1="180.0" y1="357.0" x2="491.0" y2="357.0" stroke="#111" stroke-width="1.8" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="335.5" y="384.0" font-size="22" text-anchor="middle" font-weight="400" fill="#111">paling banyak 45 kaki</text>
+<line x1="495.0" y1="357.0" x2="631.0" y2="357.0" stroke="#111" stroke-width="1.8" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="563.0" y="384.0" font-size="22" text-anchor="middle" font-weight="400" fill="#111">lorong</text>
+<circle cx="44.0" cy="436.0" r="16" fill="#111"/>
+<text x="44.0" y="444.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">1</text>
+<text x="74.0" y="439.0" font-size="24" text-anchor="start" font-weight="700" fill="#111">Anjakan hadapan 20 kaki</text>
+<text x="74.0" y="468.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Ruang di antara sempadan lot dan dinding depan.</text>
+<circle cx="44.0" cy="506.0" r="16" fill="#111"/>
+<text x="44.0" y="514.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">2</text>
+<text x="74.0" y="509.0" font-size="24" text-anchor="start" font-weight="700" fill="#111">Anjung kereta</text>
+<text x="74.0" y="538.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Hujungnya 10 kaki dari sempadan (garis panduan nasional).</text>
+<circle cx="44.0" cy="576.0" r="16" fill="#111"/>
+<text x="44.0" y="584.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">3</text>
+<text x="74.0" y="579.0" font-size="24" text-anchor="start" font-weight="700" fill="#111">Telaga udara, terbuka ke langit</text>
+<text x="74.0" y="608.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Membawa cahaya dan udara ke tengah rumah.</text>
+<circle cx="44.0" cy="646.0" r="16" fill="#111"/>
+<text x="44.0" y="654.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">4</text>
+<text x="74.0" y="649.0" font-size="24" text-anchor="start" font-weight="700" fill="#111">Tingkap bumbung di atas tangga</text>
+<text x="74.0" y="678.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Memberi cahaya siang kepada tangga.</text>
+<circle cx="44.0" cy="716.0" r="16" fill="#111"/>
+<text x="44.0" y="724.0" font-size="22" text-anchor="middle" font-weight="700" fill="#fff">5</text>
+<text x="74.0" y="719.0" font-size="24" text-anchor="start" font-weight="700" fill="#111">Lorong belakang</text>
+<text x="74.0" y="748.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Bukaan di sini melengkapkan pengudaraan silang.</text>
+<line x1="30.0" y1="784.0" x2="62.0" y2="784.0" stroke="#8fc7de" stroke-width="7" />
+<text x="74.0" y="791.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Tingkap atau bukaan</text>
+<path d="M370 784 L402 784" fill="none" stroke="#2f6f8f" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="414.0" y="791.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Aliran udara</text>
+<line x1="30.0" y1="820.0" x2="62.0" y2="820.0" stroke="#b23b2e" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="74.0" y="827.0" font-size="22" text-anchor="start" font-weight="400" fill="#111">Sempadan lot</text>
+</svg>

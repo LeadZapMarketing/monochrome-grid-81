@@ -18,6 +18,118 @@ import rabbitHoleSeating from "@/Archive/Projects/251110168_10159342382503405_58
 // Legal and regulatory facts must match the sources listed at the end of each guide.
 export const LOCAL_GUIDES: BlogPost[] = [
   {
+    id: "rumah-teres-2-tingkat-malaysia",
+    slug: "rumah-teres-2-tingkat-malaysia",
+    createdAt: "2026-12-29T15:00:00Z",
+    author: "HIDI Lau Architect",
+    tags: "Architectural Design",
+    image: suteraTerrace,
+    lang: "ms",
+    alternates: [{ lang: "en", path: "/blog/double-storey-terrace-house-malaysia" }],
+    title: "Rumah Teres 2 Tingkat di Malaysia: Saiz Lot, Keluasan Lantai dan Idea Reka Bentuk",
+    seoTitle: "Rumah Teres 2 Tingkat: Saiz Lot, Keluasan dan Reka Bentuk",
+    excerpt:
+      "Rumah teres 2 tingkat berdiri di atas lot yang sempit dan panjang, dengan jiran di kiri dan kanan. Panduan ini menunjukkan saiz lot minimum, cara mengira keluasan lantai yang tinggal selepas anjakan, dan cara membawa cahaya serta udara ke tengah rumah.",
+    content: `
+<h2>Jawapan ringkas</h2>
+<p>Rumah teres 2 tingkat berdiri di atas lot yang sempit dan panjang, dan berkongsi dinding dengan rumah sebelah. Tiga perkara menentukan apa yang boleh anda bina atau ubah:</p>
+<ul>
+  <li><strong>Saiz lot.</strong> Garis panduan perumahan nasional menetapkan lot minimum 18 × 65 kaki (5.5 × 19.8 meter) bagi rumah teres kos sederhana dua hingga tiga tingkat. Majlis Bandaraya Johor Bahru (MBJB) memakai ukuran yang sama bagi unit tengah.</li>
+  <li><strong>Anjakan.</strong> Kedua-duanya menghendaki sekurang-kurangnya 20 kaki (6.1 meter) di hadapan rumah.</li>
+  <li><strong>Cahaya dan udara.</strong> Setiap bilik perlukan tingkap, sedangkan unit tengah tidak mempunyai dinding luar di sisi. Sebab itu telaga udara dan tingkap bumbung sangat berguna.</li>
+</ul>
+<p>Panduan ini untuk rumah atas tanah di Semenanjung Malaysia. Panduan ini juga ada dalam <a href="/blog/double-storey-terrace-house-malaysia" hreflang="en">bahasa Inggeris</a>.</p>
+
+<h2>Apa maksud rumah teres?</h2>
+<p>Undang-Undang Kecil Bangunan Seragam 1984 (UBBL) mentakrifkan rumah teres sebagai unit kediaman tunggal yang menjadi sebahagian daripada deretan sekurang-kurangnya tiga rumah. Dinding yang memisahkan dua rumah milik pemilik berlainan dipanggil <em>dinding dua pihak</em> (<em>party wall</em>).</p>
+<ul>
+  <li><strong>Unit tengah</strong> diapit jiran di kiri dan kanan. Cahaya dan angin hanya boleh masuk dari depan, belakang dan bumbung.</li>
+  <li><strong>Unit tepi atau lot penjuru</strong> mempunyai satu sisi terbuka, jadi tingkap boleh diletakkan di sepanjang sisi itu.</li>
+</ul>
+
+<h2>Saiz lot dan anjakan rumah teres 2 tingkat</h2>
+<ul>
+  <li><strong>Lot unit tengah:</strong> sekurang-kurangnya 18 × 65 kaki, iaitu 1,170 kaki persegi.</li>
+  <li><strong>Lot di tepi rizab jalan (MBJB):</strong> sekurang-kurangnya 38 × 65 kaki.</li>
+  <li><strong>Anjakan hadapan:</strong> sekurang-kurangnya 20 kaki.</li>
+  <li><strong>Sisi lot penjuru yang menghadap jalan:</strong> sekurang-kurangnya 20 kaki.</li>
+  <li><strong>Anjung kereta:</strong> hujungnya sekurang-kurangnya 10 kaki dari sempadan lot, mengikut garis panduan nasional.</li>
+  <li><strong>Lorong belakang:</strong> 20 kaki jika rumah tiada anjakan belakang. Garis panduan nasional juga membenarkan lorong 15 kaki jika rumah berundur 2.5 kaki di belakang. MBJB menetapkan lorong 20 kaki.</li>
+  <li><strong>Ketinggian:</strong> sehingga tiga tingkat.</li>
+</ul>
+<p>Angka ini ialah piawaian perancangan bagi pembangunan perumahan. Rumah lama mungkin berbeza, jadi semak geran dan pelan asal rumah anda dahulu.</p>
+
+<h2>Kira keluasan lantai rumah teres anda</h2>
+<p>Anda boleh membuat anggaran awal dengan tiga langkah:</p>
+<ol>
+  <li>Ambil panjang lot dan tolak 20 kaki untuk anjakan hadapan.</li>
+  <li>Darabkan bakinya dengan lebar lot. Hasilnya ialah had atas tapak rumah bagi satu tingkat.</li>
+  <li>Tolak pula ruang yang perlu dibiarkan terbuka, seperti telaga udara atau halaman belakang.</li>
+</ol>
+<p>Had atas selepas langkah kedua, bagi unit tengah tanpa anjakan belakang:</p>
+<ul>
+  <li><strong>Lot 18 × 65 kaki:</strong> 18 × 45 = 810 kaki persegi setingkat.</li>
+  <li><strong>Lot 20 × 65 kaki:</strong> 20 × 45 = 900 kaki persegi setingkat.</li>
+  <li><strong>Lot 20 × 70 kaki:</strong> 20 × 50 = 1,000 kaki persegi setingkat.</li>
+  <li><strong>Lot 22 × 70 kaki:</strong> 22 × 50 = 1,100 kaki persegi setingkat.</li>
+</ul>
+<p><strong>Kenapa langkah ketiga penting?</strong> Bagi rumah yang bersempadan dengan jalan dan lorong belakang, UBBL menghendaki kawasan lapang tidak kurang daripada satu pertiga kawasan binaan. Separuh lebar lorong belakang boleh dikira sebagai kawasan lapang, tetapi anjakan hadapan rumah teres tidak boleh.</p>
+<p>Contohnya, jika rumah memenuhi kesemua 810 kaki persegi, satu pertiganya ialah 270 kaki persegi. Separuh lorong 20 kaki hanya memberi 10 × 18 = 180 kaki persegi. Kekurangan 90 kaki persegi itu perlu datang daripada lot anda sendiri. Ini kiraan kasar kami untuk menunjukkan caranya; arkitek dan majlis anda yang mengesahkan angka sebenar.</p>
+
+<h2>Contoh keratan rumah teres 2 tingkat</h2>
+<p>Keratan ialah lukisan rumah yang "dipotong" dari atas ke bawah. Kami melukis contoh ini khas untuk panduan ini. Ia menunjukkan prinsip reka bentuk sahaja, bukan pelan projek dan bukan pelan untuk dibina.</p>
+<img src="/images/guides/keratan-rumah-teres-2-tingkat.svg" alt="Contoh keratan rumah teres 2 tingkat di atas lot 18 × 65 kaki: anjakan hadapan 20 kaki, anjung kereta, telaga udara di tengah, tingkap bumbung di atas tangga dan lorong belakang" width="720" height="870" loading="lazy" />
+<p>Perhatikan nombor 3 dan 4. Tanpa keduanya, bahagian tengah rumah bergantung sepenuhnya pada tingkap di depan dan belakang yang jauh.</p>
+
+<h2>Idea reka bentuk rumah teres yang sempit</h2>
+<h3>Bawa cahaya dari atas</h3>
+<p>Tingkap bumbung di atas tangga atau telaga udara di tengah rumah memberi cahaya siang kepada ruang yang paling gelap. Jika telaga udara disediakan, UBBL menetapkan saiznya. Bagi bangunan sehingga dua tingkat, keluasannya sekurang-kurangnya 7 meter persegi dan lebarnya sekurang-kurangnya 2.5 meter. Telaga udara untuk bilik air dan tandas sahaja boleh lebih kecil: 3.5 meter persegi dan 2 meter lebar.</p>
+<h3>Biar angin melintasi rumah</h3>
+<p>Sejajarkan bukaan di depan dengan bukaan di belakang, dan kurangkan dinding di tingkat bawah jika boleh. Setiap bilik kediaman perlukan tingkap sekurang-kurangnya 10% daripada keluasan lantainya, dan separuh daripadanya mesti boleh dibuka untuk laluan udara. Bilik tidur 120 kaki persegi, misalnya, perlukan tingkap 12 kaki persegi, dengan 6 kaki persegi yang boleh dibuka. Bilik air pula perlukan bukaan sekurang-kurangnya 0.2 meter persegi.</p>
+<h3>Teduhkan bahagian depan</h3>
+<p>Unjuran bumbung, kekisi dan tingkap yang masuk ke dalam dapat melindungi bilik depan daripada matahari. Ia juga menjaga privasi daripada pandangan jalan.</p>
+<h3>Susun ruang mengikut cahaya</h3>
+<p>Letakkan ruang tamu dan bilik tidur di tempat yang ada tingkap. Stor, almari dan tangga boleh mengisi bahagian tengah.</p>
+
+<h2>Sebelum renovate rumah teres 2 tingkat</h2>
+<ul>
+  <li><strong>Jangan tutup ruang terbuka tanpa kebenaran.</strong> Jika halaman belakang atau telaga udara disediakan untuk memenuhi UBBL, anda perlukan kebenaran bertulis majlis sebelum mengubah atau membumbungkannya. Majlis boleh mengarahkan bumbung itu dirobohkan.</li>
+  <li><strong>Hormati dinding dua pihak.</strong> Membuat bukaan pada dinding ini, contohnya untuk menyambungkan dua unit, perlukan izin bertulis pemilik hartanah yang berkenaan.</li>
+  <li><strong>Semak permit dahulu.</strong> Tambahan ruang dan perubahan struktur perlukan pelan yang diluluskan. Senarai kategori kerja dan dokumen ada dalam panduan <a href="/blog/renovate-rumah-malaysia">Renovate Rumah di Malaysia</a>.</li>
+</ul>
+<p>Jika anda mahu menyambung dapur atau bahagian belakang, baca juga <a href="/blog/house-extension-malaysia" hreflang="en">panduan sambungan rumah</a> kami (dalam bahasa Inggeris).</p>
+
+<h2>Contoh projek rumah teres kami di Johor Bahru</h2>
+<ul>
+  <li><a href="/project/iconic-terrace/">The Iconic Terrace</a>: cabarannya ialah menjadikan rumah teres yang seragam sebuah kediaman yang tersendiri, tanpa menjejaskan keselesaan atau kecekapan pembinaan. Jawapannya ialah perincian fasad, ruang dalaman yang luas dan pilihan bahan yang kemas.</li>
+  <li><a href="/project/sutera-terrace/">Sutera Terrace Corner</a>, yang ruang tamunya kelihatan di atas: unit penjuru yang memanfaatkan kedudukan lotnya dengan kaca yang luas dan ruang tamu pelan terbuka. Reka bentuknya perlu kekal praktikal dan selesa dalam iklim tropika Malaysia.</li>
+</ul>
+
+<h2>Cara kami mereka bentuk rumah teres</h2>
+<p>Di HIDI Lau Architect, kami mengkaji tapak, persekitaran, cara hidup anda, aliran antara ruang, cahaya semula jadi, pengudaraan, bahan dan kegunaan jangka panjang sebelum membentuk reka bentuk. Bagi rumah teres, kajian itu menentukan dari mana cahaya dan angin masuk, dan bagaimana ruang disusun dari depan ke belakang.</p>
+<p>Lihat perkhidmatan <a href="/services/architectural-design/">reka bentuk seni bina</a> kami, atau <a href="/services/interior-design/">reka bentuk dalaman</a> jika anda mahu mengekalkan struktur dan mengubah bahagian dalam sahaja. Kenali kami di halaman <a href="/arkitek-johor-bahru/">Arkitek di Johor Bahru</a>.</p>
+
+<h2>Soalan untuk dijawab sebelum bermula</h2>
+<ul>
+  <li>Adakah rumah anda unit tengah atau lot penjuru, dan ke arah mana bahagian depannya?</li>
+  <li>Bilik mana yang gelap atau panas, dan pada waktu bila?</li>
+  <li>Adakah halaman belakang atau telaga udara sudah dibumbungkan, dan adakah ia diluluskan?</li>
+  <li>Adakah kerja anda menyentuh dinding yang dikongsi dengan jiran?</li>
+  <li>Adakah anda mahu menambah ruang, atau mengekalkan struktur dan mengubah bahagian dalam?</li>
+</ul>
+<p>Untuk memahami lukisan yang akan anda terima, baca <a href="/blog/pelan-rumah-malaysia">Pelan Rumah di Malaysia</a>. Untuk kos reka bentuk, baca <a href="/blog/yuran-arkitek-malaysia">Yuran Arkitek di Malaysia</a>.</p>
+
+<h2>Sumber</h2>
+<ul>
+  <li>Jabatan Perancangan Bandar dan Desa Semenanjung Malaysia (kini PLANMalaysia): <a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2021-12/GP_Perumahan.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan Perumahan (2014)</a>, jadual 8.1 (saiz lot), 8.3 (lorong), 8.4 (anjakan) dan 8.8 (ketinggian).</li>
+  <li>Majlis Bandaraya Johor Bahru: <a href="https://www.mbjb.gov.my/sites/default/files/2023-02/GARIS%20PANDUAN%20PERUMAHAN_GP%20PERANCANGAN%20MBJB.pdf" target="_blank" rel="noopener noreferrer">Garis Panduan Perancangan: Perumahan</a>, PR 05 Rumah Teres.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2022-10/UKBS%201984%201C.pdf" target="_blank" rel="noopener noreferrer">Undang-Undang Kecil Bangunan Seragam 1984, dengan pindaan sehingga 2021</a>, undang-undang kecil 2, 31, 32, 39, 40 dan 86, Jabatan Kerajaan Tempatan, KPKT.</li>
+  <li><a href="https://jkt.kpkt.gov.my/wp-content/d/sites/default/files/2019-06/1a.%20Uniform%20Building%20By-Laws%201984-K.GN_.5178_1984.pdf" target="_blank" rel="noopener noreferrer">Uniform Building By-Laws 1984 seperti yang diwartakan (G.N. 5178/1984)</a>, undang-undang kecil 2, 31, 32, 39, 40 dan 87, Jabatan Kerajaan Tempatan, KPKT.</li>
+</ul>
+<p><em>Panduan ini ialah maklumat umum, bukan nasihat undang-undang. Apa yang dibenarkan di lot anda bergantung pada geran tanah, rancangan tempatan dan garis panduan semasa majlis anda.</em></p>
+`,
+  },
+  {
     id: "semi-d-house-malaysia",
     slug: "semi-d-house-malaysia",
     createdAt: "2026-12-28T15:10:00Z",
@@ -209,7 +321,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
 <h2>Bolehkah guna pelan rumah siap dari internet?</h2>
 <p>Boleh sebagai idea, tetapi bukan sebagai pelan untuk dibina terus. Pelan siap tidak tahu nombor lot, sempadan, paras tanah, jalan masuk atau saliran anda, sedangkan semua itu perlu ada pada pelan tapak. Ia juga masih perlu disesuaikan dan dikemukakan oleh orang yang berkelayakan.</p>
 <p>Cara terbaik menggunakannya: simpan dua atau tiga pelan yang anda suka, tandakan apa yang menarik dan apa yang tidak, kemudian bawa kepada arkitek anda.</p>
-<p>Untuk mengubah rumah sedia ada, pelannya berbeza sedikit. UBBL menghendaki bahagian yang akan dirobohkan ditunjukkan dengan garisan bertitik. Baca panduan <a href="/blog/renovate-rumah-malaysia">Renovate Rumah di Malaysia</a>.</p>
+<p>Untuk mengubah rumah sedia ada, pelannya berbeza sedikit. UBBL menghendaki bahagian yang akan dirobohkan ditunjukkan dengan garisan bertitik. Baca panduan <a href="/blog/renovate-rumah-malaysia">Renovate Rumah di Malaysia</a>, atau <a href="/blog/rumah-teres-2-tingkat-malaysia">Rumah Teres 2 Tingkat</a> jika lot anda sempit.</p>
 
 <h2>Soalan untuk dijawab sebelum pelan dilukis</h2>
 <ul>
@@ -298,7 +410,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
   <li><strong>Pelan struktur.</strong> Putrajaya meminta pelan dan kiraan struktur yang disahkan oleh jurutera struktur berdaftar jika kerja melibatkan konkrit bertulang atau mengubah struktur asal.</li>
   <li><strong>Kebenaran merancang.</strong> MBPJ menyatakan bahawa jika kerja itu melibatkan isu perancangan, kebenaran merancang mesti diluluskan dahulu.</li>
 </ul>
-<p>Untuk peraturan lot dan idea reka bentuk, baca panduan <a href="/blog/double-storey-terrace-house-malaysia" hreflang="en">rumah teres dua tingkat</a> dan <a href="/blog/house-extension-malaysia" hreflang="en">sambungan rumah</a> kami (kedua-duanya dalam bahasa Inggeris).</p>
+<p>Untuk peraturan lot dan idea reka bentuk, baca panduan <a href="/blog/rumah-teres-2-tingkat-malaysia">rumah teres 2 tingkat</a> dan <a href="/blog/house-extension-malaysia" hreflang="en">sambungan rumah</a> kami (yang kedua dalam bahasa Inggeris).</p>
 
 <h2>Bila anda perlukan arkitek?</h2>
 <p>Apabila kerja memerlukan pelan yang diluluskan, seksyen 70(2) Akta 133 dan Undang-Undang Kecil Bangunan Seragam 1984 (UBBL) menghendaki pelan itu dikemukakan oleh PSP atau orang yang mengemukakan, iaitu arkitek profesional, jurutera profesional atau pelukis pelan bangunan berdaftar. Kontraktor semata-mata tidak termasuk dalam senarai ini. MBPJ menasihatkan pemilik rumah melantik perunding untuk mengemukakan permohonan sebelum apa-apa kerja bangunan bermula.</p>
@@ -775,13 +887,14 @@ export const LOCAL_GUIDES: BlogPost[] = [
     author: "HIDI Lau Architect",
     tags: "Architectural Design",
     image: suteraLiving,
+    alternates: [{ lang: "ms", path: "/blog/rumah-teres-2-tingkat-malaysia" }],
     title: "Double-Storey Terrace House in Malaysia: Rules and Design Ideas for a Narrow Lot",
     seoTitle: "Double Storey Terrace House Malaysia: Design Rules and Ideas",
     excerpt:
       "A double-storey terrace house (rumah teres 2 tingkat) sits on a narrow lot with neighbours on both sides. The rules that shape the lot, the by-laws for daylight, air wells and party walls, and the design moves that bring light and air into the middle of the house.",
     content: `
 <h2>The short answer</h2>
-<p>A double-storey terrace house (<em>rumah teres 2 tingkat</em>) sits on a narrow, deep lot and shares its side walls with the houses next door. Most of its design problems come from that shape, and most good terrace designs solve them the same way: by bringing daylight and fresh air into the middle of the house.</p>
+<p>A double-storey terrace house (<em>rumah teres 2 tingkat</em>) sits on a narrow, deep lot and shares its side walls with the houses next door. Most of its design problems come from that shape, and most good terrace designs solve them the same way: by bringing daylight and fresh air into the middle of the house. This guide is also available <a href="/blog/rumah-teres-2-tingkat-malaysia" hreflang="ms">in Bahasa Malaysia</a>.</p>
 <ul>
   <li><strong>The lot:</strong> the national housing planning guideline sets a minimum lot of 5.5 by 19.8 metres (18 by 65 feet) for a medium-cost terrace house of two to three storeys, and Majlis Bandaraya Johor Bahru (MBJB) uses the same 18 by 65 feet for an intermediate unit.</li>
   <li><strong>The front:</strong> both guidelines ask for a front setback of at least 6.1 metres (20 feet).</li>

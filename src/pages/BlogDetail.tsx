@@ -39,6 +39,13 @@ type NextStepLink = { to: string; label: string };
 type NextStep = { lead: string; links: NextStepLink[] };
 
 const NEXT_STEPS: Record<string, NextStep> = {
+  "rumah-teres-2-tingkat-malaysia": {
+    lead: "Mahu rumah teres yang lebih terang, sejuk dan sesuai dengan keluarga anda, direka oleh arkitek berdaftar? Lihat",
+    links: [
+      { to: "/services/architectural-design/", label: "perkhidmatan reka bentuk seni bina kami" },
+      { to: "/contact/", label: "ceritakan tentang rumah teres anda" },
+    ],
+  },
   "semi-d-house-malaysia": {
     lead: "Planning to rebuild, extend or renovate a semi-D, with the open side, the shared wall and the approvals worked out together? See our",
     links: [
@@ -205,6 +212,11 @@ const NEXT_STEPS: Record<string, NextStep> = {
 // Search result title and description for Journal posts whose headlines or summaries run too long for Google.
 // A guide's own seoTitle still wins over the title here.
 const SEARCH_META: Record<string, { title: string; description: string }> = {
+  "rumah-teres-2-tingkat-malaysia": {
+    title: "Rumah Teres 2 Tingkat: Saiz Lot, Keluasan dan Reka Bentuk",
+    description:
+      "Berapa saiz lot rumah teres 2 tingkat dan berapa luas yang boleh dibina? Kira keluasan lantai, lihat contoh keratan, dan dapatkan idea cahaya dan udara.",
+  },
   "semi-d-house-malaysia": {
     title: "Semi-D House in Malaysia: Meaning, Lot Size and Setbacks",
     description:
