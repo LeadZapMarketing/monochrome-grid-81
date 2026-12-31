@@ -20,4 +20,6 @@ const heroPainted = (): Promise<void> => {
   return Promise.race([painted, new Promise<void>((done) => setTimeout(done, 3000))]);
 };
 
-Promise.all([preloadRoute(window.location.pathname), heroPainted()]).then(render, render);
+// If this page's code cannot be downloaded, leave the ready-made page as it is: it can
+// still be read and its links work. Rendering without the code would blank the page.
+Promise.all([preloadRoute(window.location.pathname), heroPainted()]).then(render, () => undefined);

@@ -6,14 +6,35 @@ import { lazy, useState, type ComponentType } from "react";
 // no blank moment between the ready-made page and React's copy.
 type PageModule = { default: ComponentType };
 
+// A phone on a weak signal sometimes fails to download one of these files. Try again
+// twice before giving up.
+const withRetry = async (load: () => Promise<PageModule>): Promise<PageModule> => {
+  for (const wait of [500, 1500]) {
+    try {
+      return await load();
+    } catch {
+      await new Promise((done) => setTimeout(done, wait));
+    }
+  }
+  return load();
+};
+
 const lazyPage = (load: () => Promise<PageModule>) => {
   let loaded: PageModule | undefined;
   const preload = () =>
-    load().then((mod) => {
+    withRetry(load).then((mod) => {
       loaded = mod;
       return mod;
     });
-  const Lazy = lazy(preload);
+  // Reached by clicking a link inside the site. If the file still fails, open the page
+  // the normal way: the server sends it ready-made. Without this React removes
+  // everything and the visitor sees a blank page.
+  const Lazy = lazy(() =>
+    preload().catch(() => {
+      window.location.reload();
+      return new Promise<PageModule>(() => {});
+    })
+  );
   const Page = () => {
     // Decided once per mount, so a page never switches between the two and redraws.
     const [ready] = useState(() => loaded);
@@ -72,4 +93,4 @@ const byPath: [RegExp, () => Promise<unknown>][] = [
 ];
 
 export const preloadRoute = (path: string): Promise<unknown> =>
-  (byPath.find(([re]) => re.test(path))?.[1] ?? notFound.preload)();
+  (byPath.find(([re]) => re.test(path.toLowerCase()))?.[1] ?? notFound.preload)();

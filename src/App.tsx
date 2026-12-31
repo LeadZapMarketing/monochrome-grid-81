@@ -1,10 +1,10 @@
 import { HelmetProvider } from "react-helmet-async";
 import { Toaster } from "@/components/ui/toaster";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
 import ScrollToTop from "./components/ScrollToTop";
 import Index from "./pages/Index";
-const WhatsAppChatWidget = lazy(() => import("./components/WhatsAppChatWidget"));
+import WhatsAppChatWidget from "./components/WhatsAppChatWidget";
 import {
   About,
   Services,
@@ -47,9 +47,7 @@ const App = () => (
         <Route path="*" element={<NotFound />} />
       </Routes>
       </Suspense>
-      <Suspense fallback={null}>
-        <WhatsAppChatWidget />
-      </Suspense>
+      <WhatsAppChatWidget />
     </BrowserRouter>
   </HelmetProvider>
 );
