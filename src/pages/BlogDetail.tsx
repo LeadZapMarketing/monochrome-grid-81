@@ -303,9 +303,9 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
       "Why one architect and interior design team gives a better home: space planned from the start, fewer costly revisions and council rules checked early.",
   },
   "what-does-an-architect-do-malaysia": {
-    title: "What Does an Architect Do? Architect Services in Malaysia",
+    title: "Architect in Malaysia: What They Do and When You Need One",
     description:
-      "What a registered architect (Ar.) does in Malaysia: design, council submissions, consultants, site checks and the CCC. When you need one and how to check LAM.",
+      "Architect services in Malaysia, stage by stage: design, council plans, site checks and the CCC. When you need a registered architect (Ar.) and how to check one.",
   },
   "certificate-of-completion-and-compliance-malaysia": {
     title: "CCC Malaysia: Certificate of Completion and Compliance Guide",

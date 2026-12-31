@@ -1596,7 +1596,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     tags: "Architectural Design",
     image: horizonHills,
     title: "What Does an Architect Do in Malaysia? A Homeowner's Guide",
-    seoTitle: "What Does an Architect Do? Architect Services in Malaysia",
+    seoTitle: "Architect in Malaysia: What They Do and When You Need One",
     excerpt:
       "An architect turns what you need from a building into a design that can be approved and built, then looks after your interests until it is finished. This guide explains what a registered architect does in Malaysia, stage by stage, and when you need one.",
     content: `
