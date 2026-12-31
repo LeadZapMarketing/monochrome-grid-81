@@ -1,4 +1,6 @@
 import { useState, useEffect, useCallback, useMemo } from "react";
+import { ArrowUpRight } from "lucide-react";
+import { trackWhatsAppClick, WHATSAPP_LINK } from "@/lib/whatsapp";
 
 // AVIF copy of the first slide (public/images/hero/1.avif); index.html preloads it.
 export const HERO_FIRST_AVIF = "/images/hero/1.avif";
@@ -118,6 +120,19 @@ const HeroSlider = () => {
         >
           in Johor Bahru
         </p>
+
+        {/* Contact button on the first screen: half the visitors never scroll past the hero. */}
+        <a
+          href={WHATSAPP_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackWhatsAppClick("home_hero")}
+          data-lz="whatsapp_hero"
+          className="mt-5 md:mt-8 inline-flex min-h-[44px] items-center gap-3 border border-white bg-white px-6 py-3 text-[11px] md:text-xs tracking-[0.2em] uppercase text-black hover:bg-transparent hover:text-white transition-colors duration-300"
+        >
+          WhatsApp our architect
+          <ArrowUpRight size={14} aria-hidden="true" />
+        </a>
       </div>
 
       {/* Dot indicators */}
