@@ -31,7 +31,7 @@ const ResidentialFeature = () => {
               Architect Crafted
             </span>
             {/* 将 font-futura 替换为 font-['Helvetica']。这里保留了 font-bold 使标题醒目 */}
-            <span className="font-['Helvetica'] whitespace-nowrap block text-3xl md:text-4xl lg:text-[42px] font-normal tracking-[0.04em] uppercase">
+            <span className="font-['Helvetica'] xl:whitespace-nowrap block text-[clamp(1.25rem,7vw,1.875rem)] md:text-4xl lg:text-[42px] font-normal tracking-[0.04em] uppercase">
               Residential Designs
             </span>
           </h2>

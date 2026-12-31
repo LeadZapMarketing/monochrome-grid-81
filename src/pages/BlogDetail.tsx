@@ -470,8 +470,8 @@ const BlogDetail = () => {
       <main className="flex-1">
         {/* Title bar */}
         <div className="border-b border-border py-10 px-6">
-          <div className="max-w-3xl mx-auto flex items-start justify-between gap-6">
-            <div className="flex-1">
+          <div className="max-w-3xl mx-auto flex flex-col sm:flex-row items-start justify-between gap-6">
+            <div className="min-w-0 sm:flex-1">
               <div className="flex items-center gap-4 mb-4">
                 {post.tags && (
                   <span className="text-[9px] tracking-[0.25em] uppercase text-muted-foreground border border-border px-2 py-1">
