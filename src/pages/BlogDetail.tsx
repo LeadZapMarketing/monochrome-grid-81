@@ -252,6 +252,11 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
     description:
       "The scale of minimum fees for architects in Malaysia: 10% of the cost of works up to RM500,000 for a custom house, a worked example and five payment stages.",
   },
+  "house-extension-malaysia": {
+    title: "House Extension Malaysia: Setback Rules, Approval and CCC",
+    description:
+      "Extending a terrace or semi-D? Setback rules (Johor Bahru: 6 m for front walls), which extensions need council approval, your neighbour's consent and the CCC.",
+  },
   "fire-certificate-malaysia": {
     title: "Fire Certificate Malaysia: Which Buildings Need One",
     description:

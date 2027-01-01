@@ -1050,7 +1050,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     tags: "Authority Submissions",
     image: iconicTerraceBedroom,
     title: "House Extension in Malaysia: Approvals, Setbacks and Your Neighbours",
-    seoTitle: "House Extension Malaysia: Approvals, Setbacks, Neighbours",
+    seoTitle: "House Extension Malaysia: Setback Rules, Approval and CCC",
     excerpt:
       "Extending a terrace or semi-D house in Malaysia needs the council's approval first. What counts as an extension, setbacks, your neighbour's consent and the CCC.",
     content: `
