@@ -257,6 +257,11 @@ const SEARCH_META: Record<string, { title: string; description: string }> = {
     description:
       "Extending a terrace or semi-D? Setback rules (Johor Bahru: 6 m for front walls), which extensions need council approval, your neighbour's consent and the CCC.",
   },
+  "shop-lot-renovation-malaysia": {
+    title: "Shop Lot Renovation Malaysia: Do You Need a Permit?",
+    description:
+      "Yes, a shop lot or office renovation needs council approval before work starts. See when a simple permit is enough, when you need full plans, and Bomba rules.",
+  },
   "fire-certificate-malaysia": {
     title: "Fire Certificate Malaysia: Which Buildings Need One",
     description:

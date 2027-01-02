@@ -974,7 +974,7 @@ export const LOCAL_GUIDES: BlogPost[] = [
     tags: "Interior Design",
     image: rabbitHoleSeating,
     title: "Shop Lot Renovation in Malaysia: Permits, Fire Safety and Your Landlord",
-    seoTitle: "Shop Lot Renovation Malaysia: Permits and Fire Safety",
+    seoTitle: "Shop Lot Renovation Malaysia: Do You Need a Permit?",
     excerpt:
       "Renovating a shop lot or office in Malaysia (ubahsuai kedai)? Which works need a council permit or full plans, fire safety, landlord consent and change of use.",
     content: `
